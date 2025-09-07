@@ -30,7 +30,7 @@
           <name Type="String" Value="------开始------" />
           <index Type="Int16" Value="0" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="1114091713" />
+          <id Type="Int32" Value="1074714670" />
           <fatherID Type="Int32" Value="0" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="" />
@@ -86,10 +86,10 @@
           <nowait Type="Boolean" Value="False" />
           <instctType Type="NProcUnit.ActionTypeList, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="103" />
           <typeName Type="String" Value="发送处理消息" />
-          <name Type="String" Value="消息 Fix2下料 获取下料数据" />
+          <name Type="String" Value="消息 Auto1 获取下料数据" />
           <index Type="Int16" Value="0" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="612421407" />
+          <id Type="Int32" Value="1709721973" />
           <fatherID Type="Int32" Value="0" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="" />
@@ -153,7 +153,7 @@
           <name Type="String" Value="      失败跳转" />
           <index Type="Int16" Value="0" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="516319271" />
+          <id Type="Int32" Value="961634290" />
           <fatherID Type="Int32" Value="0" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="" />
@@ -169,7 +169,7 @@
             <Index3 Type="Int32" Value="0" />
             <Index4 Type="Int32" Value="0" />
             <Index5 Type="Int32" Value="0" />
-            <Index6 Type="Int32" Value="1167884092" />
+            <Index6 Type="Int32" Value="277266905" />
           </jumpKey>
           <warmType Type="NProcUnit.WarmType, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="0" />
           <warnIO Type="System.String[]:System.Array" ElementType="System.String" Dimension="2">
@@ -231,7 +231,7 @@
           <name Type="String" Value="------结束------" />
           <index Type="Int16" Value="0" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="255388647" />
+          <id Type="Int32" Value="1112582714" />
           <fatherID Type="Int32" Value="0" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="" />
@@ -286,7 +286,7 @@
       </pointList>
     </Index1>
     <Index2 Type="NProcUnit.StepInfo, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-      <enable Type="Boolean" Value="True" />
+      <enable Type="Boolean" Value="False" />
       <name Type="String" Value="运动到放料点" />
       <pointList Type="System.Collections.Generic.List`1[[NProcUnit.InstctBase, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]" ElementType="NProcUnit.N302Sleep, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
         <Index1 Type="NProcUnit.N302Sleep, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
@@ -298,7 +298,7 @@
           <name Type="String" Value="------开始------" />
           <index Type="Int16" Value="1" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="1112983689" />
+          <id Type="Int32" Value="1914426947" />
           <fatherID Type="Int32" Value="0" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="" />
@@ -385,10 +385,10 @@
           <planetcol Type="Int16" Value="0" />
           <instctType Type="NProcUnit.ActionTypeList, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="8" />
           <typeName Type="String" Value="创建料盘" />
-          <name Type="String" Value="创建盘点位" />
+          <name Type="String" Value="创建OK盘点位" />
           <index Type="Int16" Value="1" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="544333533" />
+          <id Type="Int32" Value="889247665" />
           <fatherID Type="Int32" Value="0" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="" />
@@ -415,7 +415,7 @@
             <Index1 Type="Int32" Value="0" />
             <Index2 Type="Int32" Value="0" />
           </warnTime>
-          <disable Type="Boolean" Value="False" />
+          <disable Type="Boolean" Value="True" />
           <breakP Type="Boolean" Value="False" />
           <warnLightself Type="Boolean" Value="False" />
           <visabList Type="System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]">
@@ -460,23 +460,14 @@
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
         </Index2>
-        <Index3 Type="NProcUnit.N10GoPalletPos, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <stationID Type="Int16" Value="-1" />
-          <stationName Type="String" Value="" />
-          <posID Type="Int32" Value="0" />
-          <posIDAddr Type="Int32" Value="-1" />
-          <posIDAddrName Type="String" Value="" />
-          <palletID Type="Int16" Value="0" />
-          <palletIDAddr Type="Int32" Value="-1" />
-          <palletIDAddrName Type="String" Value="" />
-          <noWait Type="Boolean" Value="False" />
-          <dir Type="Boolean" Value="False" />
-          <instctType Type="NProcUnit.ActionTypeList, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="9" />
-          <typeName Type="String" Value="走料盘点" />
-          <name Type="String" Value="走到放料点" />
+        <Index3 Type="NProcUnit.N73SendProcess, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+          <nowait Type="Boolean" Value="False" />
+          <instctType Type="NProcUnit.ActionTypeList, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="103" />
+          <typeName Type="String" Value="发送处理消息" />
+          <name Type="String" Value="消息 下料模组在下料区上锁" />
           <index Type="Int16" Value="1" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="1559596743" />
+          <id Type="Int32" Value="1358741481" />
           <fatherID Type="Int32" Value="0" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="" />
@@ -507,6 +498,76 @@
           <breakP Type="Boolean" Value="False" />
           <warnLightself Type="Boolean" Value="False" />
           <visabList Type="System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]">
+            <Key1 Type="String" Value="WarmMsgID" />
+            <Value1 Type="Boolean" Value="False" />
+            <Key2 Type="String" Value="YesJumpPos" />
+            <Value2 Type="Boolean" Value="False" />
+            <Key3 Type="String" Value="NoJumpPos" />
+            <Value3 Type="Boolean" Value="False" />
+            <Key4 Type="String" Value="CancelJumpPos" />
+            <Value4 Type="Boolean" Value="False" />
+            <Key5 Type="String" Value="WarmType" />
+            <Value5 Type="Boolean" Value="True" />
+          </visabList>
+          <dval Type="System.Collections.Generic.List`1[[System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]" />
+          <cval Type="System.Collections.Generic.List`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]" />
+          <comm1 Type="Double" Value="0" />
+          <actionLog Type="Boolean" Value="False" />
+          <_noPause Type="Boolean" Value="False" />
+        </Index3>
+        <Index4 Type="NProcUnit.N10GoPalletPos, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+          <stationID Type="Int16" Value="-1" />
+          <stationName Type="String" Value="" />
+          <posID Type="Int32" Value="0" />
+          <posIDAddr Type="Int32" Value="-1" />
+          <posIDAddrName Type="String" Value="" />
+          <palletID Type="Int16" Value="0" />
+          <palletIDAddr Type="Int32" Value="-1" />
+          <palletIDAddrName Type="String" Value="" />
+          <posXOffset Type="Double" Value="0" />
+          <posXOffsetAddr Type="Int32" Value="14" />
+          <posXOffsetAddrName Type="String" Value="上料取料X方向补偿" />
+          <posYOffset Type="Double" Value="0" />
+          <posYOffsetAddr Type="Int32" Value="15" />
+          <posYOffsetAddrName Type="String" Value="上料取料Y方向补偿" />
+          <noWait Type="Boolean" Value="False" />
+          <dir Type="Boolean" Value="False" />
+          <instctType Type="NProcUnit.ActionTypeList, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="9" />
+          <typeName Type="String" Value="走料盘点" />
+          <name Type="String" Value="走到放料点" />
+          <index Type="Int16" Value="1" />
+          <procID Type="Int32" Value="32" />
+          <id Type="Int32" Value="1774512203" />
+          <fatherID Type="Int32" Value="0" />
+          <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
+            <Index1 Type="String" Value="" />
+            <Index2 Type="String" Value="" />
+            <Index3 Type="String" Value="" />
+            <Index4 Type="String" Value="" />
+            <Index5 Type="String" Value="" />
+            <Index6 Type="String" Value="" />
+          </jumpPos>
+          <jumpKey Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
+            <Index1 Type="Int32" Value="0" />
+            <Index2 Type="Int32" Value="0" />
+            <Index3 Type="Int32" Value="0" />
+            <Index4 Type="Int32" Value="0" />
+            <Index5 Type="Int32" Value="0" />
+            <Index6 Type="Int32" Value="0" />
+          </jumpKey>
+          <warmType Type="NProcUnit.WarmType, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="0" />
+          <warnIO Type="System.String[]:System.Array" ElementType="System.String" Dimension="2">
+            <Index1 IsNULL="True" />
+            <Index2 IsNULL="True" />
+          </warnIO>
+          <warnTime Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
+            <Index1 Type="Int32" Value="0" />
+            <Index2 Type="Int32" Value="0" />
+          </warnTime>
+          <disable Type="Boolean" Value="True" />
+          <breakP Type="Boolean" Value="False" />
+          <warnLightself Type="Boolean" Value="False" />
+          <visabList Type="System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]">
             <Key1 Type="String" Value="PalletIDAddr" />
             <Value1 Type="Boolean" Value="False" />
             <Key2 Type="String" Value="PalletID" />
@@ -531,8 +592,8 @@
           <comm1 Type="Double" Value="0" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
-        </Index3>
-        <Index4 Type="NProcUnit.N2ToPoint, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+        </Index4>
+        <Index5 Type="NProcUnit.N2ToPoint, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <stationID Type="Int16" Value="-1" />
           <stationIDAddr Type="Int32" Value="-1" />
           <stationName Type="String" Value="" />
@@ -588,7 +649,7 @@
           <name Type="String" Value="吸嘴变距" />
           <index Type="Int16" Value="1" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="1196265514" />
+          <id Type="Int32" Value="1313133498" />
           <fatherID Type="Int32" Value="0" />
           <wMsgID Type="String" Value="Axis0001" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
@@ -616,7 +677,7 @@
             <Index1 Type="Int32" Value="0" />
             <Index2 Type="Int32" Value="0" />
           </warnTime>
-          <disable Type="Boolean" Value="False" />
+          <disable Type="Boolean" Value="True" />
           <breakP Type="Boolean" Value="False" />
           <warnLightself Type="Boolean" Value="False" />
           <visabList Type="System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]">
@@ -676,8 +737,8 @@
           <comm1 Type="Double" Value="-1" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
-        </Index4>
-        <Index5 Type="NProcUnit.N7WaitMove, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+        </Index5>
+        <Index6 Type="NProcUnit.N7WaitMove, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <stationID Type="Int16" Value="10" />
           <stationName Type="String" Value="上料吸嘴变距工站" />
           <pointIndex Type="Int32" Value="-1" />
@@ -701,7 +762,7 @@
           <name Type="String" Value="等待收缩吸嘴就绪" />
           <index Type="Int16" Value="1" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="296006647" />
+          <id Type="Int32" Value="559866693" />
           <fatherID Type="Int32" Value="0" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="" />
@@ -728,7 +789,7 @@
             <Index1 Type="Int32" Value="0" />
             <Index2 Type="Int32" Value="0" />
           </warnTime>
-          <disable Type="Boolean" Value="False" />
+          <disable Type="Boolean" Value="True" />
           <breakP Type="Boolean" Value="False" />
           <warnLightself Type="Boolean" Value="False" />
           <visabList Type="System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]">
@@ -768,8 +829,8 @@
           <comm1 Type="Double" Value="10" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
-        </Index5>
-        <Index6 Type="NProcUnit.N7WaitMove, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+        </Index6>
+        <Index7 Type="NProcUnit.N7WaitMove, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <stationID Type="Int16" Value="-1" />
           <stationName Type="String" Value="上料XY工站" />
           <pointIndex Type="Int32" Value="-1" />
@@ -793,7 +854,7 @@
           <name Type="String" Value="等待走到料盘点就绪" />
           <index Type="Int16" Value="1" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="1608846253" />
+          <id Type="Int32" Value="881635226" />
           <fatherID Type="Int32" Value="0" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="" />
@@ -820,7 +881,7 @@
             <Index1 Type="Int32" Value="0" />
             <Index2 Type="Int32" Value="0" />
           </warnTime>
-          <disable Type="Boolean" Value="False" />
+          <disable Type="Boolean" Value="True" />
           <breakP Type="Boolean" Value="False" />
           <warnLightself Type="Boolean" Value="False" />
           <visabList Type="System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]">
@@ -860,8 +921,8 @@
           <comm1 Type="Double" Value="2" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
-        </Index6>
-        <Index7 Type="NProcUnit.N302Sleep, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+        </Index7>
+        <Index8 Type="NProcUnit.N302Sleep, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <varAddr Type="Int32" Value="-1" />
           <varName Type="String" Value="" />
           <islp Type="UInt32" Value="0" />
@@ -870,7 +931,7 @@
           <name Type="String" Value="------结束------" />
           <index Type="Int16" Value="1" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="724914198" />
+          <id Type="Int32" Value="1632238453" />
           <fatherID Type="Int32" Value="0" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="" />
@@ -921,11 +982,11 @@
           <comm1 Type="Double" Value="0" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
-        </Index7>
+        </Index8>
       </pointList>
     </Index2>
     <Index3 Type="NProcUnit.StepInfo, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-      <enable Type="Boolean" Value="True" />
+      <enable Type="Boolean" Value="False" />
       <name Type="String" Value="吸嘴放料" />
       <pointList Type="System.Collections.Generic.List`1[[NProcUnit.InstctBase, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]" ElementType="NProcUnit.N302Sleep, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
         <Index1 Type="NProcUnit.N302Sleep, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
@@ -937,7 +998,7 @@
           <name Type="String" Value="------开始------" />
           <index Type="Int16" Value="2" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="1403018250" />
+          <id Type="Int32" Value="291653351" />
           <fatherID Type="Int32" Value="0" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="" />
@@ -993,10 +1054,10 @@
           <nowait Type="Boolean" Value="False" />
           <instctType Type="NProcUnit.ActionTypeList, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="103" />
           <typeName Type="String" Value="发送处理消息" />
-          <name Type="String" Value="消息 下料吸嘴 设置Fix2盘吸嘴放料点位" />
+          <name Type="String" Value="消息 下料吸嘴 设置Auto1盘吸嘴放料点位" />
           <index Type="Int16" Value="2" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="1157502026" />
+          <id Type="Int32" Value="1054083327" />
           <fatherID Type="Int32" Value="0" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="" />
@@ -1023,7 +1084,7 @@
             <Index1 Type="Int32" Value="0" />
             <Index2 Type="Int32" Value="0" />
           </warnTime>
-          <disable Type="Boolean" Value="False" />
+          <disable Type="Boolean" Value="True" />
           <breakP Type="Boolean" Value="False" />
           <warnLightself Type="Boolean" Value="False" />
           <visabList Type="System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]">
@@ -1100,11 +1161,11 @@
           <name Type="String" Value="前排吸嘴走放料点" />
           <index Type="Int16" Value="2" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="887424408" />
+          <id Type="Int32" Value="573123691" />
           <fatherID Type="Int32" Value="0" />
           <wMsgID Type="String" Value="Axis0001" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
-            <Index1 Type="String" Value="" />
+            <Index1 Type="String" Value="32-02-13" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
@@ -1112,7 +1173,7 @@
             <Index6 Type="String" Value="" />
           </jumpPos>
           <jumpKey Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
-            <Index1 Type="Int32" Value="0" />
+            <Index1 Type="Int32" Value="1716250485" />
             <Index2 Type="Int32" Value="0" />
             <Index3 Type="Int32" Value="0" />
             <Index4 Type="Int32" Value="0" />
@@ -1128,7 +1189,7 @@
             <Index1 Type="Int32" Value="0" />
             <Index2 Type="Int32" Value="0" />
           </warnTime>
-          <disable Type="Boolean" Value="False" />
+          <disable Type="Boolean" Value="True" />
           <breakP Type="Boolean" Value="False" />
           <warnLightself Type="Boolean" Value="False" />
           <visabList Type="System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]">
@@ -1245,7 +1306,7 @@
           <name Type="String" Value="后排吸嘴走放料点" />
           <index Type="Int16" Value="2" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="260931524" />
+          <id Type="Int32" Value="1808255526" />
           <fatherID Type="Int32" Value="0" />
           <wMsgID Type="String" Value="Axis0001" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
@@ -1257,7 +1318,7 @@
             <Index6 Type="String" Value="" />
           </jumpPos>
           <jumpKey Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
-            <Index1 Type="Int32" Value="887424408" />
+            <Index1 Type="Int32" Value="573123691" />
             <Index2 Type="Int32" Value="0" />
             <Index3 Type="Int32" Value="0" />
             <Index4 Type="Int32" Value="0" />
@@ -1273,7 +1334,7 @@
             <Index1 Type="Int32" Value="0" />
             <Index2 Type="Int32" Value="0" />
           </warnTime>
-          <disable Type="Boolean" Value="False" />
+          <disable Type="Boolean" Value="True" />
           <breakP Type="Boolean" Value="False" />
           <warnLightself Type="Boolean" Value="False" />
           <visabList Type="System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]">
@@ -1358,7 +1419,7 @@
           <name Type="String" Value="等待前排吸嘴运动就绪" />
           <index Type="Int16" Value="2" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="951128482" />
+          <id Type="Int32" Value="2101448828" />
           <fatherID Type="Int32" Value="0" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="" />
@@ -1385,7 +1446,7 @@
             <Index1 Type="Int32" Value="0" />
             <Index2 Type="Int32" Value="0" />
           </warnTime>
-          <disable Type="Boolean" Value="False" />
+          <disable Type="Boolean" Value="True" />
           <breakP Type="Boolean" Value="False" />
           <warnLightself Type="Boolean" Value="False" />
           <visabList Type="System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]">
@@ -1450,7 +1511,7 @@
           <name Type="String" Value="等待前排吸嘴运动就绪" />
           <index Type="Int16" Value="2" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="2086370160" />
+          <id Type="Int32" Value="1643127480" />
           <fatherID Type="Int32" Value="0" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="" />
@@ -1477,7 +1538,7 @@
             <Index1 Type="Int32" Value="0" />
             <Index2 Type="Int32" Value="0" />
           </warnTime>
-          <disable Type="Boolean" Value="False" />
+          <disable Type="Boolean" Value="True" />
           <breakP Type="Boolean" Value="False" />
           <warnLightself Type="Boolean" Value="False" />
           <visabList Type="System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]">
@@ -1525,7 +1586,7 @@
           <name Type="String" Value="消息 下料吸嘴 根据放料数据关闭真空打开破真空" />
           <index Type="Int16" Value="2" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="459179371" />
+          <id Type="Int32" Value="585574598" />
           <fatherID Type="Int32" Value="0" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="" />
@@ -1552,7 +1613,7 @@
             <Index1 Type="Int32" Value="0" />
             <Index2 Type="Int32" Value="0" />
           </warnTime>
-          <disable Type="Boolean" Value="False" />
+          <disable Type="Boolean" Value="True" />
           <breakP Type="Boolean" Value="False" />
           <warnLightself Type="Boolean" Value="False" />
           <visabList Type="System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]">
@@ -1582,7 +1643,7 @@
           <name Type="String" Value="放料延时" />
           <index Type="Int16" Value="2" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="331386215" />
+          <id Type="Int32" Value="305587796" />
           <fatherID Type="Int32" Value="0" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="" />
@@ -1641,7 +1702,7 @@
           <name Type="String" Value="消息 下料吸嘴 根据放料数据关闭破真空" />
           <index Type="Int16" Value="2" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="754354259" />
+          <id Type="Int32" Value="1803477207" />
           <fatherID Type="Int32" Value="0" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="" />
@@ -1668,7 +1729,7 @@
             <Index1 Type="Int32" Value="0" />
             <Index2 Type="Int32" Value="0" />
           </warnTime>
-          <disable Type="Boolean" Value="False" />
+          <disable Type="Boolean" Value="True" />
           <breakP Type="Boolean" Value="False" />
           <warnLightself Type="Boolean" Value="False" />
           <visabList Type="System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]">
@@ -1745,7 +1806,7 @@
           <name Type="String" Value="前排吸嘴上抬" />
           <index Type="Int16" Value="2" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="628479049" />
+          <id Type="Int32" Value="1275365770" />
           <fatherID Type="Int32" Value="0" />
           <wMsgID Type="String" Value="Axis0001" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
@@ -1773,7 +1834,7 @@
             <Index1 Type="Int32" Value="0" />
             <Index2 Type="Int32" Value="0" />
           </warnTime>
-          <disable Type="Boolean" Value="False" />
+          <disable Type="Boolean" Value="True" />
           <breakP Type="Boolean" Value="False" />
           <warnLightself Type="Boolean" Value="False" />
           <visabList Type="System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]">
@@ -1890,7 +1951,7 @@
           <name Type="String" Value="后排吸嘴上抬" />
           <index Type="Int16" Value="2" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="1020862767" />
+          <id Type="Int32" Value="769816729" />
           <fatherID Type="Int32" Value="0" />
           <wMsgID Type="String" Value="Axis0001" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
@@ -1918,7 +1979,7 @@
             <Index1 Type="Int32" Value="0" />
             <Index2 Type="Int32" Value="0" />
           </warnTime>
-          <disable Type="Boolean" Value="False" />
+          <disable Type="Boolean" Value="True" />
           <breakP Type="Boolean" Value="False" />
           <warnLightself Type="Boolean" Value="False" />
           <visabList Type="System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]">
@@ -2003,7 +2064,7 @@
           <name Type="String" Value="等待前排吸嘴运动就绪" />
           <index Type="Int16" Value="2" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="1619849655" />
+          <id Type="Int32" Value="512893475" />
           <fatherID Type="Int32" Value="0" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="" />
@@ -2030,7 +2091,7 @@
             <Index1 Type="Int32" Value="0" />
             <Index2 Type="Int32" Value="0" />
           </warnTime>
-          <disable Type="Boolean" Value="False" />
+          <disable Type="Boolean" Value="True" />
           <breakP Type="Boolean" Value="False" />
           <warnLightself Type="Boolean" Value="False" />
           <visabList Type="System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]">
@@ -2095,7 +2156,7 @@
           <name Type="String" Value="等待前排吸嘴运动就绪" />
           <index Type="Int16" Value="2" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="1274614447" />
+          <id Type="Int32" Value="918413531" />
           <fatherID Type="Int32" Value="0" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="" />
@@ -2122,7 +2183,7 @@
             <Index1 Type="Int32" Value="0" />
             <Index2 Type="Int32" Value="0" />
           </warnTime>
-          <disable Type="Boolean" Value="False" />
+          <disable Type="Boolean" Value="True" />
           <breakP Type="Boolean" Value="False" />
           <warnLightself Type="Boolean" Value="False" />
           <visabList Type="System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]">
@@ -2172,7 +2233,7 @@
           <name Type="String" Value="------结束------" />
           <index Type="Int16" Value="2" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="1861953883" />
+          <id Type="Int32" Value="1716250485" />
           <fatherID Type="Int32" Value="0" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="" />
@@ -2239,7 +2300,7 @@
           <name Type="String" Value="------开始------" />
           <index Type="Int16" Value="3" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="837217130" />
+          <id Type="Int32" Value="668059569" />
           <fatherID Type="Int32" Value="0" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="" />
@@ -2298,7 +2359,7 @@
           <name Type="String" Value="消息 下料吸嘴 根据放料数据检测对应吸嘴" />
           <index Type="Int16" Value="3" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="1257613236" />
+          <id Type="Int32" Value="756241485" />
           <fatherID Type="Int32" Value="0" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="" />
@@ -2362,7 +2423,7 @@
           <name Type="String" Value="    重新放料" />
           <index Type="Int16" Value="3" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="411730473" />
+          <id Type="Int32" Value="1513112826" />
           <fatherID Type="Int32" Value="0" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="" />
@@ -2370,7 +2431,7 @@
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
             <Index5 Type="String" Value="" />
-            <Index6 Type="String" Value="" />
+            <Index6 Type="String" Value="32-02-00" />
           </jumpPos>
           <jumpKey Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="Int32" Value="0" />
@@ -2378,7 +2439,7 @@
             <Index3 Type="Int32" Value="0" />
             <Index4 Type="Int32" Value="0" />
             <Index5 Type="Int32" Value="0" />
-            <Index6 Type="Int32" Value="0" />
+            <Index6 Type="Int32" Value="291653351" />
           </jumpKey>
           <warmType Type="NProcUnit.WarmType, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="0" />
           <warnIO Type="System.String[]:System.Array" ElementType="System.String" Dimension="2">
@@ -2447,7 +2508,7 @@
           <name Type="String" Value="    重新检测" />
           <index Type="Int16" Value="3" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="1519394731" />
+          <id Type="Int32" Value="686057601" />
           <fatherID Type="Int32" Value="0" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="" />
@@ -2455,7 +2516,7 @@
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
             <Index5 Type="String" Value="" />
-            <Index6 Type="String" Value="" />
+            <Index6 Type="String" Value="32-03-00" />
           </jumpPos>
           <jumpKey Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="Int32" Value="0" />
@@ -2463,7 +2524,7 @@
             <Index3 Type="Int32" Value="0" />
             <Index4 Type="Int32" Value="0" />
             <Index5 Type="Int32" Value="0" />
-            <Index6 Type="Int32" Value="0" />
+            <Index6 Type="Int32" Value="668059569" />
           </jumpKey>
           <warmType Type="NProcUnit.WarmType, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="0" />
           <warnIO Type="System.String[]:System.Array" ElementType="System.String" Dimension="2">
@@ -2520,10 +2581,10 @@
           <nowait Type="Boolean" Value="False" />
           <instctType Type="NProcUnit.ActionTypeList, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="103" />
           <typeName Type="String" Value="发送处理消息" />
-          <name Type="String" Value="消息 Fix2下料 设置吸嘴料盘状态" />
+          <name Type="String" Value="消息 Auto1下料 设置吸嘴料盘状态" />
           <index Type="Int16" Value="3" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="1311707091" />
+          <id Type="Int32" Value="138547895" />
           <fatherID Type="Int32" Value="0" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="" />
@@ -2580,7 +2641,7 @@
           <name Type="String" Value="------结束------" />
           <index Type="Int16" Value="3" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="640932099" />
+          <id Type="Int32" Value="198087843" />
           <fatherID Type="Int32" Value="0" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="" />
@@ -2647,7 +2708,7 @@
           <name Type="String" Value="------开始------" />
           <index Type="Int16" Value="4" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="1167884092" />
+          <id Type="Int32" Value="277266905" />
           <fatherID Type="Int32" Value="0" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="" />
@@ -2708,7 +2769,7 @@
           <name Type="String" Value="------结束------" />
           <index Type="Int16" Value="4" />
           <procID Type="Int32" Value="32" />
-          <id Type="Int32" Value="1317808696" />
+          <id Type="Int32" Value="1858537097" />
           <fatherID Type="Int32" Value="0" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="" />
@@ -2769,8 +2830,8 @@
   <ioWtCnt Type="Int16" Value="1" />
   <startIOCnt Type="Int16" Value="1" />
   <initCount Type="String" Value="1,5" />
-  <name Type="String" Value="Fix2放料流程" />
-  <id Type="Int32" Value="2074231850" />
+  <name Type="String" Value="Auto1放料流程" />
+  <id Type="Int32" Value="702945234" />
   <noInfoLog Type="Boolean" Value="False" />
   <noWarnLog Type="Boolean" Value="False" />
   <noErrorLog Type="Boolean" Value="False" />
