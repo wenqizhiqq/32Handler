@@ -1,0 +1,279 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="LabSWUser.Text" xml:space="preserve">
+    <value>User</value>
+  </data>
+  <data name="Date.Text" xml:space="preserve">
+    <value>2020-06-19</value>
+  </data>
+  <data name="Time.Text" xml:space="preserve">
+    <value>09：20 ：01</value>
+  </data>
+  <data name="label_CompanyName.Text" xml:space="preserve">
+    <value>Công ty TNHH Công nghệ United Dongchuang</value>
+  </data>
+  <data name="label_PhoneNum.Text" xml:space="preserve">
+    <value>Điện thoại: 0769-39026833</value>
+  </data>
+  <data name="labelVersion.Text" xml:space="preserve">
+    <value>Phiên bản: v3.0.0</value>
+  </data>
+  <data name="buttonName.Text" xml:space="preserve">
+    <value>Auto laminating machine</value>
+  </data>
+  <data name="UserLevel0.Text" xml:space="preserve">
+    <value>OP</value>
+  </data>
+  <data name="UserLevel1.Text" xml:space="preserve">
+    <value>Nhà điều hành:</value>
+  </data>
+  <data name="UserLevel2.Text" xml:space="preserve">
+    <value>Quản trị viên:</value>
+  </data>
+  <data name="UserLevel3.Text" xml:space="preserve">
+    <value>Quản trị viên hệ thống:</value>
+  </data>
+  <data name="UserLevel4.Text" xml:space="preserve">
+    <value>Siêu người dùng:</value>
+  </data>
+  <data name="MainView_FormClosing_Msg.Text" xml:space="preserve">
+    <value>Bạn có chắc chắn muốn thoát không?</value>
+  </data>
+  <data name="SetLanguagebyId_Msg.Text" xml:space="preserve">
+    <value>Lỗi ngôn ngữ thiết lập:</value>
+  </data>
+  <data name="Msgbox_Tips.Text" xml:space="preserve">
+    <value>Gợi ý</value>
+  </data>
+  <data name="Msgbox_Warn.Text" xml:space="preserve">
+    <value>Cảnh báo</value>
+  </data>
+  <data name="UnitBtn.Text" xml:space="preserve">
+    <value>Thiết lập đơn vị</value>
+  </data>
+  <data name="VarietyBtn.Text" xml:space="preserve">
+    <value>Thiết lập giống</value>
+  </data>
+  <data name="ModeSetBtn.Text" xml:space="preserve">
+    <value>Thiết lập chế độ</value>
+  </data>
+  <data name="DiagnosisBtn.Text" xml:space="preserve">
+    <value>Chẩn đoán</value>
+  </data>
+  <data name="InfoBtn.Text" xml:space="preserve">
+    <value>Thông tin ghi lại</value>
+  </data>
+  <data name="LoginBtn.Text" xml:space="preserve">
+    <value>Đăng nhập</value>
+  </data>
+  <data name="MaintenanceBtn.Text" xml:space="preserve">
+    <value>Cấu hình bảo trì</value>
+  </data>
+  <data name="TemBtn.Text" xml:space="preserve">
+    <value>Thiết lập nhiệt độ</value>
+  </data>
+  <data name="品种维护" xml:space="preserve">
+    <value>Bảo trì giống</value>
+  </data>
+  <data name="测试模式" xml:space="preserve">
+    <value>Chế độ thử nghiệm</value>
+  </data>
+  <data name="料盘" xml:space="preserve">
+    <value>Đoán đo độ cao thiên thể</value>
+  </data>
+  <data name="测试臂" xml:space="preserve">
+    <value>Kiểm tra cánh tay</value>
+  </data>
+  <data name="测试接口" xml:space="preserve">
+    <value>Kiểm tra giao diện</value>
+  </data>
+  <data name="bin设定" xml:space="preserve">
+    <value>Cài đặt bin</value>
+  </data>
+  <data name="温度" xml:space="preserve">
+    <value>Nhiệt độ</value>
+  </data>
+  <data name="清洁盘" xml:space="preserve">
+    <value>Làm sạch đĩa</value>
+  </data>
+  <data name="速度" xml:space="preserve">
+    <value>Tốc độ</value>
+  </data>
+  <data name="上下料臂" xml:space="preserve">
+    <value>Lên và xuống cánh tay</value>
+  </data>
+  <data name="小车" xml:space="preserve">
+    <value>Ô tô</value>
+  </data>
+  <data name="料盘传送" xml:space="preserve">
+    <value>Chuyển giao vật liệu</value>
+  </data>
+  <data name="进出盘" xml:space="preserve">
+    <value>Truy cập vào đĩa</value>
+  </data>
+  <data name="偏移" xml:space="preserve">
+    <value>Đồ thị xô hẳn về</value>
+  </data>
+  <data name="应用参数至其他品种" xml:space="preserve">
+    <value>Áp dụng các thông số cho các giống khác</value>
+  </data>
+  <data name="安全设定" xml:space="preserve">
+    <value>Cài đặt an ninh</value>
+  </data>
+  <data name="温度偏移" xml:space="preserve">
+    <value>Sự thay đổi nhiệt độ</value>
+  </data>
+  <data name="接触力校准" xml:space="preserve">
+    <value>Liên lạc hiệu chuẩn</value>
+  </data>
+  <data name="StatusDisplayBtn.Text" xml:space="preserve">
+    <value>Trạng thái hiển thị</value>
+  </data>
+  <data name="下料区域" xml:space="preserve">
+    <value>Khu vực tiếp tế</value>
+  </data>
+  <data name="批次数据统计" xml:space="preserve">
+    <value>Lô dữ liệu thống kê</value>
+  </data>
+  <data name="报警统计" xml:space="preserve">
+    <value>Thống kê cảnh sát</value>
+  </data>
+  <data name="料盘分类" xml:space="preserve">
+    <value>Phân loại vật liệu</value>
+  </data>
+  <data name="检测区域" xml:space="preserve">
+    <value>Khu vực phát hiện</value>
+  </data>
+  <data name="测试工位统计_Bin" xml:space="preserve">
+    <value>Số liệu thống kê trạm kiểm tra _Bin</value>
+  </data>
+  <data name="测试工位统计_Site" xml:space="preserve">
+    <value>Số liệu thống kê trạm thử nghiệm _Site</value>
+  </data>
+  <data name="温度检测" xml:space="preserve">
+    <value>Nhiệt độ phát hiện</value>
+  </data>
+  <data name="结果历史" xml:space="preserve">
+    <value>Kết quả lịch sử</value>
+  </data>
+  <data name="进料区域" xml:space="preserve">
+    <value>Khu vực ăn uống</value>
+  </data>
+</root>

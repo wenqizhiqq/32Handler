@@ -1,0 +1,315 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="LabSWUser.Text" xml:space="preserve">
+    <value>User</value>
+  </data>
+  <data name="Date.Text" xml:space="preserve">
+    <value>2020-06-19</value>
+  </data>
+  <data name="Time.Text" xml:space="preserve">
+    <value>09：20 ：01</value>
+  </data>
+  <data name="label_CompanyName.Text" xml:space="preserve">
+    <value>联合东创科技有限公司</value>
+  </data>
+  <data name="label_PhoneNum.Text" xml:space="preserve">
+    <value>电话:0769—39026833</value>
+  </data>
+  <data name="labelVersion.Text" xml:space="preserve">
+    <value>版本号: V3.0.0</value>
+  </data>
+  <data name="buttonName.Text" xml:space="preserve">
+    <value>Auto laminating machine</value>
+  </data>
+  <data name="UserLevel0.Text" xml:space="preserve">
+    <value>OP</value>
+  </data>
+  <data name="UserLevel1.Text" xml:space="preserve">
+    <value>操作员:</value>
+  </data>
+  <data name="UserLevel2.Text" xml:space="preserve">
+    <value>管理员:</value>
+  </data>
+  <data name="UserLevel3.Text" xml:space="preserve">
+    <value>系统管理员:</value>
+  </data>
+  <data name="UserLevel4.Text" xml:space="preserve">
+    <value>超级用户:</value>
+  </data>
+  <data name="MainView_FormClosing_Msg.Text" xml:space="preserve">
+    <value>确定要退出吗？</value>
+  </data>
+  <data name="SetLanguagebyId_Msg.Text" xml:space="preserve">
+    <value>设置语言错误:</value>
+  </data>
+  <data name="Msgbox_Tips.Text" xml:space="preserve">
+    <value>提示</value>
+  </data>
+  <data name="Msgbox_Warn.Text" xml:space="preserve">
+    <value>警告</value>
+  </data>
+  <data name="UnitBtn.Text" xml:space="preserve">
+    <value>单元设定</value>
+  </data>
+  <data name="VarietyBtn.Text" xml:space="preserve">
+    <value>品种设定</value>
+  </data>
+  <data name="DiagnosisBtn.Text" xml:space="preserve">
+    <value>诊断</value>
+  </data>
+  <data name="MaintenanceBtn.Text" xml:space="preserve">
+    <value>维护配置</value>
+  </data>
+  <data name="InfoBtn.Text" xml:space="preserve">
+    <value>信息记录</value>
+  </data>
+  <data name="LoginBtn.Text" xml:space="preserve">
+    <value>登录</value>
+  </data>
+  <data name="TemBtn.Text" xml:space="preserve">
+    <value>温度设定</value>
+  </data>
+  <data name="ModeSetBtn.Text" xml:space="preserve">
+    <value>模式设定</value>
+  </data>
+  <data name="bin设定" xml:space="preserve">
+    <value>bin设定</value>
+  </data>
+  <data name="上下料臂" xml:space="preserve">
+    <value>上下料臂</value>
+  </data>
+  <data name="偏移" xml:space="preserve">
+    <value>偏移</value>
+  </data>
+  <data name="品种维护" xml:space="preserve">
+    <value>品种维护</value>
+  </data>
+  <data name="安全设定" xml:space="preserve">
+    <value>安全设定</value>
+  </data>
+  <data name="小车" xml:space="preserve">
+    <value>小车</value>
+  </data>
+  <data name="应用参数至其他品种" xml:space="preserve">
+    <value>应用参数至其他品种</value>
+  </data>
+  <data name="接触力校准" xml:space="preserve">
+    <value>接触力校准</value>
+  </data>
+  <data name="料盘" xml:space="preserve">
+    <value>料盘</value>
+  </data>
+  <data name="料盘传送" xml:space="preserve">
+    <value>料盘传送</value>
+  </data>
+  <data name="测试接口" xml:space="preserve">
+    <value>测试接口</value>
+  </data>
+  <data name="测试模式" xml:space="preserve">
+    <value>测试模式</value>
+  </data>
+  <data name="测试臂" xml:space="preserve">
+    <value>测试臂</value>
+  </data>
+  <data name="清洁盘" xml:space="preserve">
+    <value>清洁盘</value>
+  </data>
+  <data name="温度" xml:space="preserve">
+    <value>温度</value>
+  </data>
+  <data name="温度偏移" xml:space="preserve">
+    <value>温度偏移</value>
+  </data>
+  <data name="进出盘" xml:space="preserve">
+    <value>进出盘</value>
+  </data>
+  <data name="速度" xml:space="preserve">
+    <value>速度</value>
+  </data>
+  <data name="StatusDisplayBtn.Text" xml:space="preserve">
+    <value>状态显示</value>
+  </data>
+  <data name="下料区域" xml:space="preserve">
+    <value>下料区域</value>
+  </data>
+  <data name="批次数据统计" xml:space="preserve">
+    <value>批次数据统计</value>
+  </data>
+  <data name="报警统计" xml:space="preserve">
+    <value>报警统计</value>
+  </data>
+  <data name="料盘分类" xml:space="preserve">
+    <value>料盘分类</value>
+  </data>
+  <data name="检测区域" xml:space="preserve">
+    <value>检测区域</value>
+  </data>
+  <data name="测试工位统计_Bin" xml:space="preserve">
+    <value>测试工位统计_Bin</value>
+  </data>
+  <data name="测试工位统计_Site" xml:space="preserve">
+    <value>测试工位统计_Site</value>
+  </data>
+  <data name="温度检测" xml:space="preserve">
+    <value>温度检测</value>
+  </data>
+  <data name="结果历史" xml:space="preserve">
+    <value>结果历史</value>
+  </data>
+  <data name="进料区域" xml:space="preserve">
+    <value>进料区域</value>
+  </data>
+  <data name="加载单元设定模块开始" xml:space="preserve">
+    <value>加载单元设定模块开始</value>
+  </data>
+  <data name="加载单元设定模块结束" xml:space="preserve">
+    <value>加载单元设定模块结束</value>
+  </data>
+  <data name="加载品种设定模块开始" xml:space="preserve">
+    <value>加载品种设定模块开始</value>
+  </data>
+  <data name="加载品种设定模块结束" xml:space="preserve">
+    <value>加载品种设定模块结束</value>
+  </data>
+  <data name="加载完成,程序即将打开.." xml:space="preserve">
+    <value>加载完成,程序即将打开..</value>
+  </data>
+  <data name="加载状态显示模块开始" xml:space="preserve">
+    <value>加载状态显示模块开始</value>
+  </data>
+  <data name="加载状态显示模块结束" xml:space="preserve">
+    <value>加载状态显示模块结束</value>
+  </data>
+  <data name="加载维护配置模块开始" xml:space="preserve">
+    <value>加载维护配置模块开始</value>
+  </data>
+  <data name="加载维护配置模块结束" xml:space="preserve">
+    <value>加载维护配置模块结束</value>
+  </data>
+  <data name="加载诊断模块开始" xml:space="preserve">
+    <value>加载诊断模块开始</value>
+  </data>
+  <data name="加载诊断模块结束" xml:space="preserve">
+    <value>加载诊断模块结束</value>
+  </data>
+  <data name="bin良率卡控" xml:space="preserve">
+    <value>bin良率卡控</value>
+  </data>
+</root>

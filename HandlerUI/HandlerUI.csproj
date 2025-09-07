@@ -1,0 +1,1033 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{B11EE3B6-95C1-46B1-95AE-BF3782B9F189}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>HandlerUI</RootNamespace>
+    <AssemblyName>HandlerUI</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>..\bin\AnyCPU\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject />
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ANeuarSys, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\bin\AnyCPU\ANeuarSys.exe</HintPath>
+    </Reference>
+    <Reference Include="log4net, Version=3.2.0.0, Culture=neutral, PublicKeyToken=669e0ddf0bb1aa2a, processorArchitecture=MSIL">
+      <HintPath>..\packages\log4net.3.2.0\lib\net462\log4net.dll</HintPath>
+    </Reference>
+    <Reference Include="NCommon, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\bin\AnyCPU\NCommon.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\bin\AnyCPU\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="NLanguage, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\3.0\3.0\text\HandlerUI\bin\AnyCPU\NLanguage.dll</HintPath>
+    </Reference>
+    <Reference Include="NLicense, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\bin\AnyCPU\NLicense.dll</HintPath>
+    </Reference>
+    <Reference Include="NLog, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\bin\AnyCPU\NLog.dll</HintPath>
+    </Reference>
+    <Reference Include="NMessageBox, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\bin\AnyCPU\NMessageBox.dll</HintPath>
+    </Reference>
+    <Reference Include="NMotionCtrl, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\bin\AnyCPU\NMotionCtrl.dll</HintPath>
+    </Reference>
+    <Reference Include="NProc, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\bin\AnyCPU\NProc.dll</HintPath>
+    </Reference>
+    <Reference Include="NUser, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\bin\AnyCPU\NUser.dll</HintPath>
+    </Reference>
+    <Reference Include="NVarConfig, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\bin\AnyCPU\NVarConfig.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="WindowsBase" />
+    <Reference Include="WindowsFormsIntegration" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="MainUI\AnimateImage.cs" />
+    <Compile Include="MainUI\FormMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainUI\FormMain.Designer.cs">
+      <DependentUpon>FormMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainUI\FormStart.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainUI\FormStart.Designer.cs">
+      <DependentUpon>FormStart.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainUI\MainView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="MainUI\MainView.Designer.cs">
+      <DependentUpon>MainView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainUI\ProgressBarControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="MainUI\ProgressBarControl.Designer.cs">
+      <DependentUpon>ProgressBarControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="MainUI\TrayStatus.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="MainUI\TrayStatus.Designer.cs">
+      <DependentUpon>TrayStatus.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainUI\WpfButton.xaml.cs">
+      <DependentUpon>WpfButton.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="UIOperation\UICommon.cs" />
+    <Compile Include="单元设定\Control\CarryCarSingleView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="单元设定\Control\CarryCarSingleView.Designer.cs">
+      <DependentUpon>CarryCarSingleView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="单元设定\Control\CarryCarView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="单元设定\Control\CarryCarView.Designer.cs">
+      <DependentUpon>CarryCarView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="单元设定\Control\InOutTrayView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="单元设定\Control\InOutTrayView.Designer.cs">
+      <DependentUpon>InOutTrayView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="单元设定\Control\LoadULoadArmSingleView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="单元设定\Control\LoadULoadArmSingleView.Designer.cs">
+      <DependentUpon>LoadULoadArmSingleView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="单元设定\Control\LoadULoadArmView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="单元设定\Control\LoadULoadArmView.Designer.cs">
+      <DependentUpon>LoadULoadArmView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="单元设定\Control\TestArmSetView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="单元设定\Control\TestArmSetView.Designer.cs">
+      <DependentUpon>TestArmSetView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="单元设定\Control\TrayConveyView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="单元设定\Control\TrayConveyView.Designer.cs">
+      <DependentUpon>TrayConveyView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="单元设定\UI\CarryCar.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="单元设定\UI\CarryCar.Designer.cs">
+      <DependentUpon>CarryCar.cs</DependentUpon>
+    </Compile>
+    <Compile Include="单元设定\UI\InOutTray.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="单元设定\UI\InOutTray.Designer.cs">
+      <DependentUpon>InOutTray.cs</DependentUpon>
+    </Compile>
+    <Compile Include="单元设定\UI\LoadULoadArm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="单元设定\UI\LoadULoadArm.Designer.cs">
+      <DependentUpon>LoadULoadArm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="单元设定\UI\TestArmSet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="单元设定\UI\TestArmSet.Designer.cs">
+      <DependentUpon>TestArmSet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="单元设定\UI\TrayConvey.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="单元设定\UI\TrayConvey.Designer.cs">
+      <DependentUpon>TrayConvey.cs</DependentUpon>
+    </Compile>
+    <Compile Include="品种设定\Control\BinSetingGrid.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="品种设定\Control\BinSetingGrid.Designer.cs">
+      <DependentUpon>BinSetingGrid.cs</DependentUpon>
+    </Compile>
+    <Compile Include="品种设定\Control\BinSettingView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="品种设定\Control\BinSettingView.Designer.cs">
+      <DependentUpon>BinSettingView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="品种设定\Control\BinYieldCardControlView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="品种设定\Control\BinYieldCardControlView.Designer.cs">
+      <DependentUpon>BinYieldCardControlView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="品种设定\Control\TempParamView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="品种设定\Control\TempParamView.Designer.cs">
+      <DependentUpon>TempParamView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="品种设定\Control\TestArmView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="品种设定\Control\TestArmView.Designer.cs">
+      <DependentUpon>TestArmView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="品种设定\Control\TestCleanView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="品种设定\Control\TestCleanView.Designer.cs">
+      <DependentUpon>TestCleanView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="品种设定\Control\TestInterfaceView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="品种设定\Control\TestInterfaceView.Designer.cs">
+      <DependentUpon>TestInterfaceView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="品种设定\Control\TestModeView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="品种设定\Control\TestModeView.Designer.cs">
+      <DependentUpon>TestModeView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="品种设定\Control\TrayDefinitionView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="品种设定\Control\TrayDefinitionView.Designer.cs">
+      <DependentUpon>TrayDefinitionView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="品种设定\Control\TrayType.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="品种设定\Control\TrayType.Designer.cs">
+      <DependentUpon>TrayType.cs</DependentUpon>
+    </Compile>
+    <Compile Include="品种设定\Control\VarietyMaintenanceView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="品种设定\Control\VarietyMaintenanceView.Designer.cs">
+      <DependentUpon>VarietyMaintenanceView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="品种设定\UI\BinSetting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="品种设定\UI\BinSetting.Designer.cs">
+      <DependentUpon>BinSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="品种设定\UI\BinYieldCardControl.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="品种设定\UI\BinYieldCardControl.Designer.cs">
+      <DependentUpon>BinYieldCardControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="品种设定\UI\CleanTray.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="品种设定\UI\CleanTray.Designer.cs">
+      <DependentUpon>CleanTray.cs</DependentUpon>
+    </Compile>
+    <Compile Include="品种设定\UI\TempParam.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="品种设定\UI\TempParam.Designer.cs">
+      <DependentUpon>TempParam.cs</DependentUpon>
+    </Compile>
+    <Compile Include="品种设定\UI\TestArm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="品种设定\UI\TestArm.Designer.cs">
+      <DependentUpon>TestArm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="品种设定\UI\TestClean.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="品种设定\UI\TestClean.Designer.cs">
+      <DependentUpon>TestClean.cs</DependentUpon>
+    </Compile>
+    <Compile Include="品种设定\UI\TestInterface.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="品种设定\UI\TestInterface.Designer.cs">
+      <DependentUpon>TestInterface.cs</DependentUpon>
+    </Compile>
+    <Compile Include="品种设定\UI\TestMode.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="品种设定\UI\TestMode.Designer.cs">
+      <DependentUpon>TestMode.cs</DependentUpon>
+    </Compile>
+    <Compile Include="品种设定\UI\TrayDefinition.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="品种设定\UI\TrayDefinition.Designer.cs">
+      <DependentUpon>TrayDefinition.cs</DependentUpon>
+    </Compile>
+    <Compile Include="品种设定\UI\VarietyMaintenance.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="品种设定\UI\VarietyMaintenance.Designer.cs">
+      <DependentUpon>VarietyMaintenance.cs</DependentUpon>
+    </Compile>
+    <Compile Include="温度设定\Control\TempSettingView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="温度设定\Control\TempSettingView.Designer.cs">
+      <DependentUpon>TempSettingView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="温度设定\UI\TempSetting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="温度设定\UI\TempSetting.Designer.cs">
+      <DependentUpon>TempSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="状态显示\Control\LoadRegionView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="状态显示\Control\LoadRegionView.Designer.cs">
+      <DependentUpon>LoadRegionView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="状态显示\Control\MaterialsBtn.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="状态显示\Control\TestRegionView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="状态显示\Control\TestRegionView.Designer.cs">
+      <DependentUpon>TestRegionView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="状态显示\Control\TrayView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="状态显示\Control\TrayView.Designer.cs">
+      <DependentUpon>TrayView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="状态显示\Control\ULoadRegionView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="状态显示\Control\ULoadRegionView.Designer.cs">
+      <DependentUpon>ULoadRegionView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="状态显示\UI\LoadRegion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="状态显示\UI\LoadRegion.Designer.cs">
+      <DependentUpon>LoadRegion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="状态显示\UI\TestRegion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="状态显示\UI\TestRegion.Designer.cs">
+      <DependentUpon>TestRegion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="状态显示\UI\ULoadRegion.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="状态显示\UI\ULoadRegion.Designer.cs">
+      <DependentUpon>ULoadRegion.cs</DependentUpon>
+    </Compile>
+    <Compile Include="维护配置\Control\ContactForceCalibView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="维护配置\Control\ContactForceCalibView.Designer.cs">
+      <DependentUpon>ContactForceCalibView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="维护配置\Control\SafetySettingsView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="维护配置\Control\SafetySettingsView.Designer.cs">
+      <DependentUpon>SafetySettingsView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="维护配置\UI\ContactForceCalib.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="维护配置\UI\ContactForceCalib.Designer.cs">
+      <DependentUpon>ContactForceCalib.cs</DependentUpon>
+    </Compile>
+    <Compile Include="维护配置\UI\SafetySettings.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="维护配置\UI\SafetySettings.Designer.cs">
+      <DependentUpon>SafetySettings.cs</DependentUpon>
+    </Compile>
+    <Compile Include="设定模式\Control\ModeSettingView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="设定模式\Control\ModeSettingView.Designer.cs">
+      <DependentUpon>ModeSettingView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="设定模式\UI\ModeSetting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="设定模式\UI\ModeSetting.Designer.cs">
+      <DependentUpon>ModeSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="诊断\Control\DiagnosisView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="诊断\Control\DiagnosisView.Designer.cs">
+      <DependentUpon>DiagnosisView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="诊断\Control\Diag_LoadULoadArm.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="诊断\Control\Diag_LoadULoadArm.Designer.cs">
+      <DependentUpon>Diag_LoadULoadArm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="诊断\Control\TestArea.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="诊断\Control\TestArea.Designer.cs">
+      <DependentUpon>TestArea.cs</DependentUpon>
+    </Compile>
+    <Compile Include="诊断\UI\Diagnosis.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="诊断\UI\Diagnosis.Designer.cs">
+      <DependentUpon>Diagnosis.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Language\MainUI\FormMain.en-US.resx" />
+    <EmbeddedResource Include="Language\MainUI\FormMain.ja-JP.resx" />
+    <EmbeddedResource Include="Language\MainUI\FormMain.ko-KR.resx" />
+    <EmbeddedResource Include="Language\MainUI\FormMain.resx" />
+    <EmbeddedResource Include="Language\MainUI\FormMain.vi-VN.resx" />
+    <EmbeddedResource Include="Language\MainUI\FormMain.zh-TW.resx" />
+    <EmbeddedResource Include="Language\MainUI\FormStart.en-US.resx" />
+    <EmbeddedResource Include="Language\MainUI\FormStart.ja-JP.resx" />
+    <EmbeddedResource Include="Language\MainUI\FormStart.ko-KR.resx" />
+    <EmbeddedResource Include="Language\MainUI\FormStart.resx" />
+    <EmbeddedResource Include="Language\MainUI\FormStart.vi-VN.resx" />
+    <EmbeddedResource Include="Language\MainUI\FormStart.zh-TW.resx" />
+    <EmbeddedResource Include="Language\MainUI\MainView.en-US.resx" />
+    <EmbeddedResource Include="Language\MainUI\MainView.ja-JP.resx" />
+    <EmbeddedResource Include="Language\MainUI\MainView.ko-KR.resx" />
+    <EmbeddedResource Include="Language\MainUI\MainView.resx" />
+    <EmbeddedResource Include="Language\MainUI\MainView.vi-VN.resx" />
+    <EmbeddedResource Include="Language\MainUI\MainView.zh-TW.resx" />
+    <EmbeddedResource Include="Language\MainUI\TrayStatus.en-US.resx" />
+    <EmbeddedResource Include="Language\MainUI\TrayStatus.ja-JP.resx" />
+    <EmbeddedResource Include="Language\MainUI\TrayStatus.ko-KR.resx" />
+    <EmbeddedResource Include="Language\MainUI\TrayStatus.resx" />
+    <EmbeddedResource Include="Language\MainUI\TrayStatus.vi-VN.resx" />
+    <EmbeddedResource Include="Language\MainUI\TrayStatus.zh-TW.resx" />
+    <EmbeddedResource Include="Language\单元设定\CarryCarSingleView.en-US.resx" />
+    <EmbeddedResource Include="Language\单元设定\CarryCarSingleView.ja-JP.resx" />
+    <EmbeddedResource Include="Language\单元设定\CarryCarSingleView.ko-KR.resx" />
+    <EmbeddedResource Include="Language\单元设定\CarryCarSingleView.resx" />
+    <EmbeddedResource Include="Language\单元设定\CarryCarSingleView.vi-VN.resx" />
+    <EmbeddedResource Include="Language\单元设定\CarryCarSingleView.zh-TW.resx" />
+    <EmbeddedResource Include="Language\单元设定\CarryCarView.en-US.resx" />
+    <EmbeddedResource Include="Language\单元设定\CarryCarView.ja-JP.resx" />
+    <EmbeddedResource Include="Language\单元设定\CarryCarView.ko-KR.resx" />
+    <EmbeddedResource Include="Language\单元设定\CarryCarView.resx" />
+    <EmbeddedResource Include="Language\单元设定\CarryCarView.vi-VN.resx" />
+    <EmbeddedResource Include="Language\单元设定\CarryCarView.zh-TW.resx" />
+    <EmbeddedResource Include="Language\单元设定\InOutTrayView.en-US.resx" />
+    <EmbeddedResource Include="Language\单元设定\InOutTrayView.ja-JP.resx" />
+    <EmbeddedResource Include="Language\单元设定\InOutTrayView.ko-KR.resx" />
+    <EmbeddedResource Include="Language\单元设定\InOutTrayView.resx" />
+    <EmbeddedResource Include="Language\单元设定\InOutTrayView.vi-VN.resx" />
+    <EmbeddedResource Include="Language\单元设定\InOutTrayView.zh-TW.resx" />
+    <EmbeddedResource Include="Language\单元设定\LoadULoadArmSingleView.en-US.resx" />
+    <EmbeddedResource Include="Language\单元设定\LoadULoadArmSingleView.ja-JP.resx" />
+    <EmbeddedResource Include="Language\单元设定\LoadULoadArmSingleView.ko-KR.resx" />
+    <EmbeddedResource Include="Language\单元设定\LoadULoadArmSingleView.resx" />
+    <EmbeddedResource Include="Language\单元设定\LoadULoadArmSingleView.vi-VN.resx" />
+    <EmbeddedResource Include="Language\单元设定\LoadULoadArmSingleView.zh-TW.resx" />
+    <EmbeddedResource Include="Language\单元设定\LoadULoadArmView.en-US.resx" />
+    <EmbeddedResource Include="Language\单元设定\LoadULoadArmView.ja-JP.resx" />
+    <EmbeddedResource Include="Language\单元设定\LoadULoadArmView.ko-KR.resx" />
+    <EmbeddedResource Include="Language\单元设定\LoadULoadArmView.resx" />
+    <EmbeddedResource Include="Language\单元设定\LoadULoadArmView.vi-VN.resx" />
+    <EmbeddedResource Include="Language\单元设定\LoadULoadArmView.zh-TW.resx" />
+    <EmbeddedResource Include="Language\单元设定\TestArmSetView.en-US.resx" />
+    <EmbeddedResource Include="Language\单元设定\TestArmSetView.ja-JP.resx" />
+    <EmbeddedResource Include="Language\单元设定\TestArmSetView.ko-KR.resx" />
+    <EmbeddedResource Include="Language\单元设定\TestArmSetView.resx" />
+    <EmbeddedResource Include="Language\单元设定\TestArmSetView.vi-VN.resx" />
+    <EmbeddedResource Include="Language\单元设定\TestArmSetView.zh-TW.resx" />
+    <EmbeddedResource Include="Language\单元设定\TrayConveyView.en-US.resx" />
+    <EmbeddedResource Include="Language\单元设定\TrayConveyView.ja-JP.resx" />
+    <EmbeddedResource Include="Language\单元设定\TrayConveyView.ko-KR.resx" />
+    <EmbeddedResource Include="Language\单元设定\TrayConveyView.resx" />
+    <EmbeddedResource Include="Language\单元设定\TrayConveyView.vi-VN.resx" />
+    <EmbeddedResource Include="Language\单元设定\TrayConveyView.zh-TW.resx" />
+    <EmbeddedResource Include="Language\品种设定\BinYieldCardControlView.en-US.resx" />
+    <EmbeddedResource Include="Language\品种设定\BinYieldCardControlView.ja-JP.resx" />
+    <EmbeddedResource Include="Language\品种设定\BinYieldCardControlView.ko-KR.resx" />
+    <EmbeddedResource Include="Language\品种设定\BinYieldCardControlView.resx" />
+    <EmbeddedResource Include="Language\品种设定\BinYieldCardControlView.vi-VN.resx" />
+    <EmbeddedResource Include="Language\品种设定\BinYieldCardControlView.zh-TW.resx" />
+    <EmbeddedResource Include="Language\品种设定\TempParamView.en-US.resx" />
+    <EmbeddedResource Include="Language\品种设定\TempParamView.ja-JP.resx" />
+    <EmbeddedResource Include="Language\品种设定\TempParamView.ko-KR.resx" />
+    <EmbeddedResource Include="Language\品种设定\TempParamView.resx" />
+    <EmbeddedResource Include="Language\品种设定\TempParamView.vi-VN.resx" />
+    <EmbeddedResource Include="Language\品种设定\TempParamView.zh-TW.resx" />
+    <EmbeddedResource Include="Language\品种设定\TestArmView.en-US.resx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Language\品种设定\TestArmView.ja-JP.resx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Language\品种设定\TestArmView.ko-KR.resx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Language\品种设定\TestArmView.resx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Language\品种设定\TestArmView.vi-VN.resx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Language\品种设定\TestArmView.zh-TW.resx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Language\品种设定\TestCleanView.en-US.resx" />
+    <EmbeddedResource Include="Language\品种设定\TestCleanView.ja-JP.resx" />
+    <EmbeddedResource Include="Language\品种设定\TestCleanView.ko-KR.resx" />
+    <EmbeddedResource Include="Language\品种设定\TestCleanView.resx" />
+    <EmbeddedResource Include="Language\品种设定\TestCleanView.vi-VN.resx" />
+    <EmbeddedResource Include="Language\品种设定\TestCleanView.zh-TW.resx" />
+    <EmbeddedResource Include="Language\品种设定\TestModeView.en-US.resx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Language\品种设定\TestModeView.ja-JP.resx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Language\品种设定\TestModeView.ko-KR.resx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Language\品种设定\TestModeView.resx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Language\品种设定\TestModeView.vi-VN.resx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Language\品种设定\TestModeView.zh-TW.resx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Language\品种设定\TrayDefinitionView.en-US.resx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Language\品种设定\TrayDefinitionView.ja-JP.resx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Language\品种设定\TrayDefinitionView.ko-KR.resx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Language\品种设定\TrayDefinitionView.resx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Language\品种设定\TrayDefinitionView.vi-VN.resx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Language\品种设定\TrayDefinitionView.zh-TW.resx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Language\品种设定\TrayType.en-US.resx" />
+    <EmbeddedResource Include="Language\品种设定\TrayType.ja-JP.resx" />
+    <EmbeddedResource Include="Language\品种设定\TrayType.ko-KR.resx" />
+    <EmbeddedResource Include="Language\品种设定\TrayType.resx" />
+    <EmbeddedResource Include="Language\品种设定\TrayType.vi-VN.resx" />
+    <EmbeddedResource Include="Language\品种设定\TrayType.zh-TW.resx" />
+    <EmbeddedResource Include="Language\品种设定\VarietyMaintenanceView.en-US.resx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Language\品种设定\VarietyMaintenanceView.ja-JP.resx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Language\品种设定\VarietyMaintenanceView.ko-KR.resx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Language\品种设定\VarietyMaintenanceView.resx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Language\品种设定\VarietyMaintenanceView.vi-VN.resx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Language\品种设定\VarietyMaintenanceView.zh-TW.resx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Language\温度设定\TempSettingView.en-US.resx" />
+    <EmbeddedResource Include="Language\温度设定\TempSettingView.ja-JP.resx" />
+    <EmbeddedResource Include="Language\温度设定\TempSettingView.ko-KR.resx" />
+    <EmbeddedResource Include="Language\温度设定\TempSettingView.resx" />
+    <EmbeddedResource Include="Language\温度设定\TempSettingView.vi-VN.resx" />
+    <EmbeddedResource Include="Language\温度设定\TempSettingView.zh-TW.resx" />
+    <EmbeddedResource Include="Language\状态显示\LoadRegionView.en-US.resx" />
+    <EmbeddedResource Include="Language\状态显示\LoadRegionView.ja-JP.resx" />
+    <EmbeddedResource Include="Language\状态显示\LoadRegionView.ko-KR.resx" />
+    <EmbeddedResource Include="Language\状态显示\LoadRegionView.resx" />
+    <EmbeddedResource Include="Language\状态显示\LoadRegionView.vi-VN.resx" />
+    <EmbeddedResource Include="Language\状态显示\LoadRegionView.zh-TW.resx" />
+    <EmbeddedResource Include="Language\状态显示\TestRegionView.en-US.resx" />
+    <EmbeddedResource Include="Language\状态显示\TestRegionView.ja-JP.resx" />
+    <EmbeddedResource Include="Language\状态显示\TestRegionView.ko-KR.resx" />
+    <EmbeddedResource Include="Language\状态显示\TestRegionView.resx" />
+    <EmbeddedResource Include="Language\状态显示\TestRegionView.vi-VN.resx" />
+    <EmbeddedResource Include="Language\状态显示\TestRegionView.zh-TW.resx" />
+    <EmbeddedResource Include="Language\状态显示\ULoadRegionView.en-US.resx" />
+    <EmbeddedResource Include="Language\状态显示\ULoadRegionView.ja-JP.resx" />
+    <EmbeddedResource Include="Language\状态显示\ULoadRegionView.ko-KR.resx" />
+    <EmbeddedResource Include="Language\状态显示\ULoadRegionView.resx" />
+    <EmbeddedResource Include="Language\状态显示\ULoadRegionView.vi-VN.resx" />
+    <EmbeddedResource Include="Language\状态显示\ULoadRegionView.zh-TW.resx" />
+    <EmbeddedResource Include="Language\维护配置\SafetySettingsView.en-US.resx" />
+    <EmbeddedResource Include="Language\维护配置\SafetySettingsView.ja-JP.resx" />
+    <EmbeddedResource Include="Language\维护配置\SafetySettingsView.ko-KR.resx" />
+    <EmbeddedResource Include="Language\维护配置\SafetySettingsView.resx" />
+    <EmbeddedResource Include="Language\维护配置\SafetySettingsView.vi-VN.resx" />
+    <EmbeddedResource Include="Language\维护配置\SafetySettingsView.zh-TW.resx" />
+    <EmbeddedResource Include="Language\设定模式\ModeSettingView.en-US.resx" />
+    <EmbeddedResource Include="Language\设定模式\ModeSettingView.ja-JP.resx" />
+    <EmbeddedResource Include="Language\设定模式\ModeSettingView.ko-KR.resx" />
+    <EmbeddedResource Include="Language\设定模式\ModeSettingView.resx" />
+    <EmbeddedResource Include="Language\设定模式\ModeSettingView.vi-VN.resx" />
+    <EmbeddedResource Include="Language\设定模式\ModeSettingView.zh-TW.resx" />
+    <EmbeddedResource Include="Language\诊断\DiagnosisView.en-US.resx" />
+    <EmbeddedResource Include="Language\诊断\DiagnosisView.ja-JP.resx" />
+    <EmbeddedResource Include="Language\诊断\DiagnosisView.ko-KR.resx" />
+    <EmbeddedResource Include="Language\诊断\DiagnosisView.resx" />
+    <EmbeddedResource Include="Language\诊断\DiagnosisView.vi-VN.resx" />
+    <EmbeddedResource Include="Language\诊断\DiagnosisView.zh-TW.resx" />
+    <EmbeddedResource Include="Language\诊断\Diag_LoadULoadArm.en-US.resx" />
+    <EmbeddedResource Include="Language\诊断\Diag_LoadULoadArm.ja-JP.resx" />
+    <EmbeddedResource Include="Language\诊断\Diag_LoadULoadArm.ko-KR.resx" />
+    <EmbeddedResource Include="Language\诊断\Diag_LoadULoadArm.resx" />
+    <EmbeddedResource Include="Language\诊断\Diag_LoadULoadArm.vi-VN.resx" />
+    <EmbeddedResource Include="Language\诊断\Diag_LoadULoadArm.zh-TW.resx" />
+    <EmbeddedResource Include="Language\诊断\TestArea.en-US.resx" />
+    <EmbeddedResource Include="Language\诊断\TestArea.ja-JP.resx" />
+    <EmbeddedResource Include="Language\诊断\TestArea.ko-KR.resx" />
+    <EmbeddedResource Include="Language\诊断\TestArea.resx" />
+    <EmbeddedResource Include="Language\诊断\TestArea.vi-VN.resx" />
+    <EmbeddedResource Include="Language\诊断\TestArea.zh-TW.resx" />
+    <EmbeddedResource Include="MainUI\FormMain.resx">
+      <DependentUpon>FormMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainUI\FormStart.resx">
+      <DependentUpon>FormStart.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainUI\MainView.resx">
+      <DependentUpon>MainView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainUI\ProgressBarControl.resx">
+      <DependentUpon>ProgressBarControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="MainUI\TrayStatus.resx">
+      <DependentUpon>TrayStatus.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="单元设定\Control\CarryCarSingleView.resx">
+      <DependentUpon>CarryCarSingleView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="单元设定\Control\CarryCarView.resx">
+      <DependentUpon>CarryCarView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="单元设定\Control\InOutTrayView.resx">
+      <DependentUpon>InOutTrayView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="单元设定\Control\LoadULoadArmSingleView.resx">
+      <DependentUpon>LoadULoadArmSingleView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="单元设定\Control\LoadULoadArmView.resx">
+      <DependentUpon>LoadULoadArmView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="单元设定\Control\TestArmSetView.resx">
+      <DependentUpon>TestArmSetView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="单元设定\Control\TrayConveyView.resx">
+      <DependentUpon>TrayConveyView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="单元设定\UI\CarryCar.resx">
+      <DependentUpon>CarryCar.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="单元设定\UI\InOutTray.resx">
+      <DependentUpon>InOutTray.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="单元设定\UI\LoadULoadArm.resx">
+      <DependentUpon>LoadULoadArm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="单元设定\UI\TestArmSet.resx">
+      <DependentUpon>TestArmSet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="单元设定\UI\TrayConvey.resx">
+      <DependentUpon>TrayConvey.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="品种设定\Control\BinSetingGrid.resx">
+      <DependentUpon>BinSetingGrid.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="品种设定\Control\BinSettingView.resx">
+      <DependentUpon>BinSettingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="品种设定\Control\BinYieldCardControlView.resx">
+      <DependentUpon>BinYieldCardControlView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="品种设定\Control\TempParamView.resx">
+      <DependentUpon>TempParamView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="品种设定\Control\TestArmView.resx">
+      <DependentUpon>TestArmView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="品种设定\Control\TestCleanView.resx">
+      <DependentUpon>TestCleanView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="品种设定\Control\TestInterfaceView.resx">
+      <DependentUpon>TestInterfaceView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="品种设定\Control\TestModeView.resx">
+      <DependentUpon>TestModeView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="品种设定\Control\TrayDefinitionView.resx">
+      <DependentUpon>TrayDefinitionView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="品种设定\Control\TrayType.resx">
+      <DependentUpon>TrayType.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="品种设定\Control\VarietyMaintenanceView.resx">
+      <DependentUpon>VarietyMaintenanceView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="品种设定\UI\BinSetting.resx">
+      <DependentUpon>BinSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="品种设定\UI\BinYieldCardControl.resx">
+      <DependentUpon>BinYieldCardControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="品种设定\UI\CleanTray.resx">
+      <DependentUpon>CleanTray.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="品种设定\UI\TempParam.resx">
+      <DependentUpon>TempParam.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="品种设定\UI\TestArm.resx">
+      <DependentUpon>TestArm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="品种设定\UI\TestClean.resx">
+      <DependentUpon>TestClean.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="品种设定\UI\TestInterface.resx">
+      <DependentUpon>TestInterface.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="品种设定\UI\TestMode.resx">
+      <DependentUpon>TestMode.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="品种设定\UI\TrayDefinition.resx">
+      <DependentUpon>TrayDefinition.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="品种设定\UI\VarietyMaintenance.resx">
+      <DependentUpon>VarietyMaintenance.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="状态显示\Control\LoadRegionView.resx">
+      <DependentUpon>LoadRegionView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="状态显示\Control\TestRegionView.resx">
+      <DependentUpon>TestRegionView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="状态显示\Control\TrayView.resx">
+      <DependentUpon>TrayView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="状态显示\Control\ULoadRegionView.resx">
+      <DependentUpon>ULoadRegionView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="状态显示\UI\LoadRegion.resx">
+      <DependentUpon>LoadRegion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="状态显示\UI\TestRegion.resx">
+      <DependentUpon>TestRegion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="状态显示\UI\ULoadRegion.resx">
+      <DependentUpon>ULoadRegion.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="维护配置\Control\ContactForceCalibView.resx">
+      <DependentUpon>ContactForceCalibView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="维护配置\Control\SafetySettingsView.resx">
+      <DependentUpon>SafetySettingsView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="维护配置\UI\ContactForceCalib.resx">
+      <DependentUpon>ContactForceCalib.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="维护配置\UI\SafetySettings.resx">
+      <DependentUpon>SafetySettings.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="设定模式\Control\ModeSettingView.resx">
+      <DependentUpon>ModeSettingView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="设定模式\UI\ModeSetting.resx">
+      <DependentUpon>ModeSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="诊断\Control\DiagnosisView.resx">
+      <DependentUpon>DiagnosisView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="诊断\Control\Diag_LoadULoadArm.resx">
+      <DependentUpon>Diag_LoadULoadArm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="诊断\Control\TestArea.resx">
+      <DependentUpon>TestArea.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="诊断\UI\Diagnosis.resx">
+      <DependentUpon>Diagnosis.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Language\使能设定\" />
+    <Folder Include="Language\信息记录\" />
+    <Folder Include="Language\电机归零\" />
+    <Folder Include="信息记录\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Page Include="MainUI\WpfButton.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\2X4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\2X6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\2X8.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\bin设定.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\EW.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\测试臂.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\测试接口.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\测试模式.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\单元设定.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\登录.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\料盘.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\品种维护.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\清洁盘.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\维护配置.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\信息记录.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\账号诊断.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\loading-gif.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\TrayType_TraySize.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\品种设定-温度.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\品种设定.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\单元设定_测试臂.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\单元设定_进出p盘.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\单元设定_料盘传送.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\单元设定_偏移.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\单元设定_上下料臂.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\单元设定_速度.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\单元设定_小车.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\单元设定_转移参数.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\模式设定.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\温度设定.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\多语言.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\维护配置_安全设定.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\维护配置_接触力校准.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\维护配置_温度偏移.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\状态显示.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\状态显示-报警统计.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\状态显示-测试工位统计Bin.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\状态显示-测试工位统计Site.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\状态显示-出料区域.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\状态显示-进料区域.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\状态显示-历史结果.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\状态显示-料盘分类.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\状态显示-批次数据统计.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\状态显示-温度检测.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\状态显示-下料区域.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\状态显示-检测区域.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\HandlerData\HandlerData.csproj">
+      <Project>{469CC5D9-A21A-492A-A520-81E0F1686F76}</Project>
+      <Name>HandlerData</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\HandlerLog\HandlerLog.csproj">
+      <Project>{739b59ed-0f0c-47cd-b3c7-87c680ebcd88}</Project>
+      <Name>HandlerLog</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\HDataBase\HandlerDB.csproj">
+      <Project>{6FA7B641-9C29-491A-B03E-C3EC7120B683}</Project>
+      <Name>HandlerDB</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Bin良率卡控.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
