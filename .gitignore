@@ -293,3 +293,8 @@ Gitee 是 OSCHINA 推出的基于 Git 的代码托管平台（同时支持 SVN�
 /bin/AnyCPU/data/EcatInit.bas
 /bin/AnyCPU/zmc/EcatInit.bas
 /.vs
+/HandlerData/.vs
+/HandlerLog
+/HandlerUI/.vs
+/HDataBase/.vs
+/NsDemo/.vs
