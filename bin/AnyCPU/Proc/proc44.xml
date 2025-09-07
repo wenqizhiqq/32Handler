@@ -857,6 +857,7 @@
           <procID Type="Int32" Value="7" />
           <id Type="Int32" Value="123399741" />
           <fatherID Type="Int32" Value="0" />
+          <wMsgID Type="String" Value="30021" />
           <descMsg Type="String" Value="" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="44-03-01" />
@@ -919,7 +920,6 @@
           <comm1 Type="Double" Value="1" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
-          <wMsgID Type="String" Value="30021" />
         </Index2>
         <Index3 Type="NProcUnit.N1Home, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <stationID Type="Int16" Value="14" />
@@ -952,6 +952,7 @@
           <procID Type="Int32" Value="7" />
           <id Type="Int32" Value="2122638793" />
           <fatherID Type="Int32" Value="0" />
+          <wMsgID Type="String" Value="30022" />
           <descMsg Type="String" Value="" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="44-03-02" />
@@ -1014,7 +1015,6 @@
           <comm1 Type="Double" Value="14" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
-          <wMsgID Type="String" Value="30022" />
         </Index3>
         <Index4 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <orcAddr Type="Int32" Value="-1" />
@@ -10555,6 +10555,7 @@
           <procID Type="Int32" Value="7" />
           <id Type="Int32" Value="959174232" />
           <fatherID Type="Int32" Value="0" />
+          <wMsgID Type="String" Value="30022" />
           <descMsg Type="String" Value="" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="44-10-15" />
@@ -10617,7 +10618,6 @@
           <comm1 Type="Double" Value="14" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
-          <wMsgID Type="String" Value="30022" />
         </Index16>
         <Index17 Type="NProcUnit.N2ToPoint, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <stationID Type="Int16" Value="14" />
@@ -10625,7 +10625,7 @@
           <stationName Type="String" Value="出空盘仓流水线" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="-1" />
+            <Index1 Type="Int32" Value="3" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
@@ -12910,6 +12910,7 @@
           <procID Type="Int32" Value="7" />
           <id Type="Int32" Value="235660134" />
           <fatherID Type="Int32" Value="0" />
+          <wMsgID Type="String" Value="30022" />
           <descMsg Type="String" Value="" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="44-11-17" />
@@ -12972,7 +12973,6 @@
           <comm1 Type="Double" Value="14" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
-          <wMsgID Type="String" Value="30022" />
         </Index18>
         <Index19 Type="NProcUnit.N2ToPoint, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <stationID Type="Int16" Value="14" />
@@ -12980,7 +12980,7 @@
           <stationName Type="String" Value="出空盘仓流水线" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="-1" />
+            <Index1 Type="Int32" Value="3" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
@@ -13921,6 +13921,7 @@
           <procID Type="Int32" Value="7" />
           <id Type="Int32" Value="1773441014" />
           <fatherID Type="Int32" Value="0" />
+          <wMsgID Type="String" Value="30021" />
           <descMsg Type="String" Value="" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="44-12-05" />
@@ -13983,7 +13984,6 @@
           <comm1 Type="Double" Value="14" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
-          <wMsgID Type="String" Value="30021" />
         </Index6>
         <Index7 Type="NProcUnit.N2ToPoint, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <stationID Type="Int16" Value="14" />
@@ -13991,7 +13991,7 @@
           <stationName Type="String" Value="出空盘仓流水线" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="-1" />
+            <Index1 Type="Int32" Value="3" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
@@ -14932,6 +14932,7 @@
           <procID Type="Int32" Value="7" />
           <id Type="Int32" Value="1170886107" />
           <fatherID Type="Int32" Value="0" />
+          <wMsgID Type="String" Value="30021" />
           <descMsg Type="String" Value="" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="44-13-05" />
@@ -14994,7 +14995,6 @@
           <comm1 Type="Double" Value="14" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
-          <wMsgID Type="String" Value="30021" />
         </Index6>
         <Index7 Type="NProcUnit.N2ToPoint, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <stationID Type="Int16" Value="14" />
@@ -15002,7 +15002,7 @@
           <stationName Type="String" Value="出空盘仓流水线" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="-1" />
+            <Index1 Type="Int32" Value="3" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
@@ -15943,6 +15943,7 @@
           <procID Type="Int32" Value="7" />
           <id Type="Int32" Value="1918825765" />
           <fatherID Type="Int32" Value="0" />
+          <wMsgID Type="String" Value="30021" />
           <descMsg Type="String" Value="" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="44-13-05" />
@@ -16005,7 +16006,6 @@
           <comm1 Type="Double" Value="14" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
-          <wMsgID Type="String" Value="30021" />
         </Index6>
         <Index7 Type="NProcUnit.N2ToPoint, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <stationID Type="Int16" Value="14" />
@@ -16013,7 +16013,7 @@
           <stationName Type="String" Value="出空盘仓流水线" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="-1" />
+            <Index1 Type="Int32" Value="3" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">

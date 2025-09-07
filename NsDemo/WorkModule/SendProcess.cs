@@ -2572,7 +2572,13 @@ namespace NsDemo.WorkModule
 
             #endregion
 
+ 
         }
+
+
+
+
+
         /// <summary>
         /// 温度盘 1 2 是否可放料
         /// </summary>
