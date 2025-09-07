@@ -1229,47 +1229,35 @@ namespace HandlerData.Trays
             //}
         }
         /// <summary>
-        /// 设置料盘点位
+        /// 设置料盘点位 变距点位
         /// </summary>
-        /// <param name="stationId"></param>
-        /// <param name="startRowOffset"></param>
-        /// <param name="startColOffset"></param>
-        protected void SetTryPoint(short stationId, double startRowOffset, double startColOffset)
+        /// <param name="XYStationId">料盘点XY工站ID</param>
+        /// <param name="VdStationId">变距XY工站ID</param>
+        /// <param name="startRowOffset">X起点</param>
+        /// <param name="startColOffset">Y起点</param>
+        protected void SetTryPoint(short XYStationId, /*string XYPointName, short VdStationId,*/ double startRowOffset, double startColOffset)
         {
             try
             {
-                //NPoint standardPt = new NPoint();//基准点
-                //NPoint LeftUpPt = new NPoint();// 左上
-                //NPoint RightUpPt = new NPoint();//右上
-                //NPoint LeftDownPt = new NPoint();//左下
-                //NPoint RightDownPt = new NPoint();//右下
-                //standardPt.name = _TrayName + "_基准点";
-                //LeftUpPt.name = _TrayName + "_左上";
-                //RightUpPt.name = _TrayName + "_右上";
-                //LeftDownPt.name = _TrayName + "_左下";
-                //RightDownPt.name = _TrayName + "_右下";
-                //_Motion.GetPoint(stationId, ref standardPt);
-                //_Motion.GetPoint(stationId, ref LeftUpPt);
-                //_Motion.GetPoint(stationId, ref RightUpPt);
-                //_Motion.GetPoint(stationId, ref LeftDownPt);
-                //_Motion.GetPoint(stationId, ref RightDownPt);
-                ////左上
-                //LeftUpPt.pos[0] = standardPt.pos[0] + startRowOffset;
-                //LeftUpPt.pos[1] = standardPt.pos[1] + startColOffset;
-                ////右上
-                //RightUpPt.pos[0] = LeftUpPt.pos[0] + _RowOffset * (_Row - 1);
-                //RightUpPt.pos[1] = LeftUpPt.pos[1];
-                ////左下
-                //LeftDownPt.pos[0] = LeftUpPt.pos[0];
-                //LeftDownPt.pos[1] = LeftUpPt.pos[1] + _ColOffset * (_Col - 1);
-                ////右下
-                //RightDownPt.pos[0] = LeftUpPt.pos[0] + _RowOffset * (_Row - 1);
-                //RightDownPt.pos[1] = LeftUpPt.pos[1] + _ColOffset * (_Col - 1);
+                #region 计算料盘点点位
 
-                //_Motion.SetPoint(stationId, LeftUpPt);
-                //_Motion.SetPoint(stationId, RightUpPt);
-                //_Motion.SetPoint(stationId, LeftDownPt);
-                //_Motion.SetPoint(stationId, RightDownPt);
+                NPoint nPoint = new NPoint(); //标准块第二排第三个吸嘴示教点
+                //nPoint.name = XYPointName;
+                _Motion.GetPoint(XYStationId, ref nPoint);
+
+               
+                //计算第一个吸嘴标准块点位
+                nPoint.pos[0] += _RowOffset * 2;
+                nPoint.pos[1] -= _ColOffset * 1;
+                //计算第一个吸嘴对应料盘顶点位置
+
+                double xoffset = 1;//孔到料盘边缘X方向的距离 
+                double yoffset = 1;//孔到料盘边缘X方向的距离 
+                
+                  
+
+
+                #endregion
             }
             catch (Exception ex)
             {

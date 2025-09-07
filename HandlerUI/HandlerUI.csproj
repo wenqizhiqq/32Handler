@@ -1029,5 +1029,8 @@
   <ItemGroup>
     <None Include="Resources\Bin良率卡控.png" />
   </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\1X2.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
