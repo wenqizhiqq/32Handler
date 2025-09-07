@@ -17,7 +17,6 @@ namespace NsDemo
         [STAThread]
         static void Main()
         {
-			//77
             try
             {
                 using (System.Threading.Mutex mx = new System.Threading.Mutex(true, "e2d6cdc5-5b55-412c-9e88-f82a7ace810e"))

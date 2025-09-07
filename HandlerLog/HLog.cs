@@ -21,7 +21,7 @@ namespace HandlerLog
         public static HLog Instance { get { return _instance; } }
         private static readonly HLog _instance = new HLog();
         /// <summary>
-        /// 变量11
+        /// 变量
         /// </summary>
         private VarInteface m_reg = VarInteface.GetInstance();
         private HLog()
