@@ -30,10 +30,10 @@
         {
             this.tabControl1 = new System.Windows.Forms.TabControl();
             this.tabPage1 = new System.Windows.Forms.TabPage();
-            this.tabPage2 = new System.Windows.Forms.TabPage();
-            this.button1 = new System.Windows.Forms.Button();
             this.carryCarSingleView1 = new HandlerUI.单元设定.Control.CarryCarSingleView();
+            this.tabPage2 = new System.Windows.Forms.TabPage();
             this.carryCarSingleView2 = new HandlerUI.单元设定.Control.CarryCarSingleView();
+            this.button1 = new System.Windows.Forms.Button();
             this.tabControl1.SuspendLayout();
             this.tabPage1.SuspendLayout();
             this.tabPage2.SuspendLayout();
@@ -43,6 +43,7 @@
             // 
             this.tabControl1.Controls.Add(this.tabPage1);
             this.tabControl1.Controls.Add(this.tabPage2);
+            this.tabControl1.Cursor = System.Windows.Forms.Cursors.Hand;
             this.tabControl1.Location = new System.Drawing.Point(0, 0);
             this.tabControl1.Name = "tabControl1";
             this.tabControl1.SelectedIndex = 0;
@@ -60,6 +61,13 @@
             this.tabPage1.Text = "上料";
             this.tabPage1.UseVisualStyleBackColor = true;
             // 
+            // carryCarSingleView1
+            // 
+            this.carryCarSingleView1.Location = new System.Drawing.Point(3, 3);
+            this.carryCarSingleView1.Name = "carryCarSingleView1";
+            this.carryCarSingleView1.Size = new System.Drawing.Size(358, 109);
+            this.carryCarSingleView1.TabIndex = 0;
+            // 
             // tabPage2
             // 
             this.tabPage2.Controls.Add(this.carryCarSingleView2);
@@ -71,23 +79,6 @@
             this.tabPage2.Text = "下料";
             this.tabPage2.UseVisualStyleBackColor = true;
             // 
-            // button1
-            // 
-            this.button1.Location = new System.Drawing.Point(144, 134);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(75, 23);
-            this.button1.TabIndex = 1;
-            this.button1.Text = "应用";
-            this.button1.UseVisualStyleBackColor = true;
-            this.button1.Click += new System.EventHandler(this.button1_Click);
-            // 
-            // carryCarSingleView1
-            // 
-            this.carryCarSingleView1.Location = new System.Drawing.Point(3, 3);
-            this.carryCarSingleView1.Name = "carryCarSingleView1";
-            this.carryCarSingleView1.Size = new System.Drawing.Size(358, 109);
-            this.carryCarSingleView1.TabIndex = 0;
-            // 
             // carryCarSingleView2
             // 
             this.carryCarSingleView2.Dock = System.Windows.Forms.DockStyle.Fill;
@@ -96,14 +87,24 @@
             this.carryCarSingleView2.Size = new System.Drawing.Size(354, 100);
             this.carryCarSingleView2.TabIndex = 0;
             // 
+            // button1
+            // 
+            this.button1.Font = new System.Drawing.Font("宋体", 12F);
+            this.button1.Location = new System.Drawing.Point(148, 138);
+            this.button1.Name = "button1";
+            this.button1.Size = new System.Drawing.Size(90, 34);
+            this.button1.TabIndex = 1;
+            this.button1.Text = "应用";
+            this.button1.UseVisualStyleBackColor = true;
+            this.button1.Click += new System.EventHandler(this.button1_Click);
+            // 
             // CarryCarView
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 12F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
             this.Controls.Add(this.button1);
             this.Controls.Add(this.tabControl1);
             this.Name = "CarryCarView";
-            this.Size = new System.Drawing.Size(371, 171);
+            this.Size = new System.Drawing.Size(371, 180);
             this.tabControl1.ResumeLayout(false);
             this.tabPage1.ResumeLayout(false);
             this.tabPage2.ResumeLayout(false);

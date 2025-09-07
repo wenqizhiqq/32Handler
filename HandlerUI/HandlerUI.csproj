@@ -86,6 +86,10 @@
     </Reference>
     <Reference Include="PresentationCore" />
     <Reference Include="PresentationFramework" />
+    <Reference Include="SunnyUI, Version=3.8.6.0, Culture=neutral, PublicKeyToken=27d7d2e821d97aeb, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\bin\AnyCPU\SunnyUI.dll</HintPath>
+    </Reference>
     <Reference Include="System" />
     <Reference Include="System.Configuration" />
     <Reference Include="System.Core" />
@@ -1013,6 +1017,10 @@
     <None Include="Resources\状态显示-检测区域.png" />
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="..\EW.Hanlder.Common\EW.Hanlder.Common.csproj">
+      <Project>{e8f46d5c-9892-4b58-88e4-33ff68d97f01}</Project>
+      <Name>EW.Hanlder.Common</Name>
+    </ProjectReference>
     <ProjectReference Include="..\HandlerData\HandlerData.csproj">
       <Project>{469CC5D9-A21A-492A-A520-81E0F1686F76}</Project>
       <Name>HandlerData</Name>

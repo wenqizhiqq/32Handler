@@ -1,0 +1,10 @@
+G:\1.东创\3.项目\4.32Handler\32-handler\bin\AnyCPU\HandlerDB.dll.config
+G:\1.东创\3.项目\4.32Handler\32-handler\bin\AnyCPU\HandlerDB.dll
+G:\1.东创\3.项目\4.32Handler\32-handler\bin\AnyCPU\HandlerDB.pdb
+G:\1.东创\3.项目\4.32Handler\32-handler\HDataBase\obj\Debug\HandlerDB.csproj.AssemblyReference.cache
+G:\1.东创\3.项目\4.32Handler\32-handler\HDataBase\obj\Debug\HandlerDB.Properties.Resources.resources
+G:\1.东创\3.项目\4.32Handler\32-handler\HDataBase\obj\Debug\HandlerDB.csproj.GenerateResource.cache
+G:\1.东创\3.项目\4.32Handler\32-handler\HDataBase\obj\Debug\HandlerDB.csproj.CoreCompileInputs.cache
+G:\1.东创\3.项目\4.32Handler\32-handler\HDataBase\obj\Debug\HandlerDB.csproj.Up2Date
+G:\1.东创\3.项目\4.32Handler\32-handler\HDataBase\obj\Debug\HandlerDB.dll
+G:\1.东创\3.项目\4.32Handler\32-handler\HDataBase\obj\Debug\HandlerDB.pdb

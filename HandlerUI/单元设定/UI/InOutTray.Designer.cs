@@ -33,17 +33,20 @@
             // 
             // inOutTrayView1
             // 
+            this.inOutTrayView1._ChangeTrayType = new string[] {
+        "Manual",
+        "Auto"};
             this.inOutTrayView1.Dock = System.Windows.Forms.DockStyle.Fill;
             this.inOutTrayView1.Location = new System.Drawing.Point(0, 0);
             this.inOutTrayView1.Name = "inOutTrayView1";
-            this.inOutTrayView1.Size = new System.Drawing.Size(294, 528);
+            this.inOutTrayView1.Size = new System.Drawing.Size(512, 369);
             this.inOutTrayView1.TabIndex = 0;
             // 
             // InOutTray
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 12F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(294, 528);
+            this.ClientSize = new System.Drawing.Size(512, 369);
             this.Controls.Add(this.inOutTrayView1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.MaximizeBox = false;

@@ -113,6 +113,10 @@
   </ItemGroup>
   <ItemGroup />
   <ItemGroup>
+    <ProjectReference Include="..\EW.Hanlder.Common\EW.Hanlder.Common.csproj">
+      <Project>{e8f46d5c-9892-4b58-88e4-33ff68d97f01}</Project>
+      <Name>EW.Hanlder.Common</Name>
+    </ProjectReference>
     <ProjectReference Include="..\HandlerLog\HandlerLog.csproj">
       <Project>{739B59ED-0F0C-47CD-B3C7-87C680EBCD88}</Project>
       <Name>HandlerLog</Name>

@@ -1,4 +1,5 @@
-﻿using HandlerData.FileOperation;
+﻿using EW.Hanlder.Common.Commons;
+using HandlerData.FileOperation;
 using HandlerData.UIData;
 using HandlerUI.UIOperation;
 using System;
@@ -36,6 +37,11 @@ namespace HandlerUI.单元设定.Control
             HandlerInfo.Instance._UnitSetInfo._TrayConveyInfo = info;
             HandlerInfo.Instance.SaveUnitSetInfo();
 
+        }
+
+        private void textBox1_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            TextBoxKeyPressHelper.TextBox_NumberKeyPress(sender, e);
         }
     }
 }
