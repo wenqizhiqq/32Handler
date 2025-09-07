@@ -144,6 +144,10 @@ namespace HandlerUI.品种设定.Control
         private void LoadImages()
         {
             _ImagePaths.Clear();
+            Image img1X2 = HandlerUI.Properties.Resources._1X2;
+            img1X2.Tag = "1X2";
+            _ImagePaths.Add(img1X2);
+
             Image img2X4 = HandlerUI.Properties.Resources._2X4;
             img2X4.Tag = "2X4"; 
             _ImagePaths.Add(img2X4); 
@@ -283,6 +287,8 @@ namespace HandlerUI.品种设定.Control
                 string[] rowTitles = { "ArmA - A", "ArmA - B", "ArmB - A", "ArmB - B" };
                 foreach (string title in rowTitles)
                 {
+                    if (_TestRow == 1 && (title == rowTitles[1] || title == rowTitles[3]))
+                        continue;
                     int rowIndex = dataGridView.Rows.Add();
                     dataGridView.Rows[rowIndex].Cells["RowTitle"].Value = title;
                     for (int col = 1; col < dataGridView.ColumnCount; col++)

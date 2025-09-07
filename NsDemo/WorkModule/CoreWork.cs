@@ -50,6 +50,7 @@ namespace NsDemo.WorkModule
         private readonly object m_BackCarryLock = new object();
 
         private readonly object m_LoadAreaLock = new object();
+        private readonly object m_CheckAreaLock = new object();
         private readonly object m_ULoadAreaLock = new object();
 
         public static CoreWork Instance { get; private set; }
@@ -625,6 +626,42 @@ namespace NsDemo.WorkModule
             }
             return 1;
         }
+        /// <summary>
+        /// 检测区位置上锁，   返回 0上锁成功， 1 失败 
+        /// </summary>
+        /// <param name="id">0 前压头 1 后压头</param>
+        /// <returns></returns>
+        public short CheckAreaLock(short id)
+        {
+            if (id == 0)
+            {
+                lock (m_CheckAreaLock)
+                {
+                    short num = (short)m_reg.GetDValue("后压头在干涉区");
+                    if (num == 0)
+                    {
+                        return m_reg.SetDValue("前压头在干涉区", 1);
+                    }
+                }
+                return 1;
+            }
+            else if (1 == id)
+            {
+                lock (m_CheckAreaLock)
+                {
+                    short num = (short)m_reg.GetDValue("前压头在干涉区");
+                    if (num == 0)
+                    {
+                        return m_reg.SetDValue("后压头在干涉区", 1);
+                    }
+                }
+                return 1;
+            }
+            return 1;
+        }
+
+
+
         /// <summary>
         /// 下料区位置上锁，   返回 0上锁成功， 1 失败 
         /// </summary>

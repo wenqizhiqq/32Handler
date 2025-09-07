@@ -393,7 +393,6 @@
     <Resource Include="Resources\变量.png" />
     <Resource Include="Resources\编辑.png" />
     <Resource Include="Resources\设备名称.ico" />
-    <None Include="README.md" />
     <None Include="Resources\valid.ico" />
     <None Include="Resources\unvalid.ico" />
     <None Include="Resources\Name.ico" />
@@ -454,11 +453,7 @@
   <ItemGroup>
     <None Include="Resources\料盘.png" />
   </ItemGroup>
-  <ItemGroup>
-    <Folder Include="bin\Debug32\" />
-    <Folder Include="bin\Debug64\" />
-    <Folder Include="bin\Release\" />
-  </ItemGroup>
+  <ItemGroup />
   <ItemGroup>
     <ProjectReference Include="..\HandlerData\HandlerData.csproj">
       <Project>{469cc5d9-a21a-492a-a520-81e0f1686f76}</Project>
