@@ -1,0 +1,92 @@
+[Axis_000]
+Alm_in = 23
+Alm_out = -1
+Atype = 65
+BusHomeMode = -1
+BusZeroMode = 35
+Datum_in = 17
+Enb_out = -1
+Fs_limit = 200000000
+Fwd_in = 22
+Lspeed = 0.00000000
+MaxSpeed = -1
+Pul_Dir = 0
+Rev_in = -1
+Rs_limit = -200000000
+SpCornerMode = 42
+SpDecelAngle = 15.00000000
+SpFullRadius = 5.00000000
+SpStopAngle = 60.00000000
+SpZsmooth = 5.00000000
+Sramp = 0
+Units = 20000.00000000
+
+[Axis_001]
+Alm_in = -1
+Alm_out = -1
+Atype = 65
+BusHomeMode = -1
+BusZeroMode = 35
+Datum_in = -1
+Enb_out = -1
+Fs_limit = 200000000
+Fwd_in = -1
+Lspeed = 0.00000000
+MaxSpeed = -1
+Pul_Dir = 0
+Rev_in = -1
+Rs_limit = -200000000
+SpCornerMode = 42
+SpDecelAngle = 15.00000000
+SpFullRadius = 5.00000000
+SpStopAngle = 60.00000000
+SpZsmooth = 5.00000000
+Sramp = 0
+Units = 20000.00000000
+
+[Basic]
+Bus_AxisStart = 0
+Bus_DriveIoStart = 128
+Bus_DriveProfile = 4
+Bus_NodeIoStart = 64
+Bus_NodeNum = 2
+Bus_ScanNum = 5
+Bus_Slot = 0
+PUL_AxisNum = 0
+PUL_AxisStart = 0
+
+[Heart]
+Heart_Local = 1
+Heart_On = 0
+Heart_On_01 = 0
+Heart_On_02 = 0
+Heart_On_03 = 0
+Heart_On_04 = 0
+Heart_Time = 100
+OutList_Address = 0
+
+[RevInvert]
+RevIn_0017 = 1
+RevIn_0022 = 1
+RevIn_0023 = 1
+
+[ZpjFile_00]
+nAutoTask = 0
+nFileType = 1
+pFileName = Heartbeat.bas
+
+[ZpjFile_01]
+nAutoTask = 1
+nFileType = 1
+pFileName = EcatInit.bas
+
+[sys]
+Basic_On = 1
+fileCount = 2
+ip = 192.168.0.11
+max_ad = 0
+max_axis = 2
+max_da = 0
+max_in = 40
+max_out = 24
+
