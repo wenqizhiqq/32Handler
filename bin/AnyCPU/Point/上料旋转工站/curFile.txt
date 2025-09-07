@@ -1,0 +1,2 @@
+[note]
+curPointFile=上料旋转工站
