@@ -10,10 +10,17 @@ namespace NsDemo.料仓
     {
         public string IOName { get; set; }
 
-        public IO_Input_Sensor(string strIOName)
+        /// <summary>
+        /// 信号触发
+        /// </summary>
+        public int TriggerNum { get; set; }
+        public IO_Input_Sensor(string strIOName,int TriggerNum)
         {
             IOName = strIOName;     
         }
+
+
+
 
         public Func<string, int> Func_ReadIO { get; set; }
 
