@@ -144,6 +144,9 @@ namespace HandlerUI.品种设定.Control
         private void LoadImages()
         {
             _ImagePaths.Clear();
+            Image img1X2 = HandlerUI.Properties.Resources._2X4;
+            img1X2.Tag = "1X2";
+            _ImagePaths.Add(img1X2);
             Image img2X4 = HandlerUI.Properties.Resources._2X4;
             img2X4.Tag = "2X4"; 
             _ImagePaths.Add(img2X4); 
@@ -155,8 +158,6 @@ namespace HandlerUI.品种设定.Control
             Image img2X8 = HandlerUI.Properties.Resources._2X8;
             img2X8.Tag = "2X8";
             _ImagePaths.Add(img2X8);
-            #region 图片路径显示
-            #endregion
         }
 
         /// <summary>
@@ -216,7 +217,6 @@ namespace HandlerUI.品种设定.Control
                 {
                     if (dataGridView.Rows[rowIndex].IsNewRow)
                         continue;
-
                     for (int colIndex = 1; colIndex < dataGridView.ColumnCount; colIndex++)
                     {
                         string cellValue = "---"; // 默认值
@@ -234,7 +234,6 @@ namespace HandlerUI.品种设定.Control
                         num++;
                     }
                 }
-
                 dataGridView.CellValueChanged += dataGridView_CellValueChanged;
             }
             catch (Exception ex)
@@ -251,7 +250,6 @@ namespace HandlerUI.品种设定.Control
                 dataGridView.Rows.Clear();
                 dataGridView.Columns.Clear();
                 dataGridView.DataSource = null;
-
                 dataGridView.AllowUserToAddRows = false;
                 dataGridView.ScrollBars = ScrollBars.None;
 
@@ -283,6 +281,10 @@ namespace HandlerUI.品种设定.Control
                 string[] rowTitles = { "ArmA - A", "ArmA - B", "ArmB - A", "ArmB - B" };
                 foreach (string title in rowTitles)
                 {
+                    if (_TestRow == 1&& (title == rowTitles[1] || title == rowTitles[3]))
+                    {
+                        continue;
+                    }
                     int rowIndex = dataGridView.Rows.Add();
                     dataGridView.Rows[rowIndex].Cells["RowTitle"].Value = title;
                     for (int col = 1; col < dataGridView.ColumnCount; col++)
@@ -290,7 +292,6 @@ namespace HandlerUI.品种设定.Control
                         dataGridView.Rows[rowIndex].Cells[col].Value = "---";
                     }
                 }
-
                 foreach (DataGridViewRow row in dataGridView.Rows)
                 {
                     row.Height = (dataGridView.Height - dataGridView.ColumnHeadersHeight) / dataGridView.RowCount;

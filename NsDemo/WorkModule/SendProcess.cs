@@ -1034,8 +1034,6 @@ namespace NsDemo.WorkModule
                 return 0;
             };
          
-           
-         
             //使用者：11-2,
             _CodeFunctionMap["消息 前上料小车 合成飞拍视觉指令"] = (NotifyInfo info) =>
             {
