@@ -385,6 +385,12 @@
           <palletID Type="Int16" Value="0" />
           <palletIDAddr Type="Int32" Value="-1" />
           <palletIDAddrName Type="String" Value="" />
+          <posXOffset Type="Double" Value="0" />
+          <posXOffsetAddr Type="Int32" Value="14" />
+          <posXOffsetAddrName Type="String" Value="上料取料X方向补偿" />
+          <posYOffset Type="Double" Value="0" />
+          <posYOffsetAddr Type="Int32" Value="15" />
+          <posYOffsetAddrName Type="String" Value="上料取料Y方向补偿" />
           <noWait Type="Boolean" Value="False" />
           <dir Type="Boolean" Value="False" />
           <instctType Type="NProcUnit.ActionTypeList, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="9" />

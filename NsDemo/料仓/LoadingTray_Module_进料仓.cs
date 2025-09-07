@@ -1,4 +1,5 @@
-﻿using NInterface;
+﻿using HandlerData.TrayNozzleManager;
+using NInterface;
 using NMotionCtrl;
 using NProcUnit;
 using NVarConfig;
@@ -55,13 +56,13 @@ namespace NsDemo.料仓
         private bool isAxisHome = false;
 
         //进料仓所有的  IO输入  
-        private static IO_Input_Sensor IO_Input_Sensor_料盘检测5 = new IO_Input_Sensor("进料仓料盘检测5");
-        private static IO_Input_Sensor IO_Input_Sensor_料盘检测4 = new IO_Input_Sensor("进料仓料盘检测4");
-        private static IO_Input_Sensor IO_Input_Sensor_料盘检测3 = new IO_Input_Sensor("进料仓料盘检测3");
-        private static IO_Input_Sensor IO_Input_Sensor_料盘感应2 = new IO_Input_Sensor("进料仓料盘感应2");
-        private static IO_Input_Sensor IO_Input_Sensor_料盘感应1 = new IO_Input_Sensor("进料仓料盘感应1");
-        private static IO_Input_Sensor IO_Input_Sensor_料盘检测2 = new IO_Input_Sensor("进料仓料盘检测2");
-        private static IO_Input_Sensor IO_Input_Sensor_料盘检测1 = new IO_Input_Sensor("进料仓料盘检测1");
+        private static IO_Input_Sensor IO_Input_Sensor_料盘检测5_触发 = new IO_Input_Sensor("进料仓料盘检测5",2);//设置触发2次高电平才有效
+        private static IO_Input_Sensor IO_Input_Sensor_料盘检测4_触发 = new IO_Input_Sensor("进料仓料盘检测4",2);
+        private static IO_Input_Sensor IO_Input_Sensor_料盘检测3_触发 = new IO_Input_Sensor("进料仓料盘检测3",2);
+        private static IO_Input_Sensor IO_Input_Sensor_料盘感应2_触发 = new IO_Input_Sensor("进料仓料盘感应2",2);
+        private static IO_Input_Sensor IO_Input_Sensor_料盘感应1_触发 = new IO_Input_Sensor("进料仓料盘感应1",2);
+        private static IO_Input_Sensor IO_Input_Sensor_料盘检测2_触发 = new IO_Input_Sensor("进料仓料盘检测2",2);
+        private static IO_Input_Sensor IO_Input_Sensor_料盘检测1_触发 = new IO_Input_Sensor("进料仓料盘检测1",2);
 
 
         public int ReadIO(string IOName)
@@ -99,24 +100,37 @@ namespace NsDemo.料仓
             }
 
 
+            int sensor_检测5 = IO_Input_Sensor_料盘检测5_触发.ReadIO();
+            int sensor_检测4 = IO_Input_Sensor_料盘检测4_触发.ReadIO();
+            int sensor_检测3 = IO_Input_Sensor_料盘检测3_触发.ReadIO();
+            int sensor_检测2 = IO_Input_Sensor_料盘检测2_触发.ReadIO();
+            int sensor_检测1 = IO_Input_Sensor_料盘检测1_触发.ReadIO();
 
-
-
-
-            int sensor_检测5 = IO_Input_Sensor_料盘检测5.ReadIO();
-            int sensor_检测4 = IO_Input_Sensor_料盘检测4.ReadIO();
-            int sensor_检测3 = IO_Input_Sensor_料盘检测3.ReadIO();
-            int sensor_检测2 = IO_Input_Sensor_料盘检测2.ReadIO();
-            int sensor_检测1 = IO_Input_Sensor_料盘检测1.ReadIO();
-
-            int sensor_感应2 = IO_Input_Sensor_料盘感应2.ReadIO();
-            int sensor_感应1 = IO_Input_Sensor_料盘感应1.ReadIO();
+            int sensor_感应2 = IO_Input_Sensor_料盘感应2_触发.ReadIO();
+            int sensor_感应1 = IO_Input_Sensor_料盘感应1_触发.ReadIO();
 
 
             if(sensor_检测5 == 0)
             {
-
+                CueTrayStatus = TrayStatus.No_Tray;
             }
+            else if (TrayManager.GetInstance().m_LoadTray.TrayIsFull())
+            {
+                CueTrayStatus = TrayStatus.Full_Tray;
+            }
+            else if (TrayManager.GetInstance().m_LoadTray.GetMaterialsCount()>0)
+            {
+                CueTrayStatus = TrayStatus.NO_Full_Tray;
+            }
+            else
+            {
+                CueTrayStatus = TrayStatus.Empty_Tray;
+            }
+
+
+
+
+
 
 
 

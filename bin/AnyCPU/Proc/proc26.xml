@@ -23,8 +23,8 @@
   <ioWtCnt Type="Int16" Value="1" />
   <startIOCnt Type="Int16" Value="1" />
   <initCount Type="String" Value="1,5" />
-  <name Type="String" Value="后压头测试流程" />
-  <id Type="Int32" Value="755646031" />
+  <name Type="String" Value="后检测测试流程-单压头" />
+  <id Type="Int32" Value="867678696" />
   <noInfoLog Type="Boolean" Value="False" />
   <noWarnLog Type="Boolean" Value="False" />
   <noErrorLog Type="Boolean" Value="False" />
