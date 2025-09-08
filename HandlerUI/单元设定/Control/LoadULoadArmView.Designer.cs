@@ -90,9 +90,10 @@
             // 
             // button_Ok
             // 
+            this.button_Ok.Font = new System.Drawing.Font("宋体", 13F, System.Drawing.FontStyle.Bold);
             this.button_Ok.Location = new System.Drawing.Point(214, 352);
             this.button_Ok.Name = "button_Ok";
-            this.button_Ok.Size = new System.Drawing.Size(90, 34);
+            this.button_Ok.Size = new System.Drawing.Size(100, 34);
             this.button_Ok.TabIndex = 1;
             this.button_Ok.Text = "应用";
             this.button_Ok.UseVisualStyleBackColor = true;

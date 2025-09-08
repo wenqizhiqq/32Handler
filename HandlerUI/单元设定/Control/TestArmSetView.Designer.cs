@@ -29,42 +29,42 @@
         private void InitializeComponent()
         {
             this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.checkBox1 = new System.Windows.Forms.CheckBox();
+            this.textBox7 = new System.Windows.Forms.TextBox();
             this.label21 = new System.Windows.Forms.Label();
             this.label20 = new System.Windows.Forms.Label();
+            this.checkBox3 = new System.Windows.Forms.CheckBox();
+            this.checkBox4 = new System.Windows.Forms.CheckBox();
+            this.checkBox2 = new System.Windows.Forms.CheckBox();
+            this.label7 = new System.Windows.Forms.Label();
             this.label19 = new System.Windows.Forms.Label();
-            this.label18 = new System.Windows.Forms.Label();
-            this.label17 = new System.Windows.Forms.Label();
             this.label15 = new System.Windows.Forms.Label();
+            this.label9 = new System.Windows.Forms.Label();
+            this.label18 = new System.Windows.Forms.Label();
             this.textBox11 = new System.Windows.Forms.TextBox();
             this.label16 = new System.Windows.Forms.Label();
-            this.checkBox4 = new System.Windows.Forms.CheckBox();
-            this.checkBox3 = new System.Windows.Forms.CheckBox();
-            this.checkBox2 = new System.Windows.Forms.CheckBox();
-            this.label13 = new System.Windows.Forms.Label();
-            this.textBox10 = new System.Windows.Forms.TextBox();
-            this.label14 = new System.Windows.Forms.Label();
-            this.label12 = new System.Windows.Forms.Label();
-            this.textBox9 = new System.Windows.Forms.TextBox();
-            this.label11 = new System.Windows.Forms.Label();
-            this.textBox8 = new System.Windows.Forms.TextBox();
-            this.label10 = new System.Windows.Forms.Label();
-            this.label9 = new System.Windows.Forms.Label();
-            this.label8 = new System.Windows.Forms.Label();
-            this.textBox7 = new System.Windows.Forms.TextBox();
-            this.label7 = new System.Windows.Forms.Label();
+            this.label17 = new System.Windows.Forms.Label();
             this.textBox6 = new System.Windows.Forms.TextBox();
-            this.label6 = new System.Windows.Forms.Label();
-            this.checkBox1 = new System.Windows.Forms.CheckBox();
             this.textBox5 = new System.Windows.Forms.TextBox();
+            this.label6 = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
+            this.label8 = new System.Windows.Forms.Label();
             this.textBox4 = new System.Windows.Forms.TextBox();
             this.label4 = new System.Windows.Forms.Label();
+            this.textBox8 = new System.Windows.Forms.TextBox();
             this.textBox3 = new System.Windows.Forms.TextBox();
             this.label3 = new System.Windows.Forms.Label();
+            this.label10 = new System.Windows.Forms.Label();
             this.textBox2 = new System.Windows.Forms.TextBox();
             this.label2 = new System.Windows.Forms.Label();
+            this.textBox9 = new System.Windows.Forms.TextBox();
             this.textBox1 = new System.Windows.Forms.TextBox();
             this.label1 = new System.Windows.Forms.Label();
+            this.label11 = new System.Windows.Forms.Label();
+            this.textBox10 = new System.Windows.Forms.TextBox();
+            this.label14 = new System.Windows.Forms.Label();
+            this.label13 = new System.Windows.Forms.Label();
+            this.label12 = new System.Windows.Forms.Label();
             this.button1 = new System.Windows.Forms.Button();
             this.groupBox1.SuspendLayout();
             this.SuspendLayout();
@@ -114,6 +114,26 @@
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "计时器";
             // 
+            // checkBox1
+            // 
+            this.checkBox1.AutoSize = true;
+            this.checkBox1.Location = new System.Drawing.Point(208, 210);
+            this.checkBox1.Name = "checkBox1";
+            this.checkBox1.Size = new System.Drawing.Size(108, 16);
+            this.checkBox1.TabIndex = 10;
+            this.checkBox1.Tag = "_PutCheckVacuum";
+            this.checkBox1.Text = "放料后真空检查";
+            this.checkBox1.UseVisualStyleBackColor = true;
+            // 
+            // textBox7
+            // 
+            this.textBox7.Font = new System.Drawing.Font("宋体", 12F);
+            this.textBox7.Location = new System.Drawing.Point(421, 47);
+            this.textBox7.Name = "textBox7";
+            this.textBox7.Size = new System.Drawing.Size(90, 26);
+            this.textBox7.TabIndex = 14;
+            this.textBox7.Tag = "_Time";
+            // 
             // label21
             // 
             this.label21.AutoSize = true;
@@ -132,6 +152,48 @@
             this.label20.TabIndex = 34;
             this.label20.Text = "ms";
             // 
+            // checkBox3
+            // 
+            this.checkBox3.AutoSize = true;
+            this.checkBox3.Location = new System.Drawing.Point(208, 180);
+            this.checkBox3.Name = "checkBox3";
+            this.checkBox3.Size = new System.Drawing.Size(96, 16);
+            this.checkBox3.TabIndex = 26;
+            this.checkBox3.Tag = "_TestPassageCheck";
+            this.checkBox3.Text = "测试通道检查";
+            this.checkBox3.UseVisualStyleBackColor = true;
+            // 
+            // checkBox4
+            // 
+            this.checkBox4.AutoSize = true;
+            this.checkBox4.Location = new System.Drawing.Point(11, 180);
+            this.checkBox4.Name = "checkBox4";
+            this.checkBox4.Size = new System.Drawing.Size(132, 16);
+            this.checkBox4.TabIndex = 27;
+            this.checkBox4.Tag = "_TestSeatCheck";
+            this.checkBox4.Text = "测试座检查(传感器)";
+            this.checkBox4.UseVisualStyleBackColor = true;
+            // 
+            // checkBox2
+            // 
+            this.checkBox2.AutoSize = true;
+            this.checkBox2.Location = new System.Drawing.Point(11, 210);
+            this.checkBox2.Name = "checkBox2";
+            this.checkBox2.Size = new System.Drawing.Size(186, 16);
+            this.checkBox2.TabIndex = 25;
+            this.checkBox2.Tag = "_TestSeatVacuum_连续好品达到阀值";
+            this.checkBox2.Text = "测试座查空@连续好品达到阀值";
+            this.checkBox2.UseVisualStyleBackColor = true;
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.Location = new System.Drawing.Point(387, 53);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(29, 12);
+            this.label7.TabIndex = 13;
+            this.label7.Text = "时间";
+            // 
             // label19
             // 
             this.label19.AutoSize = true;
@@ -141,24 +203,6 @@
             this.label19.TabIndex = 33;
             this.label19.Text = "ms";
             // 
-            // label18
-            // 
-            this.label18.AutoSize = true;
-            this.label18.Location = new System.Drawing.Point(224, 55);
-            this.label18.Name = "label18";
-            this.label18.Size = new System.Drawing.Size(17, 12);
-            this.label18.TabIndex = 32;
-            this.label18.Text = "ms";
-            // 
-            // label17
-            // 
-            this.label17.AutoSize = true;
-            this.label17.Location = new System.Drawing.Point(224, 23);
-            this.label17.Name = "label17";
-            this.label17.Size = new System.Drawing.Size(17, 12);
-            this.label17.TabIndex = 31;
-            this.label17.Text = "ms";
-            // 
             // label15
             // 
             this.label15.AutoSize = true;
@@ -167,6 +211,24 @@
             this.label15.Size = new System.Drawing.Size(17, 12);
             this.label15.TabIndex = 30;
             this.label15.Text = "ms";
+            // 
+            // label9
+            // 
+            this.label9.AutoSize = true;
+            this.label9.Location = new System.Drawing.Point(517, 54);
+            this.label9.Name = "label9";
+            this.label9.Size = new System.Drawing.Size(17, 12);
+            this.label9.TabIndex = 16;
+            this.label9.Text = "ms";
+            // 
+            // label18
+            // 
+            this.label18.AutoSize = true;
+            this.label18.Location = new System.Drawing.Point(224, 55);
+            this.label18.Name = "label18";
+            this.label18.Size = new System.Drawing.Size(17, 12);
+            this.label18.TabIndex = 32;
+            this.label18.Text = "ms";
             // 
             // textBox11
             // 
@@ -186,146 +248,14 @@
             this.label16.TabIndex = 28;
             this.label16.Text = "放料后延时抬起";
             // 
-            // checkBox4
+            // label17
             // 
-            this.checkBox4.AutoSize = true;
-            this.checkBox4.Location = new System.Drawing.Point(11, 180);
-            this.checkBox4.Name = "checkBox4";
-            this.checkBox4.Size = new System.Drawing.Size(132, 16);
-            this.checkBox4.TabIndex = 27;
-            this.checkBox4.Tag = "_TestSeatCheck";
-            this.checkBox4.Text = "测试座检查(传感器)";
-            this.checkBox4.UseVisualStyleBackColor = true;
-            // 
-            // checkBox3
-            // 
-            this.checkBox3.AutoSize = true;
-            this.checkBox3.Location = new System.Drawing.Point(208, 180);
-            this.checkBox3.Name = "checkBox3";
-            this.checkBox3.Size = new System.Drawing.Size(96, 16);
-            this.checkBox3.TabIndex = 26;
-            this.checkBox3.Tag = "_TestPassageCheck";
-            this.checkBox3.Text = "测试通道检查";
-            this.checkBox3.UseVisualStyleBackColor = true;
-            // 
-            // checkBox2
-            // 
-            this.checkBox2.AutoSize = true;
-            this.checkBox2.Location = new System.Drawing.Point(11, 210);
-            this.checkBox2.Name = "checkBox2";
-            this.checkBox2.Size = new System.Drawing.Size(186, 16);
-            this.checkBox2.TabIndex = 25;
-            this.checkBox2.Tag = "_TestSeatVacuum_连续好品达到阀值";
-            this.checkBox2.Text = "测试座查空@连续好品达到阀值";
-            this.checkBox2.UseVisualStyleBackColor = true;
-            // 
-            // label13
-            // 
-            this.label13.AutoSize = true;
-            this.label13.Location = new System.Drawing.Point(518, 150);
-            this.label13.Name = "label13";
-            this.label13.Size = new System.Drawing.Size(17, 12);
-            this.label13.TabIndex = 24;
-            this.label13.Text = "mm";
-            // 
-            // textBox10
-            // 
-            this.textBox10.Font = new System.Drawing.Font("宋体", 12F);
-            this.textBox10.Location = new System.Drawing.Point(421, 142);
-            this.textBox10.Name = "textBox10";
-            this.textBox10.Size = new System.Drawing.Size(90, 26);
-            this.textBox10.TabIndex = 23;
-            this.textBox10.Tag = "_StackSenCheckOffset";
-            // 
-            // label14
-            // 
-            this.label14.AutoSize = true;
-            this.label14.Location = new System.Drawing.Point(279, 148);
-            this.label14.Name = "label14";
-            this.label14.Size = new System.Drawing.Size(137, 12);
-            this.label14.TabIndex = 22;
-            this.label14.Text = "叠料传感器失效检查偏移";
-            // 
-            // label12
-            // 
-            this.label12.AutoSize = true;
-            this.label12.Location = new System.Drawing.Point(518, 116);
-            this.label12.Name = "label12";
-            this.label12.Size = new System.Drawing.Size(17, 12);
-            this.label12.TabIndex = 21;
-            this.label12.Text = "mm";
-            // 
-            // textBox9
-            // 
-            this.textBox9.Font = new System.Drawing.Font("宋体", 12F);
-            this.textBox9.Location = new System.Drawing.Point(421, 110);
-            this.textBox9.Name = "textBox9";
-            this.textBox9.Size = new System.Drawing.Size(90, 26);
-            this.textBox9.TabIndex = 20;
-            this.textBox9.Tag = "_TestSeatVacuumOffset";
-            // 
-            // label11
-            // 
-            this.label11.AutoSize = true;
-            this.label11.Location = new System.Drawing.Point(327, 117);
-            this.label11.Name = "label11";
-            this.label11.Size = new System.Drawing.Size(89, 12);
-            this.label11.TabIndex = 19;
-            this.label11.Text = "测试座查空偏移";
-            // 
-            // textBox8
-            // 
-            this.textBox8.Font = new System.Drawing.Font("宋体", 12F);
-            this.textBox8.Location = new System.Drawing.Point(421, 78);
-            this.textBox8.Name = "textBox8";
-            this.textBox8.Size = new System.Drawing.Size(90, 26);
-            this.textBox8.TabIndex = 18;
-            this.textBox8.Tag = "_RetestNUm";
-            // 
-            // label10
-            // 
-            this.label10.AutoSize = true;
-            this.label10.Location = new System.Drawing.Point(363, 85);
-            this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(53, 12);
-            this.label10.TabIndex = 17;
-            this.label10.Text = "重测次数";
-            // 
-            // label9
-            // 
-            this.label9.AutoSize = true;
-            this.label9.Location = new System.Drawing.Point(517, 54);
-            this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(17, 12);
-            this.label9.TabIndex = 16;
-            this.label9.Text = "ms";
-            // 
-            // label8
-            // 
-            this.label8.AutoSize = true;
-            this.label8.Location = new System.Drawing.Point(518, 23);
-            this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(23, 12);
-            this.label8.TabIndex = 15;
-            this.label8.Text = "%fs";
-            // 
-            // textBox7
-            // 
-            this.textBox7.Font = new System.Drawing.Font("宋体", 12F);
-            this.textBox7.Location = new System.Drawing.Point(421, 47);
-            this.textBox7.Name = "textBox7";
-            this.textBox7.Size = new System.Drawing.Size(90, 26);
-            this.textBox7.TabIndex = 14;
-            this.textBox7.Tag = "_Time";
-            // 
-            // label7
-            // 
-            this.label7.AutoSize = true;
-            this.label7.Location = new System.Drawing.Point(387, 53);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(29, 12);
-            this.label7.TabIndex = 13;
-            this.label7.Text = "时间";
+            this.label17.AutoSize = true;
+            this.label17.Location = new System.Drawing.Point(224, 23);
+            this.label17.Name = "label17";
+            this.label17.Size = new System.Drawing.Size(17, 12);
+            this.label17.TabIndex = 31;
+            this.label17.Text = "ms";
             // 
             // textBox6
             // 
@@ -336,26 +266,6 @@
             this.textBox6.TabIndex = 12;
             this.textBox6.Tag = "_ExcessivePressure";
             // 
-            // label6
-            // 
-            this.label6.AutoSize = true;
-            this.label6.Location = new System.Drawing.Point(363, 23);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(53, 12);
-            this.label6.TabIndex = 11;
-            this.label6.Text = "压力超限";
-            // 
-            // checkBox1
-            // 
-            this.checkBox1.AutoSize = true;
-            this.checkBox1.Location = new System.Drawing.Point(208, 210);
-            this.checkBox1.Name = "checkBox1";
-            this.checkBox1.Size = new System.Drawing.Size(108, 16);
-            this.checkBox1.TabIndex = 10;
-            this.checkBox1.Tag = "_PutCheckVacuum";
-            this.checkBox1.Text = "放料后真空检查";
-            this.checkBox1.UseVisualStyleBackColor = true;
-            // 
             // textBox5
             // 
             this.textBox5.Font = new System.Drawing.Font("宋体", 12F);
@@ -365,6 +275,15 @@
             this.textBox5.TabIndex = 9;
             this.textBox5.Tag = "_lostCheckTime";
             // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.Location = new System.Drawing.Point(363, 23);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(53, 12);
+            this.label6.TabIndex = 11;
+            this.label6.Text = "压力超限";
+            // 
             // label5
             // 
             this.label5.AutoSize = true;
@@ -373,6 +292,15 @@
             this.label5.Size = new System.Drawing.Size(77, 12);
             this.label5.TabIndex = 8;
             this.label5.Text = "丢料检查时间";
+            // 
+            // label8
+            // 
+            this.label8.AutoSize = true;
+            this.label8.Location = new System.Drawing.Point(518, 23);
+            this.label8.Name = "label8";
+            this.label8.Size = new System.Drawing.Size(23, 12);
+            this.label8.TabIndex = 15;
+            this.label8.Text = "%fs";
             // 
             // textBox4
             // 
@@ -392,6 +320,15 @@
             this.label4.TabIndex = 6;
             this.label4.Text = "机械臂稳定时间";
             // 
+            // textBox8
+            // 
+            this.textBox8.Font = new System.Drawing.Font("宋体", 12F);
+            this.textBox8.Location = new System.Drawing.Point(421, 78);
+            this.textBox8.Name = "textBox8";
+            this.textBox8.Size = new System.Drawing.Size(90, 26);
+            this.textBox8.TabIndex = 18;
+            this.textBox8.Tag = "_RetestNUm";
+            // 
             // textBox3
             // 
             this.textBox3.Font = new System.Drawing.Font("宋体", 12F);
@@ -409,6 +346,15 @@
             this.label3.Size = new System.Drawing.Size(77, 12);
             this.label3.TabIndex = 4;
             this.label3.Text = "真空吸取超时";
+            // 
+            // label10
+            // 
+            this.label10.AutoSize = true;
+            this.label10.Location = new System.Drawing.Point(363, 85);
+            this.label10.Name = "label10";
+            this.label10.Size = new System.Drawing.Size(53, 12);
+            this.label10.TabIndex = 17;
+            this.label10.Text = "重测次数";
             // 
             // textBox2
             // 
@@ -428,6 +374,15 @@
             this.label2.TabIndex = 2;
             this.label2.Text = "真空释放时间";
             // 
+            // textBox9
+            // 
+            this.textBox9.Font = new System.Drawing.Font("宋体", 12F);
+            this.textBox9.Location = new System.Drawing.Point(421, 110);
+            this.textBox9.Name = "textBox9";
+            this.textBox9.Size = new System.Drawing.Size(90, 26);
+            this.textBox9.TabIndex = 20;
+            this.textBox9.Tag = "_TestSeatVacuumOffset";
+            // 
             // textBox1
             // 
             this.textBox1.Font = new System.Drawing.Font("宋体", 12F);
@@ -446,12 +401,57 @@
             this.label1.TabIndex = 0;
             this.label1.Text = "真空检查时间";
             // 
+            // label11
+            // 
+            this.label11.AutoSize = true;
+            this.label11.Location = new System.Drawing.Point(327, 117);
+            this.label11.Name = "label11";
+            this.label11.Size = new System.Drawing.Size(89, 12);
+            this.label11.TabIndex = 19;
+            this.label11.Text = "测试座查空偏移";
+            // 
+            // textBox10
+            // 
+            this.textBox10.Font = new System.Drawing.Font("宋体", 12F);
+            this.textBox10.Location = new System.Drawing.Point(421, 142);
+            this.textBox10.Name = "textBox10";
+            this.textBox10.Size = new System.Drawing.Size(90, 26);
+            this.textBox10.TabIndex = 23;
+            this.textBox10.Tag = "_StackSenCheckOffset";
+            // 
+            // label14
+            // 
+            this.label14.AutoSize = true;
+            this.label14.Location = new System.Drawing.Point(279, 148);
+            this.label14.Name = "label14";
+            this.label14.Size = new System.Drawing.Size(137, 12);
+            this.label14.TabIndex = 22;
+            this.label14.Text = "叠料传感器失效检查偏移";
+            // 
+            // label13
+            // 
+            this.label13.AutoSize = true;
+            this.label13.Location = new System.Drawing.Point(518, 150);
+            this.label13.Name = "label13";
+            this.label13.Size = new System.Drawing.Size(17, 12);
+            this.label13.TabIndex = 24;
+            this.label13.Text = "mm";
+            // 
+            // label12
+            // 
+            this.label12.AutoSize = true;
+            this.label12.Location = new System.Drawing.Point(518, 116);
+            this.label12.Name = "label12";
+            this.label12.Size = new System.Drawing.Size(17, 12);
+            this.label12.TabIndex = 21;
+            this.label12.Text = "mm";
+            // 
             // button1
             // 
-            this.button1.Font = new System.Drawing.Font("宋体", 12F);
+            this.button1.Font = new System.Drawing.Font("宋体", 13F, System.Drawing.FontStyle.Bold);
             this.button1.Location = new System.Drawing.Point(212, 258);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(90, 34);
+            this.button1.Size = new System.Drawing.Size(100, 34);
             this.button1.TabIndex = 1;
             this.button1.Text = "应用";
             this.button1.UseVisualStyleBackColor = true;

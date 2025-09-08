@@ -1,4 +1,4 @@
-# IDE和编辑器文件
+# IDE 和编辑器文件
 .vs/
 *.user
 *.suo
@@ -14,7 +14,7 @@ x64/
 x86/
 [Bb]uild/
 
-# NuGet包
+# NuGet 包
 packages/
 *.nupkg
 
@@ -34,42 +34,37 @@ packages/
 *.pdb
 *.exe
 *.cache
+# 忽略多语言目录中的编译生成文件
+bin/AnyCPU/*/*.resources
+bin/AnyCPU/*/*.dll
+bin/AnyCPU/*/*.pdb
+bin/AnyCPU/*/*.cache
+bin/AnyCPU/*/*.tmp
+bin/AnyCPU/*/*
+!bin/AnyCPU/*/.*
 
-# 配置文件（根据需要调整）
-# !bin/AnyCPU/data/sys.cfg
-# !bin/AnyCPU/zmc/config.zpj
-
-# 特定文件排除（如果需要版本控制则取消注释）
-# !bin/AnyCPU/data/sys.cfg
-# !bin/AnyCPU/data/card_0.zaux
-# !bin/AnyCPU/Doc/软件错误码.html
-# !bin/AnyCPU/zmc/config.zpj
-
+# 多语言资源目录（编译生成，不需要保留）
 /bin/AnyCPU/en-US
 /bin/AnyCPU/ja-JP
 /bin/AnyCPU/ko-KR
 /bin/AnyCPU/vi-VN
 /bin/AnyCPU/zh
 /bin/AnyCPU/zh-TW
+
+# 特定文件排除（需要版本控制的配置文件）
+!bin/AnyCPU/data/sys.cfg
+!bin/AnyCPU/data/card_0.zaux
+!bin/AnyCPU/Doc/软件错误码.html
+!bin/AnyCPU/zmc/config.zpj
+
+# 排除其他不需要的目录和文件
 /Ew.Data/bin/Debug
-/bin/AnyCPU/data/sys.cfg
-/bin/AnyCPU/data/card_0.zaux
-/bin/AnyCPU/Doc/软件错误码.html
-/bin/AnyCPU/zmc/config.zpj
 /HandlerUI/obj
 /HandlerData/obj
 /HandlerLog/obj
 /NsDemo/obj/Debug
-/.vs/NsDemo
-/bin/AnyCPU
 /HandlerData/obj/Debug
 /HandlerLog/obj/Debug
 /HandlerUI/obj/Debug
-/NsDemo/obj/Debug
 /packages
-/HandlerData/.vs
-/HandlerLog/.vs
-/HandlerUI/.vs
-/HDataBase/.vs
-/NsDemo/.vs
 *.htm

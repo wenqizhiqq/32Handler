@@ -38,12 +38,12 @@ namespace HandlerUI.品种设定.Control
             this.checkBox_Retest = new System.Windows.Forms.CheckBox();
             this.tabControl1 = new System.Windows.Forms.TabControl();
             this.tabPage1 = new System.Windows.Forms.TabPage();
-            this.tabPage2 = new System.Windows.Forms.TabPage();
-            this.tabPage3 = new System.Windows.Forms.TabPage();
-            this.btn_binYield_Ctrl = new System.Windows.Forms.Button();
             this.binSetingGrid_OnLine = new HandlerUI.品种设定.Control.BinSetingGrid();
+            this.tabPage2 = new System.Windows.Forms.TabPage();
             this.binSetingGrid_OnLineReTest = new HandlerUI.品种设定.Control.BinSetingGrid();
+            this.tabPage3 = new System.Windows.Forms.TabPage();
             this.binSetingGrid_OffLine = new HandlerUI.品种设定.Control.BinSetingGrid();
+            this.btn_binYield_Ctrl = new System.Windows.Forms.Button();
             this.tabControl1.SuspendLayout();
             this.tabPage1.SuspendLayout();
             this.tabPage2.SuspendLayout();
@@ -52,10 +52,10 @@ namespace HandlerUI.品种设定.Control
             // 
             // button_OK
             // 
-            this.button_OK.Font = new System.Drawing.Font("宋体", 12F);
+            this.button_OK.Font = new System.Drawing.Font("宋体", 13F, System.Drawing.FontStyle.Bold);
             this.button_OK.Location = new System.Drawing.Point(637, 521);
             this.button_OK.Name = "button_OK";
-            this.button_OK.Size = new System.Drawing.Size(90, 34);
+            this.button_OK.Size = new System.Drawing.Size(100, 34);
             this.button_OK.TabIndex = 1;
             this.button_OK.Text = "应用";
             this.button_OK.UseVisualStyleBackColor = true;
@@ -136,6 +136,15 @@ namespace HandlerUI.品种设定.Control
             this.tabPage1.Text = "OnLine";
             this.tabPage1.UseVisualStyleBackColor = true;
             // 
+            // binSetingGrid_OnLine
+            // 
+            this.binSetingGrid_OnLine.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.binSetingGrid_OnLine.Location = new System.Drawing.Point(3, 3);
+            this.binSetingGrid_OnLine.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            this.binSetingGrid_OnLine.Name = "binSetingGrid_OnLine";
+            this.binSetingGrid_OnLine.Size = new System.Drawing.Size(1105, 450);
+            this.binSetingGrid_OnLine.TabIndex = 0;
+            // 
             // tabPage2
             // 
             this.tabPage2.Controls.Add(this.binSetingGrid_OnLineReTest);
@@ -147,6 +156,15 @@ namespace HandlerUI.品种设定.Control
             this.tabPage2.TabIndex = 1;
             this.tabPage2.Text = "Online-ReTest";
             this.tabPage2.UseVisualStyleBackColor = true;
+            // 
+            // binSetingGrid_OnLineReTest
+            // 
+            this.binSetingGrid_OnLineReTest.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.binSetingGrid_OnLineReTest.Location = new System.Drawing.Point(3, 3);
+            this.binSetingGrid_OnLineReTest.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            this.binSetingGrid_OnLineReTest.Name = "binSetingGrid_OnLineReTest";
+            this.binSetingGrid_OnLineReTest.Size = new System.Drawing.Size(1105, 450);
+            this.binSetingGrid_OnLineReTest.TabIndex = 0;
             // 
             // tabPage3
             // 
@@ -160,6 +178,15 @@ namespace HandlerUI.品种设定.Control
             this.tabPage3.Text = "Offline";
             this.tabPage3.UseVisualStyleBackColor = true;
             // 
+            // binSetingGrid_OffLine
+            // 
+            this.binSetingGrid_OffLine.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.binSetingGrid_OffLine.Location = new System.Drawing.Point(3, 3);
+            this.binSetingGrid_OffLine.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            this.binSetingGrid_OffLine.Name = "binSetingGrid_OffLine";
+            this.binSetingGrid_OffLine.Size = new System.Drawing.Size(1105, 450);
+            this.binSetingGrid_OffLine.TabIndex = 0;
+            // 
             // btn_binYield_Ctrl
             // 
             this.btn_binYield_Ctrl.BackColor = System.Drawing.Color.SeaGreen;
@@ -172,33 +199,6 @@ namespace HandlerUI.品种设定.Control
             this.btn_binYield_Ctrl.Text = "Bin Yield Ctrl";
             this.btn_binYield_Ctrl.UseVisualStyleBackColor = false;
             this.btn_binYield_Ctrl.Click += new System.EventHandler(this.btn_binYield_Ctrl_Click);
-            // 
-            // binSetingGrid_OnLine
-            // 
-            this.binSetingGrid_OnLine.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.binSetingGrid_OnLine.Location = new System.Drawing.Point(3, 3);
-            this.binSetingGrid_OnLine.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
-            this.binSetingGrid_OnLine.Name = "binSetingGrid_OnLine";
-            this.binSetingGrid_OnLine.Size = new System.Drawing.Size(1105, 450);
-            this.binSetingGrid_OnLine.TabIndex = 0;
-            // 
-            // binSetingGrid_OnLineReTest
-            // 
-            this.binSetingGrid_OnLineReTest.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.binSetingGrid_OnLineReTest.Location = new System.Drawing.Point(3, 3);
-            this.binSetingGrid_OnLineReTest.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
-            this.binSetingGrid_OnLineReTest.Name = "binSetingGrid_OnLineReTest";
-            this.binSetingGrid_OnLineReTest.Size = new System.Drawing.Size(1105, 450);
-            this.binSetingGrid_OnLineReTest.TabIndex = 0;
-            // 
-            // binSetingGrid_OffLine
-            // 
-            this.binSetingGrid_OffLine.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.binSetingGrid_OffLine.Location = new System.Drawing.Point(3, 3);
-            this.binSetingGrid_OffLine.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
-            this.binSetingGrid_OffLine.Name = "binSetingGrid_OffLine";
-            this.binSetingGrid_OffLine.Size = new System.Drawing.Size(1105, 450);
-            this.binSetingGrid_OffLine.TabIndex = 0;
             // 
             // BinSettingView
             // 

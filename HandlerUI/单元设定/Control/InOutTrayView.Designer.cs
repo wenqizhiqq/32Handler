@@ -507,9 +507,10 @@
             // 
             // button1
             // 
+            this.button1.Font = new System.Drawing.Font("宋体", 13F, System.Drawing.FontStyle.Bold);
             this.button1.Location = new System.Drawing.Point(210, 332);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(90, 34);
+            this.button1.Size = new System.Drawing.Size(100, 34);
             this.button1.TabIndex = 38;
             this.button1.Text = "应用";
             this.button1.UseVisualStyleBackColor = true;
