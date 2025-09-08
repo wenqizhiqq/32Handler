@@ -42,7 +42,7 @@ namespace NsDemo.料仓
         /// <summary>
         ///读IO信号
         /// </summary>
-        /// <returns>触发为1 没触发为0 读取失败为-1</returns>
+        /// <returns>触发为1 没触发为0 读取中为2</returns>
         public int ReadIO()
         {
             int ret = Func_ReadIO(IOName);

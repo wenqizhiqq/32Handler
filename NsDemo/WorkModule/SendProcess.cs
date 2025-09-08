@@ -17,6 +17,11 @@ using HandlerData.Materials;
 using HandlerData.UPHData;
 using System.Linq;
 using NsDemo.料仓;
+using NInterface;
+using System.ComponentModel;
+using System.Resources;
+using System.Threading.Tasks;
+using System.IO;
 
 namespace NsDemo.WorkModule
 {
@@ -2610,16 +2615,22 @@ namespace NsDemo.WorkModule
             #endregion
 
 
+
+
             #region =======料仓=======
+
             _CodeFunctionMap["消息 进料仓料仓检测逻辑"] = (NotifyInfo info) =>
             {
                 return LoadingTray_Module_进料仓.Instance.Runfun(info);
             };
+            _CodeFunctionMap["消息 出空盘仓料仓检测逻辑"] = (NotifyInfo info) =>
+            {
+                return OutEmptyTray_Module_出空盘仓.Instance.Runfun(info);
+            };
             #endregion
         }
 
-
-
+  
 
 
         /// <summary>
