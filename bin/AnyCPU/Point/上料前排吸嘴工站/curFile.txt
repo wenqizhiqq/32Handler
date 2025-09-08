@@ -1,2 +1,2 @@
 [note]
-curPointFile=上料前排吸嘴工站
+curPointFile=LoadNozzle_Front

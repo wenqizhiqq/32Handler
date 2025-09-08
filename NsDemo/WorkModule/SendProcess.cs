@@ -93,6 +93,31 @@ namespace NsDemo.WorkModule
                 _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID));
                 return 0;
             };
+
+
+            //使用者：
+            _CodeFunctionMap["消息 前压头在干涉区上锁"] = (NotifyInfo info) =>
+            {
+                if (0 == CoreWork.Instance.CheckAreaLock(0))
+                {
+                    _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 1)); //成功
+                    return 0;
+                }
+                _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID));
+                return 0;
+            };
+            //使用者：
+            _CodeFunctionMap["消息 后压头在干涉区上锁"] = (NotifyInfo info) =>
+            {
+                if (0 == CoreWork.Instance.CheckAreaLock(1))
+                {
+                    _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 1)); //成功
+                    return 0;
+                }
+                _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID));
+                return 0;
+            };
+
             #endregion
 
 
@@ -415,7 +440,7 @@ namespace NsDemo.WorkModule
                 CoreWork.Instance.SetNozzleWorkPoint(m_motion.GetStationIDByName("上料后排吸嘴工站"), 1, TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._OperationNozzleMark, "初始位", "上料料盘取放料基准点", "上料料盘取放料点");
                 return 0;
             };
-            //使用者：3-2,7-2，8-2,9-3
+            //使用者：3-2,7-2，8-2,9-3，12-2
             _CodeFunctionMap["消息 上料吸嘴 根据取料数据打开真空"] = (NotifyInfo info) =>
             {
                 CoreWork.Instance.WriteIOs("左上料吸嘴破真空", 8, 0); //关闭所有破真空
@@ -476,11 +501,11 @@ namespace NsDemo.WorkModule
                 }
                 return 0;
             };
-            //使用者：9-3
+            //使用者：9-3，12-3
             _CodeFunctionMap["消息 上料吸嘴 根据取料数据检测吸嘴真空"] = (NotifyInfo info) =>
             {
                 List<string> ngPoss = new List<string>();
-                if (CoreWork.Instance.ReadIO_ByMaterialsInfo(TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._OperationNozzleMark, "上料吸嘴真空信号", 1, ref m_LoadNozzle_NozzleStatusVacuum, ref ngPoss))
+                if (CoreWork.Instance.ReadIO_ByMaterialsInfo(TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._OperationNozzleMark, "左上料吸嘴真空信号", 1, ref m_LoadNozzle_NozzleStatusVacuum, ref ngPoss))
                 {
                     _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 3));//成功
                 }
@@ -502,7 +527,7 @@ namespace NsDemo.WorkModule
                             _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 3));
                             return 0;
                         }
-                        string[] btnText = new string[] { "重取", "重新检测", "跳过" }; //跳过就是默认料盘吸嘴没料
+                        string[] btnText = new string[] { "重取", "重新检测", "跳过" };
                         MyMessageBox_Nozzle myMessageBox_Nozzle = new MyMessageBox_Nozzle("检测到吸嘴取料失败", ngPoss, btnText);
                         string result = myMessageBox_Nozzle.ShowDialog();
                         if (result == btnText[0])
@@ -538,7 +563,7 @@ namespace NsDemo.WorkModule
             {
                 if (TrayManager.GetInstance().m_LoadNozzle.NozzleArrIsFull() ||
                 (TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._MaxTakeNum == //这里必须要等于，没料就获取失败，在上边跳出
-                TrayManager.GetInstance().m_LoadNozzle.GetNozzleMaterialCount())
+                 TrayManager.GetInstance().m_LoadNozzle.GetNozzleMaterialCount())
                 )
                 {
                     _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 1)); // 结束
@@ -707,7 +732,7 @@ namespace NsDemo.WorkModule
                 _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 1));
                 return 0;
             };
-            //使用者：6-2，8-2
+            //使用者：6-2，10-2
             _CodeFunctionMap["消息 上料吸嘴 设置温度盘2吸嘴取放料点位"] = (NotifyInfo info) =>
             {
                 CoreWork.Instance.SetNozzleWorkPoint(m_motion.GetStationIDByName("上料前排吸嘴工站"), 0, TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._OperationNozzleMark, "初始位", "温度盘2取放料基点", "温度盘2取放料点");
@@ -746,6 +771,19 @@ namespace NsDemo.WorkModule
                 m_LoadNozzle_NozzleStatusVacuum = null;
                 return 0;
             };
+            //使用者：8-3
+            _CodeFunctionMap["消息 温度盘1 温度盘是否有料可下"] = (NotifyInfo info) =>
+            {
+                short count = TrayManager.GetInstance().m_TempTray1.GetTimeUpMaterialNum();
+                if (count == 0)
+                {
+                    _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 1));
+                    return 0;
+                }
+                _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 2));
+                return 0;
+            };
+
             //使用者：8-0，
             _CodeFunctionMap["消息 温度盘2 获取取料数据"] = (NotifyInfo info) =>
             {
@@ -795,8 +833,8 @@ namespace NsDemo.WorkModule
             //使用者：9-0，
             _CodeFunctionMap["消息 上料吸嘴 设置上料旋转吸嘴取料点位"] = (NotifyInfo info) =>
             {
-                CoreWork.Instance.SetNozzleWorkPoint(3, 0, TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._OperationNozzleMark, "初始位", "上料旋转取放料基点", "上料旋转取放料点");
-                CoreWork.Instance.SetNozzleWorkPoint(4, 1, TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._OperationNozzleMark, "初始位", "上料旋转取放料基点", "上料旋转取放料点");
+                CoreWork.Instance.SetNozzleWorkPoint(m_motion.GetStationIDByName("上料前排吸嘴"), 0, TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._OperationNozzleMark, "初始位", "上料旋转取放料基点", "上料旋转取放料点");
+                CoreWork.Instance.SetNozzleWorkPoint(m_motion.GetStationIDByName("上料后排吸嘴"), 1, TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._OperationNozzleMark, "初始位", "上料旋转取放料基点", "上料旋转取放料点");
                 return 0;
             };
             //使用者：9-1，
@@ -995,8 +1033,6 @@ namespace NsDemo.WorkModule
                 _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 1));//不去
                 return 0;
             };
-         
-           
          
             //使用者：11-2,
             _CodeFunctionMap["消息 前上料小车 合成飞拍视觉指令"] = (NotifyInfo info) =>
@@ -2125,8 +2161,8 @@ namespace NsDemo.WorkModule
             //使用者：30-2,31-2
             _CodeFunctionMap["消息 下料吸嘴 设置下料旋转吸嘴取料点位"] = (NotifyInfo info) =>
             {
-                // SetNozzleWorkPoint(3, 0, TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._OperationNozzleMark, "初始位", "上料旋转取放料基点", "上料旋转取放料点");
-                //SetNozzleWorkPoint(4, 1, TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._OperationNozzleMark, "初始位", "上料旋转取放料基点", "上料旋转取放料点");
+                CoreWork.Instance.SetNozzleWorkPoint(m_motion.GetStationIDByName("下料前排吸嘴工站"), 0, TrayManager.GetInstance().m_ULoadNozzle._TakePutMaterialsInfo._OperationNozzleMark, "初始位", "下料旋转取放料基点", "下料旋转取放料点");
+                CoreWork.Instance.SetNozzleWorkPoint(m_motion.GetStationIDByName("下料后排吸嘴工站"), 1, TrayManager.GetInstance().m_ULoadNozzle._TakePutMaterialsInfo._OperationNozzleMark, "初始位", "下料旋转取放料基点", "下料旋转取放料点");
                 return 0;
             };
 
@@ -2572,7 +2608,13 @@ namespace NsDemo.WorkModule
 
             #endregion
 
+ 
         }
+
+
+
+
+
         /// <summary>
         /// 温度盘 1 2 是否可放料
         /// </summary>

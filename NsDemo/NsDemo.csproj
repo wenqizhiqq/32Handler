@@ -137,9 +137,6 @@
       <SpecificVersion>False</SpecificVersion>
       <HintPath>..\bin\AnyCPU\ANeuarSys.exe</HintPath>
     </Reference>
-    <Reference Include="Dapper, Version=2.0.0.0, Culture=neutral, processorArchitecture=MSIL">
-      <HintPath>..\packages\Dapper.2.1.66\lib\net461\Dapper.dll</HintPath>
-    </Reference>
     <Reference Include="HslCommunication, Version=7.0.1.0, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
       <HintPath>..\bin\AnyCPU\HslCommunication.dll</HintPath>
@@ -147,9 +144,6 @@
     <Reference Include="MarkdownDeep, Version=1.5.4615.26275, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
       <HintPath>..\bin\AnyCPU\MarkdownDeep.dll</HintPath>
-    </Reference>
-    <Reference Include="Microsoft.Bcl.AsyncInterfaces, Version=9.0.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
-      <HintPath>..\packages\Microsoft.Bcl.AsyncInterfaces.9.0.1\lib\net462\Microsoft.Bcl.AsyncInterfaces.dll</HintPath>
     </Reference>
     <Reference Include="NAdc, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
@@ -293,12 +287,6 @@
       <SpecificVersion>False</SpecificVersion>
       <HintPath>..\bin\AnyCPU\System.Memory.dll</HintPath>
     </Reference>
-    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=4.0.4.1, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
-      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.4.5.3\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
-    </Reference>
-    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
-      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
-    </Reference>
     <Reference Include="System.Web" />
     <Reference Include="System.Web.Extensions" />
     <Reference Include="System.Windows.Forms.DataVisualization" />
@@ -350,6 +338,8 @@
     <Compile Include="WorkModule\SendProcess.cs" />
     <Compile Include="伺服飞拍\FryCCDInfo.cs" />
     <Compile Include="伺服飞拍\FryCCD_ByDriver.cs" />
+    <Compile Include="料仓\IO_Input_Sensor.cs" />
+    <Compile Include="料仓\LoadingTray_Module_进料仓.cs" />
     <EmbeddedResource Include="Language\MyMessage.en-US.resx" />
     <EmbeddedResource Include="Language\MyMessage.ja-JP.resx" />
     <EmbeddedResource Include="Language\MyMessage.ko-KR.resx" />
@@ -377,7 +367,6 @@
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
     </EmbeddedResource>
     <None Include="app.config" />
-    <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
@@ -406,7 +395,6 @@
     <Resource Include="Resources\变量.png" />
     <Resource Include="Resources\编辑.png" />
     <Resource Include="Resources\设备名称.ico" />
-    <None Include="README.md" />
     <None Include="Resources\valid.ico" />
     <None Include="Resources\unvalid.ico" />
     <None Include="Resources\Name.ico" />
@@ -467,16 +455,8 @@
   <ItemGroup>
     <None Include="Resources\料盘.png" />
   </ItemGroup>
+  <ItemGroup />
   <ItemGroup>
-    <Folder Include="bin\Debug32\" />
-    <Folder Include="bin\Debug64\" />
-    <Folder Include="bin\Release\" />
-  </ItemGroup>
-  <ItemGroup>
-    <ProjectReference Include="..\Ew.Data\Ew.Data.csproj">
-      <Project>{ef346eca-600f-412f-8c21-468cd3add704}</Project>
-      <Name>Ew.Data</Name>
-    </ProjectReference>
     <ProjectReference Include="..\HandlerData\HandlerData.csproj">
       <Project>{469cc5d9-a21a-492a-a520-81e0f1686f76}</Project>
       <Name>HandlerData</Name>

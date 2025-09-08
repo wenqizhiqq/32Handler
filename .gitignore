@@ -72,3 +72,4 @@ packages/
 /HandlerUI/.vs
 /HDataBase/.vs
 /NsDemo/.vs
+*.htm

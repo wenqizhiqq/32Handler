@@ -1,2 +1,2 @@
 [note]
-curPointFile=Ç°Ëó³µ¹¤Õ¾
+curPointFile=FrontCar
