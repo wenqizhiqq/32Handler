@@ -16,7 +16,6 @@ using HandlerData.UIData;
 using HandlerData.Materials;
 using HandlerData.UPHData;
 using System.Linq;
-using NsDemo.料仓;
 
 namespace NsDemo.WorkModule
 {
@@ -1034,8 +1033,6 @@ namespace NsDemo.WorkModule
                 _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 1));//不去
                 return 0;
             };
-         
-           
          
             //使用者：11-2,
             _CodeFunctionMap["消息 前上料小车 合成飞拍视觉指令"] = (NotifyInfo info) =>
@@ -2611,15 +2608,7 @@ namespace NsDemo.WorkModule
 
             #endregion
 
-
-
-            #region 料仓
-
-            _CodeFunctionMap["消息 进料仓料仓检测逻辑"] = (NotifyInfo info) =>
-            {
-                return LoadingTray_Module_进料仓.Instance.Runfun(info);            
-            };
-            #endregion
+ 
         }
 
 

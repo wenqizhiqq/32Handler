@@ -18,7 +18,7 @@
   </continIO>
   <stepList Type="System.Collections.Generic.List`1[[NProcUnit.StepInfo, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]" />
   <pauseCount Type="Int16" Value="1" />
-  <pauseAddr Type="Int32" Value="0" />
+  <pauseAddr Type="Int32" Value="-1" />
   <continueVarIdx Type="Int32" Value="0" />
   <ioWtCnt Type="Int16" Value="1" />
   <startIOCnt Type="Int16" Value="1" />

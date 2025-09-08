@@ -77,7 +77,7 @@ namespace HandlerData.Trays
         public AbstractTray() { }
         ~AbstractTray()
         {
-            _Storage.Dispose();
+            _Storage?.Dispose();
         }
         public void SetParameter(string TrayName, short row, short col, short TrayNozzleRowOffset = 1)
         {

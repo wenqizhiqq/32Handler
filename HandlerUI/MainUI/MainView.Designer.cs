@@ -638,6 +638,7 @@
             this.检测取料.TabIndex = 33;
             this.检测取料.Text = "启动";
             this.检测取料.UseVisualStyleBackColor = true;
+            this.检测取料.Visible = false;
             this.检测取料.Click += new System.EventHandler(this.检测取料_Click);
             // 
             // button6
@@ -648,6 +649,7 @@
             this.button6.TabIndex = 34;
             this.button6.Text = "检测放料";
             this.button6.UseVisualStyleBackColor = true;
+            this.button6.Visible = false;
             // 
             // trayStatus_Fix3
             // 
