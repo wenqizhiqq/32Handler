@@ -73,13 +73,13 @@ namespace NsDemo.料仓
         public void initModule()
         {
             //设置IO读取方法
-            IO_Input_Sensor_料盘检测5.Func_ReadIO += ReadIO;
-            IO_Input_Sensor_料盘检测4.Func_ReadIO += ReadIO;
-            IO_Input_Sensor_料盘检测3.Func_ReadIO += ReadIO;
-            IO_Input_Sensor_料盘检测2.Func_ReadIO += ReadIO;
-            IO_Input_Sensor_料盘检测1.Func_ReadIO += ReadIO;
-            IO_Input_Sensor_料盘感应2.Func_ReadIO += ReadIO;
-            IO_Input_Sensor_料盘感应1.Func_ReadIO += ReadIO;
+            IO_Input_Sensor_料盘检测5_触发.Func_ReadIO += ReadIO;
+            IO_Input_Sensor_料盘检测4_触发.Func_ReadIO += ReadIO;
+            IO_Input_Sensor_料盘检测3_触发.Func_ReadIO += ReadIO;
+            IO_Input_Sensor_料盘检测2_触发.Func_ReadIO += ReadIO;
+            IO_Input_Sensor_料盘检测1_触发.Func_ReadIO += ReadIO;
+            IO_Input_Sensor_料盘感应2_触发.Func_ReadIO += ReadIO;
+            IO_Input_Sensor_料盘感应1_触发.Func_ReadIO += ReadIO;
         }
         #endregion
 
