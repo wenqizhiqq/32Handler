@@ -149,7 +149,7 @@
             this.button1.Font = new System.Drawing.Font("宋体", 12F);
             this.button1.Location = new System.Drawing.Point(125, 125);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(90, 30);
+            this.button1.Size = new System.Drawing.Size(90, 34);
             this.button1.TabIndex = 1;
             this.button1.Text = "应用";
             this.button1.UseVisualStyleBackColor = true;
@@ -162,7 +162,7 @@
             this.Controls.Add(this.button1);
             this.Controls.Add(this.groupBox1);
             this.Name = "TrayConveyView";
-            this.Size = new System.Drawing.Size(324, 162);
+            this.Size = new System.Drawing.Size(325, 166);
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
             this.ResumeLayout(false);

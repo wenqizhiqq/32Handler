@@ -64,7 +64,24 @@ namespace EW.Hanlder.Common.Commons
 
         private void UiTextBox_KeyPress(object sender, KeyPressEventArgs e)
         {
-            TextBox_NumberKeyPress(sender, e);
+            if (!(sender is TextBox textBox) || textBox.Tag == null)
+            {
+                return;
+            }
+            string tagVal = Convert.ToString(textBox.Tag);
+            switch (tagVal)
+            {
+                case "_ExcessivePressure":
+                case "_Speed":
+                case "_AccDec":
+                //case "_Speed":
+                    TextBox_DecimalKeyPress(sender, e);
+                    break; 
+                default:
+                    TextBox_NumberKeyPress(sender, e);
+                    break;
+            }
+        
         }
 
         /// <summary>

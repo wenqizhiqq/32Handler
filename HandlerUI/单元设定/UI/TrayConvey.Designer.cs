@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(TrayConvey));
             this.trayConveyView1 = new HandlerUI.单元设定.Control.TrayConveyView();
             this.SuspendLayout();
             // 
@@ -36,20 +37,20 @@
             this.trayConveyView1.Dock = System.Windows.Forms.DockStyle.Fill;
             this.trayConveyView1.Location = new System.Drawing.Point(0, 0);
             this.trayConveyView1.Name = "trayConveyView1";
-            this.trayConveyView1.Size = new System.Drawing.Size(341, 149);
+            this.trayConveyView1.Size = new System.Drawing.Size(325, 170);
             this.trayConveyView1.TabIndex = 0;
             // 
             // TrayConvey
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 12F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(341, 149);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
+            this.ClientSize = new System.Drawing.Size(325, 170);
             this.Controls.Add(this.trayConveyView1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.MaximizeBox = false;
             this.MinimizeBox = false;
             this.Name = "TrayConvey";
-            this.Text = "TrayConvey";
+            this.Text = "料盘搬运臂设定";
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.TrayConvey_FormClosing);
             this.ResumeLayout(false);
 

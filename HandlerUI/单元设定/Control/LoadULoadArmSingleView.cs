@@ -1,4 +1,5 @@
-﻿using HandlerData.UIData;
+﻿using EW.Hanlder.Common.Commons;
+using HandlerData.UIData;
 using HandlerUI.UIOperation;
 using System.Windows.Forms;
 
@@ -10,6 +11,7 @@ namespace HandlerUI.单元设定.Control
         {
             InitializeComponent();
             NLanguage.LanguageHelper.Instance.AddControl(this);
+            TextBoxKeyPressHelper.Instance.ProcessControlsRecursive(this);
         }
 
         public void SetLanguage(string lang)

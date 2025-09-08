@@ -98,13 +98,13 @@ namespace HandlerUI.品种设定.Control
                 int rowHeight = (dataGridView.Height - dataGridView.ColumnHeadersHeight) / dataGridView.RowCount;
                 foreach (DataGridViewRow row in dataGridView.Rows)
                 {
-                    row.Height = Math.Max(rowHeight, 25);
+                    row.Height = Math.Max(rowHeight, 30);
                 }
 
                 if (dataGridView.Columns.Count > 0)
                 {
                     DataGridViewColumn firstColumn = dataGridView.Columns[0];
-                    firstColumn.Width = 100;
+                    firstColumn.Width = 120;
                     firstColumn.AutoSizeMode = DataGridViewAutoSizeColumnMode.None;
                     firstColumn.SortMode = DataGridViewColumnSortMode.NotSortable;
                     firstColumn.DefaultCellStyle = new DataGridViewCellStyle

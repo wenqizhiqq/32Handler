@@ -14,6 +14,7 @@ namespace HandlerUI.单元设定.Control
             InitializeComponent();
             NLanguage.LanguageHelper.Instance.AddControl(this);
             InitData();
+            TextBoxKeyPressHelper.Instance.ProcessControlsRecursive(groupBox1);
         }
         public void SetLanguage(string lang)
         {

@@ -64,7 +64,7 @@
             // checkBox5
             // 
             this.checkBox5.AutoSize = true;
-            this.checkBox5.Location = new System.Drawing.Point(220, 72);
+            this.checkBox5.Location = new System.Drawing.Point(222, 72);
             this.checkBox5.Name = "checkBox5";
             this.checkBox5.Size = new System.Drawing.Size(108, 16);
             this.checkBox5.TabIndex = 15;
@@ -86,7 +86,7 @@
             // checkBox4
             // 
             this.checkBox4.AutoSize = true;
-            this.checkBox4.Location = new System.Drawing.Point(115, 72);
+            this.checkBox4.Location = new System.Drawing.Point(117, 72);
             this.checkBox4.Name = "checkBox4";
             this.checkBox4.Size = new System.Drawing.Size(90, 16);
             this.checkBox4.TabIndex = 14;
@@ -106,7 +106,7 @@
             // checkBox3
             // 
             this.checkBox3.AutoSize = true;
-            this.checkBox3.Location = new System.Drawing.Point(7, 72);
+            this.checkBox3.Location = new System.Drawing.Point(9, 72);
             this.checkBox3.Name = "checkBox3";
             this.checkBox3.Size = new System.Drawing.Size(90, 16);
             this.checkBox3.TabIndex = 12;
@@ -122,6 +122,7 @@
             this.textBox2.Size = new System.Drawing.Size(90, 26);
             this.textBox2.TabIndex = 10;
             this.textBox2.Tag = "_AftShakeWaitTime";
+            this.textBox2.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.textBox1_KeyPress);
             // 
             // label7
             // 

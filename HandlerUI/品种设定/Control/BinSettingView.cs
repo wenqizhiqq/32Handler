@@ -33,6 +33,7 @@ namespace HandlerUI.品种设定.Control
         {
             subscribe(Init);
         }
+
         private void Init()
         {
             for (int i = 0; i < 17; i++)
@@ -66,6 +67,7 @@ namespace HandlerUI.品种设定.Control
                 HLog.Instance.WriteLogUI_Error("初始化Bin设定界面数据失败", ex);
             }
         }
+
         private void button_OK_Click(object sender, EventArgs e)
         {
             HandlerInfo.Instance._VarietySettingInfo._BinSettingInfo._OpenBinNo = (short)comboBox_OpenBin.SelectedIndex;
