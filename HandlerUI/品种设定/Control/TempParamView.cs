@@ -15,7 +15,7 @@ namespace HandlerUI.品种设定.Control
         {
             InitializeComponent();
             NLanguage.LanguageHelper.Instance.AddControl(this);
-            Init();
+            //Init();
         }
         private void Init() 
         {

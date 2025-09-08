@@ -81,7 +81,23 @@ namespace EW.Hanlder.Common.Commons
                     TextBox_NumberKeyPress(sender, e);
                     break;
             }
-        
+
+            #region MyRegion
+            //            _ICCount_LowYield_YieldRate
+            //_ICCount_LowYield_YieldRate_ReCheck
+            //_Threshold_LowYield_YieldRate
+            //_Threshold_LowYield_YieldRate_ReCheck
+            //_ICCount_HighYield_YieldRate
+            //_ICCount_HighYield_YieldRate_ReCheck
+            //_Threshold_HighYield_YieldRate
+            //_Threshold_HighYield_YieldRate_ReCheck
+            //_F1Threshold_DefProRate
+            //_F1Threshold_DefProRate_ReCheck
+            //_F2Threshold_DefProRate
+            //_F2Threshold_DefProRate_ReCheck
+            //_F3Threshold_DefProRate
+            //_F3Threshold_DefProRate_ReCheck 
+            #endregion
         }
 
         /// <summary>
