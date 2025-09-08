@@ -10,54 +10,34 @@ namespace NsDemo.料仓
     {
         public enum Level
         {
-            highLevel = 1,
-            lowLevel = 0
+            reading = 2
         }
         /// <summary>
         /// 有效电平
-        /// </summary>
-        public Level Level_Active { get; set; }
-        /// <summary>
-        /// 无效电平
-        /// </summary>
-        public Level Level_InActive { get; set; }
-        
-
-
+        /// </summary>   
         public string IOName { get; set; }
         /// <summary>
         /// 信号触发
         /// </summary>
-        public int TriggerNum_Active { get; set; }
+        public int TriggerNum { get; set; }
 
-
+        /// <summary>
+        /// 上次的信号结果
+        /// </summary>
+        public int LastRet { get; set; } = -1;
 
         /// <summary>
         /// 当前有效电平触发次数
         /// </summary>
-        public int CurNum_ActiveTrigger { get; set; }
-
-
+        public int CurNum_Trigger { get; set; }
 
         public Func<string, int> Func_ReadIO { get; set; }
 
-
-        public IO_Input_Sensor(string strIOName, int triggernum = 1, Level level_有信号 = Level.highLevel)
+        public IO_Input_Sensor(string strIOName, int triggernum = 1)
         {
             IOName = strIOName;
-            TriggerNum_Active = triggernum;
-            Level_Active = level_有信号;
-            if(level_有信号 == Level.highLevel)
-            {
-                Level_InActive = Level.lowLevel;
-            }
-            else
-            {
-                Level_InActive = Level.highLevel;
-            }
+            TriggerNum = triggernum;
         }
-
-
 
         /// <summary>
         ///读IO信号
@@ -66,35 +46,20 @@ namespace NsDemo.料仓
         public int ReadIO()
         {
             int ret = Func_ReadIO(IOName);
-
-            if(Level_Active == Level.highLevel)
-            {
-                if(ret == 1)
-                {
-                    CurNum_ActiveTrigger++;
-                }
-            }
-
-            else if (Level_Active == Level.lowLevel)
-            {
-                if (ret == 0)
-                {
-                    CurNum_ActiveTrigger++;
-                }
-            }
-
-
-            if(CurNum_ActiveTrigger >= TriggerNum_Active)
-            {
-                return (int)Level_Active;
+            if (ret == LastRet) 
+            { 
+                CurNum_Trigger++; 
             }
             else
             {
-                return (int)Level_InActive;
+                LastRet = ret;
+                CurNum_Trigger = 0;
             }
-            
-
-
+            if(CurNum_Trigger >= TriggerNum)
+            {
+                return (int)Level.reading;
+            }
+            return ret;
         }
 
     }

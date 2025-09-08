@@ -16,6 +16,7 @@ using HandlerData.UIData;
 using HandlerData.Materials;
 using HandlerData.UPHData;
 using System.Linq;
+using NsDemo.料仓;
 
 namespace NsDemo.WorkModule
 {
@@ -2608,7 +2609,13 @@ namespace NsDemo.WorkModule
 
             #endregion
 
- 
+
+            #region =======料仓=======
+            _CodeFunctionMap["消息 进料仓料仓检测逻辑"] = (NotifyInfo info) =>
+            {
+                return LoadingTray_Module_进料仓.Instance.Runfun(info);
+            };
+            #endregion
         }
 
 
