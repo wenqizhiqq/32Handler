@@ -338,14 +338,27 @@
     <Compile Include="WorkModule\SendProcess.cs" />
     <Compile Include="伺服飞拍\FryCCDInfo.cs" />
     <Compile Include="伺服飞拍\FryCCD_ByDriver.cs" />
+    <Compile Include="料仓\INEmptyTray_Module_进空盘仓.cs" />
     <Compile Include="料仓\IO_Input_Sensor.cs" />
     <Compile Include="料仓\LoadingTray_Module_进料仓.cs" />
+    <Compile Include="料仓\OutEmptyTray_Module_出空盘仓.cs" />
+    <Compile Include="料仓\多语言\LoadingTray.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>LoadingTray.resx</DependentUpon>
+    </Compile>
     <EmbeddedResource Include="Language\MyMessage.en-US.resx" />
     <EmbeddedResource Include="Language\MyMessage.ja-JP.resx" />
     <EmbeddedResource Include="Language\MyMessage.ko-KR.resx" />
     <EmbeddedResource Include="Language\MyMessage.resx" />
     <EmbeddedResource Include="Language\MyMessage.vi-VN.resx" />
     <EmbeddedResource Include="Language\MyMessage.zh-TW.resx" />
+    <EmbeddedResource Include="Language\NMessageBox.en-US.resx" />
+    <EmbeddedResource Include="Language\NMessageBox.ja-JP.resx" />
+    <EmbeddedResource Include="Language\NMessageBox.ko-KR.resx" />
+    <EmbeddedResource Include="Language\NMessageBox.resx" />
+    <EmbeddedResource Include="Language\NMessageBox.vi-VN.resx" />
+    <EmbeddedResource Include="Language\NMessageBox.zh-TW.resx" />
     <EmbeddedResource Include="MyMessageBox\MessageBox_Tray_Nozzle.resx">
       <DependentUpon>MessageBox_Tray_Nozzle.cs</DependentUpon>
     </EmbeddedResource>
@@ -366,6 +379,15 @@
       <SubType>Designer</SubType>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
     </EmbeddedResource>
+    <EmbeddedResource Include="料仓\多语言\LoadingTray.en-US.resx" />
+    <EmbeddedResource Include="料仓\多语言\LoadingTray.ja-JP.resx" />
+    <EmbeddedResource Include="料仓\多语言\LoadingTray.ko-KR.resx" />
+    <EmbeddedResource Include="料仓\多语言\LoadingTray.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>LoadingTray.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="料仓\多语言\LoadingTray.vi-VN.resx" />
+    <EmbeddedResource Include="料仓\多语言\LoadingTray.zh-TW.resx" />
     <None Include="app.config" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>

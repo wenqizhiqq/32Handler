@@ -85,7 +85,6 @@ namespace HandlerUI.状态显示.Control
                 tipText += $"\n加热盘加热时间: {0} 秒";
             }
 
-
             if (_Info._TestResult != string.Empty)
             {
                 tipText += $"\n测试结果: {_Info._TestResult}";
