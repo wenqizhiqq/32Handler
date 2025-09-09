@@ -118,8 +118,8 @@ namespace HandlerData.TrayNozzleManager
             m_ULoadNozzle = new NozzleArray(false);
             m_LoadRotateTray = new RotateTray();
             m_ULoadRotateTray = new RotateTray();
-            m_TempTray1 = new TempTray();
-            m_TempTray2 = new TempTray();
+            m_TempTray1 = new TempTray(true);
+            m_TempTray2 = new TempTray(false);
             m_LoadTray = new LoadMaterialsTray();
             m_Auto1ULoadTray = new Auto1ULoadTray();
             m_Auto2ULoadTray = new Auto2ULoadTray();

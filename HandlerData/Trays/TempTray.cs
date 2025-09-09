@@ -3,6 +3,8 @@ using HandlerData.Materials;
 using HandlerData.Nozzles;
 using HandlerData.UIData;
 using HandlerDB;
+using NMotionCtrl;
+
 using System;
 using System.Windows.Forms;
 
@@ -11,9 +13,13 @@ namespace HandlerData.Trays
    
     public class TempTray : AbstractTray
     {
-        
-        public TempTray()
+        /// <summary>
+        /// 温度盘1 true 2 false
+        /// </summary>
+        private bool _IsTempTray1 { get; set; }
+        public TempTray(bool IsTempTray1)
         {
+            _IsTempTray1 = IsTempTray1;
         }
         /// <summary>
         /// 设置物料携带信息，
@@ -45,8 +51,12 @@ namespace HandlerData.Trays
         /// <returns></returns>
         public override bool PutMaterial(NozzleArray nozzleArray)
         {
-            _CurTakePutMaterialType = (TakeMaterialsType)m_reg.GetDValue("温度盘取放料方式");
-            return AutoSwitchPutMaterials(_CurTakePutMaterialType, nozzleArray);
+            nozzleArray.ResetAll();
+            _CurTakePutMaterialType = TakeMaterialsType.Optimal;
+            return PutMaterials_Optimal(nozzleArray); 
+
+            //_CurTakePutMaterialType = (TakeMaterialsType)m_reg.GetDValue("温度盘取放料方式");
+            //return AutoSwitchPutMaterials(_CurTakePutMaterialType, nozzleArray);
         }
         /// <summary>
         /// 取料
@@ -55,8 +65,12 @@ namespace HandlerData.Trays
         /// <returns></returns>
         public override bool TakeMaterial(NozzleArray nozzleArray)
         {
-            _CurTakePutMaterialType = (TakeMaterialsType)m_reg.GetDValue("温度盘取放料方式");
-            return AutoSwitchTakeMaterials(_CurTakePutMaterialType, nozzleArray);
+            nozzleArray.ResetAll();
+            _CurTakePutMaterialType = TakeMaterialsType.Optimal;
+            return TakeMaterials_Optimal(nozzleArray);
+
+            //_CurTakePutMaterialType = (TakeMaterialsType)m_reg.GetDValue("温度盘取放料方式");
+            //return AutoSwitchTakeMaterials(_CurTakePutMaterialType, nozzleArray);
         }
 
         /// <summary>
@@ -100,7 +114,7 @@ namespace HandlerData.Trays
                 for (int trayRow = trayStartRow, nozzleRow = 0; nozzleRow < nozzleArray._Row && trayRow < _Row; trayRow += _TrayNozzleRowOffset, nozzleRow++)
                 {
                     if (trayRow >= _Row) return count;
-                    for (int trayCol = trayStartCol, nozzleCol = 0; nozzleCol < nozzleArray._Col && trayCol < _Col; trayCol++, nozzleCol++)
+                    for (int trayCol = trayStartCol, nozzleCol = 0; nozzleCol < nozzleArray._Col && trayCol < _Col; trayCol += _TrayNozzleColOffset, nozzleCol++)
                     {
                         if (trayCol >= _Col) break;
                         if ((nozzleArray._Nozzles[nozzleRow, nozzleCol]._IsDisabled == true) || (nozzleArray._Nozzles[nozzleRow, nozzleCol]._Material != null)) //禁用 有产品 跳过
@@ -184,7 +198,74 @@ namespace HandlerData.Trays
 
         protected override void InitPointParam()
         {
+            TrayTypeInfo trayInfo = HandlerInfo.Instance._VarietySettingInfo._trayDefinitionInfo._HeatRefrigeraPanel;
+            double startRowOffset = trayInfo._XYStartPos[0];
+            double startColOffset = trayInfo._XYStartPos[1];
+            _ColOffset = trayInfo._XYOffset[0];
+            _RowOffset = trayInfo._XYOffset[1];
 
+            //计算变行列间隔值
+            _TrayNozzleColOffset = (short)((16 / _RowOffset) + 1);
+            _TrayNozzleRowOffset = (short)((28 / _ColOffset) + 1);
+
+
+            short stationID_上料XY工站 = _Motion.GetStationIDByName("上料XY工站");
+            short stationID_上料变距XY工站 = _Motion.GetStationIDByName("上料变距XY工站");
+            NPoint nPoint1 = new NPoint();
+            nPoint1.name = _IsTempTray1 == true ? "温度盘1矫正块示教点位" : "温度盘2矫正块示教点位";
+            _Motion.GetPoint(stationID_上料XY工站, ref nPoint1);
+            //计算第一个吸嘴对孔的位置
+            nPoint1.pos[0] += _ColOffset * _TrayNozzleColOffset;
+            nPoint1.pos[1] -= _RowOffset * _TrayNozzleRowOffset;
+            //计算第一个吸嘴对应料盘顶点的位置
+            double Xoffset = m_reg.GetDValue("温度盘校准块X距离");
+            double Yoffset = m_reg.GetDValue("温度盘校准块Y距离");
+            nPoint1.pos[0] -= Xoffset;
+            nPoint1.pos[1] += Yoffset;
+
+            //左上点
+            NPoint nPoint3 = new NPoint();
+            nPoint3.name = _IsTempTray1 == true ? "温度盘1左上点" : "温度盘2左上点";
+            _Motion.GetPoint(stationID_上料XY工站, ref nPoint3);
+            nPoint3.pos[0] = nPoint1.pos[0] + startRowOffset;
+            nPoint3.pos[1] = nPoint1.pos[1] - startColOffset;
+            _Motion.SetPoint(stationID_上料XY工站, nPoint3);
+
+            //右上点
+            NPoint nPoint4 = new NPoint();
+            nPoint4.name = _IsTempTray1 == true ? "温度盘1右上点" : "温度盘2右上点";
+            _Motion.GetPoint(stationID_上料XY工站, ref nPoint4);
+            nPoint4.pos[0] = nPoint3.pos[0] + _ColOffset * (_Col - 1);
+            nPoint4.pos[1] = nPoint3.pos[1];
+            _Motion.SetPoint(stationID_上料XY工站, nPoint4);
+
+            //左下点
+            NPoint nPoint5 = new NPoint();
+            nPoint5.name = _IsTempTray1 == true ? "温度盘1左下点" : "温度盘2左下点";
+            _Motion.GetPoint(stationID_上料XY工站, ref nPoint5);
+            nPoint5.pos[0] = nPoint3.pos[0];
+            nPoint5.pos[1] = nPoint3.pos[1] - _RowOffset * (_Row - 1);
+            _Motion.SetPoint(stationID_上料XY工站, nPoint5);
+
+            //右下点
+            NPoint nPoint6 = new NPoint();
+            nPoint6.name = _IsTempTray1 == true ? "温度盘1右下点" : "温度盘2右下点";
+            _Motion.GetPoint(stationID_上料XY工站, ref nPoint6);
+            nPoint6.pos[0] = nPoint4.pos[0];
+            nPoint6.pos[1] = nPoint5.pos[1];
+            _Motion.SetPoint(stationID_上料XY工站, nPoint6);
+
+            //计算变距点
+            NPoint nPoint7 = new NPoint();
+            nPoint7.name = "温度盘校准块示教点";
+            _Motion.GetPoint(stationID_上料变距XY工站, ref nPoint7);
+
+            NPoint nPoint8 = new NPoint();
+            nPoint8.name = "温度盘变距点";
+            _Motion.GetPoint(stationID_上料变距XY工站, ref nPoint8);
+            nPoint8.pos[0] = m_reg.GetDValue("温度盘变距校准块列间距") - _RowOffset * _TrayNozzleColOffset + nPoint7.pos[0];
+            nPoint8.pos[1] = m_reg.GetDValue("温度盘变距校准块行间距") - _ColOffset * _TrayNozzleRowOffset + nPoint7.pos[1];
+            _Motion.SetPoint(stationID_上料变距XY工站, nPoint8);
         }
 
         private double GetMaterialHeatingTime()

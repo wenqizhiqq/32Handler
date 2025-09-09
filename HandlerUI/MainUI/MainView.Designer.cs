@@ -647,9 +647,9 @@
             this.button6.Name = "button6";
             this.button6.Size = new System.Drawing.Size(75, 23);
             this.button6.TabIndex = 34;
-            this.button6.Text = "检测放料";
+            this.button6.Text = "重置吸嘴";
             this.button6.UseVisualStyleBackColor = true;
-            this.button6.Visible = false;
+            this.button6.Click += new System.EventHandler(this.button6_Click);
             // 
             // trayStatus_Fix3
             // 
