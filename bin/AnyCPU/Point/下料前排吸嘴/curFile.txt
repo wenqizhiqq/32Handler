@@ -1,2 +1,2 @@
 [note]
-curPointFile=обаог╟еенЭвЛ
+curPointFile=

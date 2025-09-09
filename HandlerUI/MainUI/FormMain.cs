@@ -44,7 +44,7 @@ namespace HandlerUI
 			InitObject(formStart);
             TrayManager.GetInstance().InitMaterials();
             TopMost = true;
-            formStart.CloseWin();
+			formStart.CloseWin();
         }
 
 		private void MainView_Load(object sender, EventArgs e)

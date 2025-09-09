@@ -314,7 +314,7 @@ namespace NsDemo.WorkModule
         {
             for (int i = 0; i < num; i++)
             {
-                if (MCErrorCode.Success != m_motion.WriteIO($"{IOName}{i}", value))
+                if (MCErrorCode.Success != m_motion.WriteIO($"{IOName}{i+1}", value))
                 {
                     return false;
                 }
@@ -346,7 +346,7 @@ namespace NsDemo.WorkModule
         /// <returns></returns>
         public bool WriteIO_ByMaterialsInfo(bool[,] info, string SensorName, short SensorUpDown)
 		{
-			short count = 0;
+			short count = 1;
 			for (int i = 0; i < info.GetLength(0); i++)
 			{
 				for (int j = 0; j < info.GetLength(1); j++)

@@ -51,7 +51,11 @@ namespace HandlerData.Trays
         /// <summary>
         /// 与吸嘴行偏差
         /// </summary>
-        protected short _TrayNozzleRowOffset { get; private set; }
+        protected short _TrayNozzleRowOffset { get; set; }
+        /// <summary>
+        /// 与吸嘴行偏差
+        /// </summary>
+        protected short _TrayNozzleColOffset { get;  set; }
         /// <summary>
         /// 取放料类型
         /// </summary>
@@ -501,7 +505,7 @@ namespace HandlerData.Trays
                 bool[,] nozzleTakeStatus = (bool[,])nozzleArray._TakePutMaterialsInfo._OperationNozzleMark.Clone();
                 for (short row = 0; row < _Row; row++)
                 {
-                    for (short col = 0; col < _Col; col++)
+                    for (short col = 0; col < _Col - nozzleArray._Nozzles.GetLength(1)+1; col++) 
                     {
                         short num = FindMaxMaterialsPut(row, col, nozzleArray, ref nozzleTakeStatus);
                         if (num > count)
@@ -614,7 +618,7 @@ namespace HandlerData.Trays
                 bool[,] nozzleTakeStatus = (bool[,])nozzleArray._TakePutMaterialsInfo._OperationNozzleMark.Clone();
                 for (short row = 0; row < _Row; row++)
                 {
-                    for (short col = 0; col < _Col; col++)
+                    for (short col = 0; col < _Col - nozzleArray._Nozzles.GetLength(1)+1; col++) 
                     {
                         short num;
                         num = FindMaxMaterialsTake(row, col, nozzleArray, ref nozzleTakeStatus);
@@ -724,10 +728,10 @@ namespace HandlerData.Trays
                 string name = _TrayName;
                 short trayRow, trayCol;
                 trayRow = nozzleArray._TakePutMaterialsInfo._Row;
-                for (short nozzleRow = 0; nozzleRow < nozzleArray._TakePutMaterialsInfo._OperationNozzleMark.GetLength(0) && trayRow < _Row; nozzleRow++, trayRow += (short)_TrayNozzleRowOffset) 
+                for (short nozzleRow = 0; nozzleRow < nozzleArray._TakePutMaterialsInfo._OperationNozzleMark.GetLength(0) && trayRow < _Row; nozzleRow++, trayRow += _TrayNozzleRowOffset) 
                 {
                     trayCol = nozzleArray._TakePutMaterialsInfo._Col;
-                    for (short nozzleCol = 0; nozzleCol < nozzleArray._TakePutMaterialsInfo._OperationNozzleMark.GetLength(1) && trayCol < _Col; nozzleCol++, trayCol++) 
+                    for (short nozzleCol = 0; nozzleCol < nozzleArray._TakePutMaterialsInfo._OperationNozzleMark.GetLength(1) && trayCol < _Col; nozzleCol++, trayCol += _TrayNozzleColOffset) 
                     {
                         if (nozzleArray._TakePutMaterialsInfo._OperationNozzleMark[nozzleRow, nozzleCol] == true)
                         {
@@ -899,10 +903,10 @@ namespace HandlerData.Trays
                 short trayRow, trayCol;
                 bool hasSensorCheck = sensorCheckStatus != null;
                 trayRow = nozzleArray._TakePutMaterialsInfo._Row;
-                for (short nozzleRow = 0; nozzleRow < nozzleArray._TakePutMaterialsInfo._OperationNozzleMark.GetLength(0)&& trayRow<_Row; nozzleRow++, trayRow += (short)_TrayNozzleRowOffset)
+                for (short nozzleRow = 0; nozzleRow < nozzleArray._TakePutMaterialsInfo._OperationNozzleMark.GetLength(0)&& trayRow<_Row; nozzleRow++, trayRow += _TrayNozzleRowOffset)
                 {
                     trayCol = nozzleArray._TakePutMaterialsInfo._Col;
-                    for (short nozzleCol = 0; nozzleCol < nozzleArray._TakePutMaterialsInfo._OperationNozzleMark.GetLength(1) && trayCol<_Col; nozzleCol++, trayCol++)
+                    for (short nozzleCol = 0; nozzleCol < nozzleArray._TakePutMaterialsInfo._OperationNozzleMark.GetLength(1) && trayCol < _Col; nozzleCol++, trayCol += _TrayNozzleColOffset) 
                     {
                         if (nozzleArray._TakePutMaterialsInfo._OperationNozzleMark[nozzleRow, nozzleCol] == false) 
                             continue;
@@ -961,10 +965,11 @@ namespace HandlerData.Trays
             short count = 0;
             try
             {
+
                 for (int trayRow = trayStartRow, nozzleRow = 0; nozzleRow < nozzleArray._Row && trayRow < _Row; trayRow += _TrayNozzleRowOffset, nozzleRow++) 
                 {
                     if (trayRow >= _Row) return count;
-                    for (int trayCol = trayStartCol, nozzleCol = 0; nozzleCol < nozzleArray._Col && trayCol < _Col; trayCol++, nozzleCol++) 
+                    for (int trayCol = trayStartCol, nozzleCol = 0; nozzleCol < nozzleArray._Col && trayCol < _Col; trayCol+= _TrayNozzleColOffset, nozzleCol++) 
                     {
                         if (trayCol >= _Col) break;
                         if ((nozzleArray._Nozzles[nozzleRow, nozzleCol]._IsDisabled == true) || (nozzleArray._Nozzles[nozzleRow, nozzleCol]._Material != null)) //禁用 有产品 跳过
@@ -1007,7 +1012,7 @@ namespace HandlerData.Trays
                 for (int trayRow = trayStartRow, nozzleRow = 0; nozzleRow < nozzleArray._Row && trayRow < _Row; trayRow += _TrayNozzleRowOffset, nozzleRow++) 
                 {
                     if (trayRow >= _Row) return count;
-                    for (int trayCol = trayStartCol, nozzleCol = 0; nozzleCol < nozzleArray._Col && trayCol < _Col; trayCol++, nozzleCol++) 
+                    for (int trayCol = trayStartCol, nozzleCol = 0; nozzleCol < nozzleArray._Col && trayCol < _Col; trayCol += _TrayNozzleColOffset, nozzleCol++) 
                     {
                         if (trayCol >= _Col) break;
                         if ((nozzleArray._Nozzles[nozzleRow, nozzleCol]._IsDisabled == true) || (nozzleArray._Nozzles[nozzleRow, nozzleCol]._Material == null)) //禁用 有产品 跳过
@@ -1238,38 +1243,38 @@ namespace HandlerData.Trays
         {
             try
             {
-                //NPoint standardPt = new NPoint();//基准点
-                //NPoint LeftUpPt = new NPoint();// 左上
-                //NPoint RightUpPt = new NPoint();//右上
-                //NPoint LeftDownPt = new NPoint();//左下
-                //NPoint RightDownPt = new NPoint();//右下
-                //standardPt.name = _TrayName + "_基准点";
-                //LeftUpPt.name = _TrayName + "_左上";
-                //RightUpPt.name = _TrayName + "_右上";
-                //LeftDownPt.name = _TrayName + "_左下";
-                //RightDownPt.name = _TrayName + "_右下";
-                //_Motion.GetPoint(stationId, ref standardPt);
-                //_Motion.GetPoint(stationId, ref LeftUpPt);
-                //_Motion.GetPoint(stationId, ref RightUpPt);
-                //_Motion.GetPoint(stationId, ref LeftDownPt);
-                //_Motion.GetPoint(stationId, ref RightDownPt);
-                ////左上
-                //LeftUpPt.pos[0] = standardPt.pos[0] + startRowOffset;
-                //LeftUpPt.pos[1] = standardPt.pos[1] + startColOffset;
-                ////右上
-                //RightUpPt.pos[0] = LeftUpPt.pos[0] + _RowOffset * (_Row - 1);
-                //RightUpPt.pos[1] = LeftUpPt.pos[1];
-                ////左下
-                //LeftDownPt.pos[0] = LeftUpPt.pos[0];
-                //LeftDownPt.pos[1] = LeftUpPt.pos[1] + _ColOffset * (_Col - 1);
-                ////右下
-                //RightDownPt.pos[0] = LeftUpPt.pos[0] + _RowOffset * (_Row - 1);
-                //RightDownPt.pos[1] = LeftUpPt.pos[1] + _ColOffset * (_Col - 1);
+                NPoint standardPt = new NPoint();//基准点
+                NPoint LeftUpPt = new NPoint();// 左上
+                NPoint RightUpPt = new NPoint();//右上
+                NPoint LeftDownPt = new NPoint();//左下
+                NPoint RightDownPt = new NPoint();//右下
+                standardPt.name = _TrayName + "_基准点";
+                LeftUpPt.name = _TrayName + "_左上";
+                RightUpPt.name = _TrayName + "_右上";
+                LeftDownPt.name = _TrayName + "_左下";
+                RightDownPt.name = _TrayName + "_右下";
+                _Motion.GetPoint(stationId, ref standardPt);
+                _Motion.GetPoint(stationId, ref LeftUpPt);
+                _Motion.GetPoint(stationId, ref RightUpPt);
+                _Motion.GetPoint(stationId, ref LeftDownPt);
+                _Motion.GetPoint(stationId, ref RightDownPt);
+                //左上
+                LeftUpPt.pos[0] = standardPt.pos[0] + startRowOffset;
+                LeftUpPt.pos[1] = standardPt.pos[1] + startColOffset;
+                //右上
+                RightUpPt.pos[0] = LeftUpPt.pos[0] + _RowOffset * (_Row - 1);
+                RightUpPt.pos[1] = LeftUpPt.pos[1];
+                //左下
+                LeftDownPt.pos[0] = LeftUpPt.pos[0];
+                LeftDownPt.pos[1] = LeftUpPt.pos[1] + _ColOffset * (_Col - 1);
+                //右下
+                RightDownPt.pos[0] = LeftUpPt.pos[0] + _RowOffset * (_Row - 1);
+                RightDownPt.pos[1] = LeftUpPt.pos[1] + _ColOffset * (_Col - 1);
 
-                //_Motion.SetPoint(stationId, LeftUpPt);
-                //_Motion.SetPoint(stationId, RightUpPt);
-                //_Motion.SetPoint(stationId, LeftDownPt);
-                //_Motion.SetPoint(stationId, RightDownPt);
+                _Motion.SetPoint(stationId, LeftUpPt);
+                _Motion.SetPoint(stationId, RightUpPt);
+                _Motion.SetPoint(stationId, LeftDownPt);
+                _Motion.SetPoint(stationId, RightDownPt);
             }
             catch (Exception ex)
             {

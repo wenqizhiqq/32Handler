@@ -1,2 +1,2 @@
 [note]
-curPointFile=下料变距XY工站
+curPointFile=涓嬫枡
