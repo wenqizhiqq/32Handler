@@ -220,7 +220,7 @@ namespace NsDemo.料仓
                 sensor_料盘有无 == 0 
                 )
             {//检测3 4  触发   
-                _procunit.PJumpStep(info.ProcID, (short)3, (short)0);
+                _procunit.PJumpStep(info.ProcID, (short)2, (short)0);
                 return 0;
             }
             else if (
@@ -231,7 +231,7 @@ namespace NsDemo.料仓
       
                 sensor_料盘有无 == 0)
             {//检测3  触发
-                _procunit.PJumpStep(info.ProcID, (short)4, (short)0);
+                _procunit.PJumpStep(info.ProcID, (short)3, (short)0);
                 return 0;
             }
             else if (
@@ -242,20 +242,10 @@ namespace NsDemo.料仓
              
                 sensor_料盘有无 == 0)
             {//检测3  感应2触发
-                _procunit.PJumpStep(info.ProcID, (short)5, (short)0);
+                _procunit.PJumpStep(info.ProcID, (short)4, (short)0);
                 return 0;
             }
-            else if (
-                sensor_检测3 == 1 &&
-                sensor_检测4 == 0 &&
-                sensor_感应2 == 1 &&
-                sensor_感应1 == 0 &&
-           
-                sensor_料盘有无 == 1)
-            {//检测3  感应2  有无触发
-                _procunit.PJumpStep(info.ProcID, (short)5, (short)0);
-                return 0;
-            }
+
             else if (
                 sensor_检测3 == 0 &&
                 sensor_检测4 == 0 &&
@@ -264,7 +254,7 @@ namespace NsDemo.料仓
           
                 sensor_料盘有无 == 1)
             {//感应2  有无触发
-                _procunit.PJumpStep(info.ProcID, (short)6, (short)0);
+                _procunit.PJumpStep(info.ProcID, (short)5, (short)0);
                 return 0;
             }
             else if (
@@ -275,7 +265,7 @@ namespace NsDemo.料仓
        
                 sensor_料盘有无 == 1)
             {//有无触发
-                _procunit.PJumpStep(info.ProcID, (short)7, (short)0);
+                _procunit.PJumpStep(info.ProcID, (short)6, (short)0);
                 return 0;
             }
 
@@ -296,13 +286,13 @@ namespace NsDemo.料仓
                  )
                  )
             {//料盘有无-感应1触发-分盘气缸伸出
-                _procunit.PJumpStep(info.ProcID, (short)8, (short)0);
+                _procunit.PJumpStep(info.ProcID, (short)7, (short)0);
                 return 0;
             }
             else if (
                  sensor_检测3 == 0 &&
                  sensor_检测4 == 0 &&
-      
+                 isStation_在分盘气缸以上()==true &&
                  sensor_感应2 == 0 &&
                  sensor_感应1 == 0 &&
                  sensor_料盘有无 == 1 &&
@@ -313,7 +303,7 @@ namespace NsDemo.料仓
                  sensor_分盘气缸4_正 == 1 
                  )
                  )
-            {//料盘有无-感应1触发-分盘气缸缩回
+            {//有无触发-Z轴在分盘气缸以上-分盘气缸伸出
                 _procunit.PJumpStep(info.ProcID, (short)9,(short)0);
                 return 0;
             }

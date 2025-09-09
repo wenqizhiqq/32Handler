@@ -25,10 +25,7 @@ namespace NsDemo.料仓
         }
         public TrayStatus CurTrayStatus { get; set; } = TrayStatus.UNKNOW;
 
-        /// <summary>
-        /// 是否复位
-        /// </summary>
-        private bool isAxisHome = false;
+ 
 
         //出空盘仓所有的  IO输入  
         private static IO_Input_Sensor IO_Input_Sensor_料盘检测4_触发 = new IO_Input_Sensor("出空盘仓料盘检测4", 2); 

@@ -445,13 +445,7 @@ namespace NsDemo.料仓
             }
             return 0;
         }
-        /// <summary>
-        /// 设置模组回原成功
-        /// </summary>
-        public void SetAxisHomeFinish()
-        {
-            isAxisHome = true;
-        }
+ 
         #endregion
     }
 }
