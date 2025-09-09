@@ -4,6 +4,8 @@ using HandlerData.Nozzles;
 using HandlerData.UIData;
 using HandlerLog;
 
+using NMotionCtrl;
+
 namespace HandlerData.Trays
 {
     /// <summary>
@@ -14,8 +16,12 @@ namespace HandlerData.Trays
         public Auto1ULoadTray(){}
         public override bool PutMaterial(NozzleArray nozzleArray)
         {
-            _CurTakePutMaterialType = HandlerInfo.Instance._VarietySettingInfo._trayDefinitionInfo._Auto1Tray._TakeType;
-            return AutoSwitchPutMaterials(_CurTakePutMaterialType, nozzleArray);
+            nozzleArray.ResetAll();
+            _CurTakePutMaterialType = TakeMaterialsType.Optimal;
+            return PutMaterials_Optimal(nozzleArray);
+
+            //_CurTakePutMaterialType = HandlerInfo.Instance._VarietySettingInfo._trayDefinitionInfo._Auto1Tray._TakeType;
+            //return AutoSwitchPutMaterials(_CurTakePutMaterialType, nozzleArray);
         }
 
         protected override void InitPointParam()
@@ -23,12 +29,7 @@ namespace HandlerData.Trays
             try
             {
                 TrayTypeInfo trayInfo = HandlerInfo.Instance._VarietySettingInfo._trayDefinitionInfo._Auto1Tray._TrayTypeInfo;
-                short stationId = 0;
-                double startRowOffset = trayInfo._XYStartPos[0];
-                double startColOffset = trayInfo._XYStartPos[1];
-                _RowOffset = trayInfo._XYOffset[0];
-                _ColOffset = trayInfo._XYOffset[1];
-                SetTryPoint(stationId, startRowOffset, startColOffset);
+                SetTrayPoint("Auto1", trayInfo);
             }
             catch (System.Exception ex)
             {
@@ -53,12 +54,7 @@ namespace HandlerData.Trays
             try
             {
                 TrayTypeInfo trayInfo = HandlerInfo.Instance._VarietySettingInfo._trayDefinitionInfo._Auto2Tray._TrayTypeInfo;
-                short stationId = 0;
-                double startRowOffset = trayInfo._XYStartPos[0];
-                double startColOffset = trayInfo._XYStartPos[1];
-                _RowOffset = trayInfo._XYOffset[0];
-                _ColOffset = trayInfo._XYOffset[1];
-                SetTryPoint(stationId, startRowOffset, startColOffset);
+                SetTrayPoint("Auto2", trayInfo);
             }
             catch (System.Exception ex)
             {
@@ -82,12 +78,7 @@ namespace HandlerData.Trays
             try
             {
                 TrayTypeInfo trayInfo = HandlerInfo.Instance._VarietySettingInfo._trayDefinitionInfo._Auto3Tray._TrayTypeInfo;
-                short stationId = 0;
-                double startRowOffset = trayInfo._XYStartPos[0];
-                double startColOffset = trayInfo._XYStartPos[1];
-                _RowOffset = trayInfo._XYOffset[0];
-                _ColOffset = trayInfo._XYOffset[1];
-                SetTryPoint(stationId, startRowOffset, startColOffset);
+                SetTrayPoint("Auto3", trayInfo);
             }
             catch (System.Exception ex)
             {
@@ -111,12 +102,7 @@ namespace HandlerData.Trays
             try
             {
                 TrayTypeInfo trayInfo = HandlerInfo.Instance._VarietySettingInfo._trayDefinitionInfo._Fix1Tray._TrayTypeInfo;
-                short stationId = 0;
-                double startRowOffset = trayInfo._XYStartPos[0];
-                double startColOffset = trayInfo._XYStartPos[1];
-                _RowOffset = trayInfo._XYOffset[0];
-                _ColOffset = trayInfo._XYOffset[1];
-                SetTryPoint(stationId, startRowOffset, startColOffset);
+                SetTrayPoint("Fix1", trayInfo);
             }
             catch (System.Exception ex)
             {
@@ -140,12 +126,7 @@ namespace HandlerData.Trays
             try
             {
                 TrayTypeInfo trayInfo = HandlerInfo.Instance._VarietySettingInfo._trayDefinitionInfo._Fix2Tray._TrayTypeInfo;
-                short stationId = 0;
-                double startRowOffset = trayInfo._XYStartPos[0];
-                double startColOffset = trayInfo._XYStartPos[1];
-                _RowOffset = trayInfo._XYOffset[0];
-                _ColOffset = trayInfo._XYOffset[1];
-                SetTryPoint(stationId, startRowOffset, startColOffset);
+                SetTrayPoint("Fix2", trayInfo);
             }
             catch (System.Exception ex)
             {
@@ -169,12 +150,7 @@ namespace HandlerData.Trays
             try
             {
                 TrayTypeInfo trayInfo = HandlerInfo.Instance._VarietySettingInfo._trayDefinitionInfo._Fix3Tray._TrayTypeInfo;
-                short stationId = 0;
-                double startRowOffset = trayInfo._XYStartPos[0];
-                double startColOffset = trayInfo._XYStartPos[1];
-                _RowOffset = trayInfo._XYOffset[0];
-                _ColOffset = trayInfo._XYOffset[1];
-                SetTryPoint(stationId, startRowOffset, startColOffset);
+                SetTrayPoint("Fix3", trayInfo);
             }
             catch (System.Exception ex)
             {

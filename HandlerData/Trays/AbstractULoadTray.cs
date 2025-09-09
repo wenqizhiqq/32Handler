@@ -4,6 +4,8 @@ using HandlerData.Nozzles;
 using HandlerData.UIData;
 using HandlerData.UPHData;
 using HandlerLog;
+using NMotionCtrl;
+
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -19,10 +21,15 @@ namespace HandlerData.Trays
     public abstract class AbstractULoadTray : AbstractTray
     {
         public string _MaterialTestStatus { get;  set; } = ""; //分bin用
+        public short _StationID_下料XY工站 { get; private set; }
+        public short _StationID_下料变距XY工站 { get; private set; }
 
         public AbstractULoadTray()
         {
+            _StationID_下料XY工站 = _Motion.GetStationIDByName("下料XY工站");
+            _StationID_下料变距XY工站 = _Motion.GetStationIDByName("下料变距XY工站");
         }
+
         /// <summary>
         /// 取放料时，设置物料携带信息
         /// </summary>
@@ -47,12 +54,14 @@ namespace HandlerData.Trays
                 YieldData.Instance.SetIndexTime(material._MaterialInfo._LoadTime, System.DateTime.Now);
             }
         }
+
         /// <summary>
         /// 放料抽象函数
         /// </summary>
         /// <param name="nozzleArray"></param>
         /// <returns></returns>
         public abstract override bool PutMaterial(NozzleArray nozzleArray);
+
         /// <summary>
         /// 下料料盘应该没有取料的功能，如果后续有，这里设置为抽象函数，具体子类里面实现各自取料方式
         /// </summary>
@@ -62,6 +71,7 @@ namespace HandlerData.Trays
         {
             return false;
         }
+
         /// <summary>
         /// 单放
         /// </summary>
@@ -85,6 +95,7 @@ namespace HandlerData.Trays
             }
             return false;
         }
+
         /// <summary>
         /// 按行放
         /// </summary>
@@ -123,6 +134,7 @@ namespace HandlerData.Trays
             }
             return false;
         }
+
         protected override bool SetTrayMaterialStatus_Put_One(NozzleArray nozzleArray)
         {
             try
@@ -184,6 +196,7 @@ namespace HandlerData.Trays
             }
 
         }
+
         /// <summary>
         /// 根据测试结果，计算最大放料
         /// </summary>
@@ -200,7 +213,7 @@ namespace HandlerData.Trays
                 for (int trayRow = trayStartRow, nozzleRow = 0; nozzleRow < nozzleArray._Row && trayRow < _Row; trayRow += _TrayNozzleRowOffset, nozzleRow++)
                 {
                     if (trayRow >= _Row) return count;
-                    for (int trayCol = trayStartCol, nozzleCol = 0; nozzleCol < nozzleArray._Col && trayCol < _Col; trayCol++, nozzleCol++)
+                    for (int trayCol = trayStartCol, nozzleCol = 0; nozzleCol < nozzleArray._Col && trayCol < _Col; trayCol += _TrayNozzleColOffset, nozzleCol++)
                     {
                         if (trayCol >= _Col) break;
                         if ((nozzleArray._Nozzles[nozzleRow, nozzleCol]._IsDisabled == true) || (nozzleArray._Nozzles[nozzleRow, nozzleCol]._Material == null)) //禁用 有产品 跳过
@@ -248,5 +261,78 @@ namespace HandlerData.Trays
             return false;
         }
 
+        /// <summary>
+        /// 初始化料盘点位
+        /// </summary>
+        /// <param name="TrayName"></param>
+        /// <param name="trayInfo"></param>
+        protected void SetTrayPoint(string TrayName, TrayTypeInfo trayInfo)
+        {
+            double startRowOffset = trayInfo._XYStartPos[0];
+            double startColOffset = trayInfo._XYStartPos[1];
+            _ColOffset = trayInfo._XYOffset[0];
+            _RowOffset = trayInfo._XYOffset[1];
+
+            //计算变行列间隔值
+            _TrayNozzleColOffset = (short)((16 / _RowOffset) + 1);
+            _TrayNozzleRowOffset = (short)((27 / _ColOffset) + 1);
+
+            NPoint nPoint1 = new NPoint();
+            nPoint1.name = $"{TrayName}矫正块示教点位";
+            _Motion.GetPoint(_StationID_下料XY工站, ref nPoint1);
+            //计算第一个吸嘴对孔的位置
+            nPoint1.pos[0] += _ColOffset * _TrayNozzleColOffset;
+            nPoint1.pos[1] -= _RowOffset * _TrayNozzleRowOffset;
+            //计算第一个吸嘴对应料盘顶点的位置
+            double Xoffset = m_reg.GetDValue("料盘校准块X距离");
+            double Yoffset = m_reg.GetDValue("料盘校准块Y距离");
+            nPoint1.pos[0] -= Xoffset;
+            nPoint1.pos[1] += Yoffset;
+
+            //左上点
+            NPoint nPoint3 = new NPoint();
+            nPoint3.name = $"{TrayName}左上点";
+            _Motion.GetPoint(_StationID_下料XY工站, ref nPoint3);
+            nPoint3.pos[0] = nPoint1.pos[0] + startRowOffset;
+            nPoint3.pos[1] = nPoint1.pos[1] - startColOffset;
+            _Motion.SetPoint(_StationID_下料XY工站, nPoint3);
+
+            //右上点
+            NPoint nPoint4 = new NPoint();
+            nPoint4.name = $"{TrayName}右上点";
+            _Motion.GetPoint(_StationID_下料XY工站, ref nPoint4);
+            nPoint4.pos[0] = nPoint3.pos[0] + _ColOffset * (_Col - 1);
+            nPoint4.pos[1] = nPoint3.pos[1];
+            _Motion.SetPoint(_StationID_下料XY工站, nPoint4);
+
+            //左下点
+            NPoint nPoint5 = new NPoint();
+            nPoint5.name = $"{TrayName}左下点";
+            _Motion.GetPoint(_StationID_下料XY工站, ref nPoint5);
+            nPoint5.pos[0] = nPoint3.pos[0];
+            nPoint5.pos[1] = nPoint3.pos[1] - _RowOffset * (_Row - 1);
+            _Motion.SetPoint(_StationID_下料XY工站, nPoint5);
+
+            //右下点
+            NPoint nPoint6 = new NPoint();
+            nPoint6.name = $"{TrayName}右下点";
+            _Motion.GetPoint(_StationID_下料XY工站, ref nPoint6);
+            nPoint6.pos[0] = nPoint4.pos[0];
+            nPoint6.pos[1] = nPoint5.pos[1];
+            _Motion.SetPoint(_StationID_下料XY工站, nPoint6);
+
+
+            //////////////////////////////////////////////////////////////////////////
+            NPoint nPoint7 = new NPoint();
+            nPoint7.name = $"{TrayName}校准块示教点";
+            _Motion.GetPoint(_StationID_下料变距XY工站, ref nPoint7);
+
+            NPoint nPoint8 = new NPoint();
+            nPoint8.name = $"{TrayName}变距点";
+            _Motion.GetPoint(_StationID_下料变距XY工站, ref nPoint8);
+            nPoint8.pos[0] = m_reg.GetDValue("料盘变距校准块列间距") - _RowOffset * _TrayNozzleColOffset + nPoint7.pos[0];
+            nPoint8.pos[1] = m_reg.GetDValue("料盘变距校准块行间距") - _ColOffset * _TrayNozzleRowOffset + nPoint7.pos[1];
+            _Motion.SetPoint(_StationID_下料变距XY工站, nPoint8);
+        }
     }
 }

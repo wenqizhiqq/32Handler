@@ -10,25 +10,13 @@ using System.Threading.Tasks;
 
 namespace NsDemo.料仓
 {
-    public class OutEmptyTray_Module_出空盘仓
+    public class OutEmptyTray_Module_出空盘仓: BaseTrayModule
     {
         private static readonly Lazy<OutEmptyTray_Module_出空盘仓> _instance =
           new Lazy<OutEmptyTray_Module_出空盘仓>(() => new OutEmptyTray_Module_出空盘仓());
 
         public static OutEmptyTray_Module_出空盘仓 Instance => _instance.Value;
 
-        /// <summary>
-        /// 流程
-        /// </summary>
-        private Unit _procunit = Unit.GetInstance();
-        /// <summary>
-        /// 变量
-        /// </summary>
-        private VarInteface m_reg = VarInteface.GetInstance();
-        /// <summary>
-        /// 工站
-        /// </summary>
-        private MotionCtrl m_motion = MotionCtrl.GetInstance();
         public enum TrayStatus
         {
             Tray,          //有盘
@@ -37,15 +25,11 @@ namespace NsDemo.料仓
         }
         public TrayStatus CurTrayStatus { get; set; } = TrayStatus.UNKNOW;
 
-        /// <summary>
-        /// 是否复位
-        /// </summary>
-        private bool isAxisHome = false;
-
+ 
 
         //出空盘仓所有的  IO输入  
-        private static IO_Input_Sensor IO_Input_Sensor_料盘检测4_触发    = new IO_Input_Sensor("出空盘仓料盘检测4", 2); 
-        private static IO_Input_Sensor IO_Input_Sensor_料盘检测3_触发    = new IO_Input_Sensor("出空盘仓料盘检测3", 2);
+        private static IO_Input_Sensor IO_Input_Sensor_料盘检测4_触发 = new IO_Input_Sensor("出空盘仓料盘检测4", 2); 
+        private static IO_Input_Sensor IO_Input_Sensor_料盘检测3_触发 = new IO_Input_Sensor("出空盘仓料盘检测3", 2);
         private static IO_Input_Sensor IO_Input_Sensor_料盘检测2_触发 = new IO_Input_Sensor("出空盘仓料盘检测2", 2);
         private static IO_Input_Sensor IO_Input_Sensor_料盘检测1_触发 = new IO_Input_Sensor("出空盘仓料盘检测1", 2);
 
@@ -62,13 +46,7 @@ namespace NsDemo.料仓
         private static IO_Input_Sensor IO_Input_Sensor_分盘气缸2_正  = new IO_Input_Sensor("出空盘仓气缸2+", 2);
         private static IO_Input_Sensor IO_Input_Sensor_分盘气缸3_正  = new IO_Input_Sensor("出空盘仓气缸3+", 2);
         private static IO_Input_Sensor IO_Input_Sensor_分盘气缸4_正 = new IO_Input_Sensor("出空盘仓气缸4+", 2);
-        /// <summary>
-        /// 设置模组回原成功
-        /// </summary>
-        public void SetAxisHomeFinish()
-        {
-            isAxisHome = true;
-        }
+       
 
 
         /// <summary>
@@ -107,9 +85,59 @@ namespace NsDemo.料仓
                 return false;
             }
         }
-        public int ReadIO(string IOName)
+        public bool isStation_在分盘位以上()
         {
-            return m_motion.ReadIO(IOName);
+            NPoint point = new NPoint();
+            point.index = -1;
+            short id = m_motion.GetStationIDByName("进空盘仓");
+            m_motion.GetPoint(id, ref point);
+            double CurPos = point.pos[0];
+
+
+            NPoint Cur_initPos = new NPoint();
+            Cur_initPos.name = "Z轴上盘到料仓-接料仓盘位";
+            m_motion.GetPoint(id, ref Cur_initPos);
+            double initPos = Cur_initPos.pos[0];
+       
+            if (CurPos > initPos)
+            {
+                return true;
+            }            
+            else
+            {
+                return false;
+            }
+        }
+        public bool isStation_在分盘位以下初始位以上()
+        {
+            NPoint point = new NPoint();
+            point.index = -1;
+            short id = m_motion.GetStationIDByName("进空盘仓");
+            m_motion.GetPoint(id, ref point);
+            double CurPos = point.pos[0];
+
+
+            NPoint Cur_Pos1 = new NPoint();
+            Cur_Pos1.name = "Z轴上盘到料仓-接料仓盘位";
+            m_motion.GetPoint(id, ref Cur_Pos1);
+            double Pos1 = Cur_Pos1.pos[0];
+
+
+            NPoint Cur_Pos2 = new NPoint();
+            Cur_Pos2.name = "初始位";
+            m_motion.GetPoint(id, ref Cur_Pos2);
+            double  Pos2 = Cur_Pos2.pos[0];
+
+
+
+            if (CurPos < Pos1 && CurPos > Pos2)
+            {
+                return true;
+            }
+            else
+            {
+                return false;
+            }
         }
         private bool isFirstInit = false;
         public void initModule()
@@ -137,7 +165,7 @@ namespace NsDemo.料仓
         }
 
 
-        public Action<string> AddAlarmTip { get; set; }
+  
         /// <summary>
         /// 消息处理
         /// </summary>
@@ -183,10 +211,7 @@ namespace NsDemo.料仓
                     AddAlarmTip?.BeginInvoke("出空盘仓已满仓,请及时下盘", null, null);
                     LastTip_FullBinAlarm = DateTime.Now;
                 }
-            }
-             
-
-
+            }          
 
             if (sensor_检测4 == 0 || sensor_检测4 == (int)IO_Input_Sensor.Level.reading)
             {
@@ -195,75 +220,58 @@ namespace NsDemo.料仓
             else
             {
                 CurTrayStatus = TrayStatus.Tray;
-            }
-          
+            }        
 
 
-            if (
-                sensor_检测3 == 0 &&
-                sensor_检测4 == 0 &&
-                sensor_感应2 == 0 &&
-                sensor_感应1 == 0 &&
-                sensor_料盘有无 == 0
-                )
-            {//流道无料盘
+
+              if (
+                  (sensor_检测3 == 1 || sensor_检测4 == 1)  &&
+                   sensor_感应2 == 0 &&
+                   sensor_感应1 == 0 &&
+                   sensor_料盘有无 == 0  
+                 )
+            {//检测3 4  触发   
                 _procunit.PJumpStep(info.ProcID, (short)2, (short)0);
                 return 0;
             }
             else if (
                 sensor_检测3 == 1 &&
-                sensor_检测4 == 1 &&
+                sensor_检测4 == 0 &&
                 sensor_感应2 == 0 &&
                 sensor_感应1 == 0 &&
-                sensor_料盘有无 == 0 &&
-                sensor_满料感应 == 0  
-                )
-            {//检测3 4  触发   
+                sensor_料盘有无 == 0)
+            {//检测3  触发
                 _procunit.PJumpStep(info.ProcID, (short)3, (short)0);
                 return 0;
             }
             else if (
                 sensor_检测3 == 1 &&
                 sensor_检测4 == 0 &&
-                sensor_感应2 == 0 &&
+                sensor_感应2 == 1 &&
                 sensor_感应1 == 0 &&
-                sensor_满料感应 == 0 &&
                 sensor_料盘有无 == 0)
-            {//检测3  触发
+            {//检测3  感应2触发
                 _procunit.PJumpStep(info.ProcID, (short)4, (short)0);
                 return 0;
             }
             else if (
-                sensor_检测3 == 1 &&
+                sensor_检测3 == 0 &&
                 sensor_检测4 == 0 &&
                 sensor_感应2 == 1 &&
                 sensor_感应1 == 0 &&
-                sensor_满料感应 == 0 &&
-                sensor_料盘有无 == 0)
-            {//检测3  感应2触发
+                sensor_料盘有无 == 1)
+            {//感应2  有无触发
                 _procunit.PJumpStep(info.ProcID, (short)5, (short)0);
                 return 0;
             }
             else if (
                 sensor_检测3 == 0 &&
                 sensor_检测4 == 0 &&
-                sensor_感应2 == 1 &&
-                sensor_感应1 == 0 &&
-                sensor_满料感应 == 0 &&
-                sensor_料盘有无 == 1)
-            {//感应2  有无触发
-                _procunit.PJumpStep(info.ProcID, (short)6, (short)0);
-                return 0;
-            }
-            else if (
-                sensor_检测3 == 0 &&
-                sensor_检测4 == 0 &&
                 sensor_感应2 == 0 &&
                 sensor_感应1 == 0 &&
-                sensor_满料感应 == 0 &&
                 sensor_料盘有无 == 1)
             {//有无触发
-                _procunit.PJumpStep(info.ProcID, (short)7, (short)0);
+                _procunit.PJumpStep(info.ProcID, (short)6, (short)0);
                 return 0;
             }
             else if (
@@ -271,8 +279,7 @@ namespace NsDemo.料仓
                  sensor_检测4 == 0 &&
                  sensor_感应2 == 0 &&
                  sensor_感应1 == 1 &&
-                 sensor_料盘有无 == 1 &&
-                 sensor_满料感应 == 0 &&
+                 sensor_料盘有无 == 1 &&    
                  (
                  sensor_分盘气缸1_正 == 1 ||
                  sensor_分盘气缸2_正 == 1 ||
@@ -281,16 +288,53 @@ namespace NsDemo.料仓
                  )
                  )
             {//料盘有无-感应1触发-分盘气缸伸出
+                _procunit.PJumpStep(info.ProcID, (short)7, (short)0);
+                return 0;
+            }
+            else if (
+                   sensor_检测3 == 0 &&
+                   sensor_检测4 == 0 &&
+                   sensor_感应2 == 0 &&
+                   sensor_感应1 == 0 &&
+                   sensor_料盘有无 == 1 &&
+                   isStation_在分盘位以上()==true &&
+                   (
+                   sensor_分盘气缸1_正 == 1 ||
+                   sensor_分盘气缸2_正 == 1 ||
+                   sensor_分盘气缸3_正 == 1 ||
+                   sensor_分盘气缸4_正 == 1
+                   )
+                   )
+            {//分盘伸出 有无 分盘位以上
                 _procunit.PJumpStep(info.ProcID, (short)8, (short)0);
+                return 0;
+            }
+            else if (
+                  sensor_检测3 == 0 &&
+                  sensor_检测4 == 0 &&       
+                  sensor_感应2 == 0 &&
+                  sensor_感应1 == 0 &&
+                  sensor_料盘有无 == 1 &&
+                  isStation_在分盘位以下初始位以上() == true &&
+                  (
+                   sensor_分盘气缸1_正 == 1 ||
+                   sensor_分盘气缸2_正 == 1 ||
+                   sensor_分盘气缸3_正 == 1 ||
+                   sensor_分盘气缸4_正 == 1
+                 )
+             )
+            {//分盘伸出 有无 分盘位以下初始位以上
+                _procunit.PJumpStep(info.ProcID, (short)9, (short)0);
                 return 0;
             }
             else if (
                  sensor_检测3 == 0 &&
                  sensor_检测4 == 0 &&
-                 sensor_满料感应 == 0 &&
+      
                  sensor_感应2 == 0 &&
                  sensor_感应1 == 1 &&
                  sensor_料盘有无 == 1 &&
+  
                  (
                  sensor_分盘气缸1_负 == 1 &&
                  sensor_分盘气缸2_负 == 1 &&
@@ -298,48 +342,23 @@ namespace NsDemo.料仓
                  sensor_分盘气缸4_负 == 1
                  )
                  )
-            {//料盘有无-感应1触发-分盘气缸缩回
-                _procunit.PJumpStep(info.ProcID, (short)9, (short)0);
-                return 0;
-            }
-            else if (
-                sensor_检测3 == 0 &&
-                sensor_检测4 == 0 &&
-                sensor_满料感应 == 0 &&
-                sensor_感应2 == 0 &&
-                sensor_感应1 == 0 &&
-                sensor_料盘有无 == 1 &&
-                isStation_在初始位() == false &&
-                (
-                 sensor_分盘气缸1_正 == 1 ||
-                 sensor_分盘气缸2_正 == 1 ||
-                 sensor_分盘气缸3_正 == 1 ||
-                 sensor_分盘气缸4_正 == 1
-                )
-                )
-            {//料盘有无-Z轴不在初始位-分盘气缸伸出
+            {//分盘缩回 感应1 有无
                 _procunit.PJumpStep(info.ProcID, (short)10, (short)0);
                 return 0;
             }
             else if (
-                 sensor_检测3 == 0 &&
-                 sensor_检测4 == 0 &&
-                 sensor_满料感应 == 0 &&
-                 sensor_感应2 == 0 &&
-                 sensor_感应1 == 0 &&
-                 sensor_料盘有无 == 1 &&
-                 isStation_在初始位() == false &&
-                 (
-                  sensor_分盘气缸1_负 == 1 &&
-                  sensor_分盘气缸2_负 == 1 &&
-                  sensor_分盘气缸3_负 == 1 &&
-                  sensor_分盘气缸4_负 == 1
-                 )
-                 )
-            {//料盘有无-Z轴不在初始位-分盘气缸缩回
+                sensor_检测3 == 0 &&
+                sensor_检测4 == 0 &&      
+                sensor_感应2 == 0 &&
+                sensor_感应1 == 0 &&
+                sensor_料盘有无 == 0 &&
+                sensor_检测1 == 1  
+                )
+            {//检测1
                 _procunit.PJumpStep(info.ProcID, (short)11, (short)0);
                 return 0;
-            }            
+            }
+            
             return 0;
         }
 

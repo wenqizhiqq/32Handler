@@ -13,7 +13,7 @@ using System.Threading.Tasks;
 namespace NsDemo.料仓
 {
     //单例类
-    public class LoadingTray_Module_进料仓
+    public class LoadingTray_Module_进料仓: BaseTrayModule
     {//应用类  状态信息   IO名称   
 
         public enum TrayStatus
@@ -106,27 +106,9 @@ namespace NsDemo.料仓
             {
                 return false;
             }
-
-
-
-
         }
-        /// <summary>
-        /// 流程
-        /// </summary>
-        private Unit _procunit = Unit.GetInstance();
-        /// <summary>
-        /// 变量
-        /// </summary>
-        private VarInteface m_reg = VarInteface.GetInstance();
-        /// <summary>
-        /// 工站
-        /// </summary>
-        private MotionCtrl m_motion = MotionCtrl.GetInstance();
-        /// <summary>
-        /// 是否复位
-        /// </summary>
-        private bool isAxisHome = false;
+
+ 
 
         /// <summary>
         /// 上次预空仓报警时间
@@ -160,16 +142,8 @@ namespace NsDemo.料仓
         private static IO_Input_Sensor IO_Input_Sensor_进料仓气缸4_正 = new IO_Input_Sensor("进料仓气缸4+", 2);
 
 
-        public Action<string> AddAlarmTip { get; set; }
 
 
-
-
-
-        public int ReadIO(string IOName)
-        {
-            return m_motion.ReadIO(IOName);
-        }
 
         private bool isFirstInit = false;
       
@@ -471,13 +445,7 @@ namespace NsDemo.料仓
             }
             return 0;
         }
-        /// <summary>
-        /// 设置模组回原成功
-        /// </summary>
-        public void SetAxisHomeFinish()
-        {
-            isAxisHome = true;
-        }
+ 
         #endregion
     }
 }
