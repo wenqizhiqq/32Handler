@@ -1,10 +1,11 @@
-﻿using HandlerLog;
+﻿using EW.Hanlder.Common.Configs;
+using HandlerData.FileOperation;
+using HandlerData.UIData;
+using HandlerLog;
 using NVarConfig;
 using System;
 using System.Collections.Generic;
 using System.Windows.Forms;
-using HandlerData.FileOperation;
-using HandlerData.UIData;
 
 namespace HandlerUI.品种设定.Control
 {
@@ -13,12 +14,12 @@ namespace HandlerUI.品种设定.Control
         public event Action<List<string>> VarietyNameChanged;
         public string _VarietyPath { get; set; }//= AppDomain.CurrentDomain.BaseDirectory + "UIInfo\\Variety\\";// "C:\\Users\\Administrator\\Desktop\\新建文件夹\\";
         public string _CurSelVarietyName { get; set; } = "";
-        private string _FileType = ".json";
+       
         public List<string> _VarietyNameList;
         public List<string> VarietyNameList { get=> _VarietyNameList; 
             private set 
             { 
-                if (_VarietyNameList != value) 
+                if (_VarietyNameList != value&& _VarietyNameList.Count>0) 
                 {
                     _VarietyNameList = value;
                     OnVarietyNameChanged(value);
@@ -26,21 +27,25 @@ namespace HandlerUI.品种设定.Control
             }
 
         }
+
         public VarietyMaintenanceView()
         {
             InitializeComponent();
             NLanguage.LanguageHelper.Instance.AddControl(this);
-            _VarietyPath = VarietySettingInfo._VarietySettingInfoPath;
+            _VarietyPath = ConfigsManager._VarietySettingInfoPath;// VarietySettingInfo._VarietySettingInfoPath;
             UpdateAllVarietyName();
         }
+
         public void SetLanguage(string lang)
         {
             NLanguage.LanguageHelper.Instance.SetContainerControlLanguage(System.Reflection.Assembly.GetExecutingAssembly(), "Language.品种设定", this);
         }
+
         private void OnVarietyNameChanged(List<string> NameList)
-        {
+        { 
             VarietyNameChanged?.Invoke(VarietyNameList);
         }
+
        /// <summary>
        /// 更新所有配方名字
        /// </summary>
@@ -57,6 +62,7 @@ namespace HandlerUI.品种设定.Control
             }
             listBox_VarietyNameList.Text = VarietySettingInfo._CurVarietySettingInfoName.Split('.')[0];
         }
+
         /// <summary>
         /// 删除配方
         /// </summary>
@@ -68,8 +74,9 @@ namespace HandlerUI.品种设定.Control
                 return;
             }
             if (VarietyNameIsExit(_CurSelVarietyName))
-                Common.DeleteFileByPath(_VarietyPath + _CurSelVarietyName + _FileType);
+                Common.DeleteFileByPath(_VarietyPath + _CurSelVarietyName + ConfigsManager._FileType);
         }
+
         /// <summary>
         /// 新建配方
         /// </summary>
@@ -82,10 +89,11 @@ namespace HandlerUI.品种设定.Control
                 return;
             }
             if (!VarietyNameIsExit(NewVarietyName))
-                Common.CreateEmptyFile(_VarietyPath + NewVarietyName + _FileType);
+                Common.CreateEmptyFile(_VarietyPath + NewVarietyName + ConfigsManager._FileType);
             else
                 MessageBox.Show($"配方中已存在名为【{NewVarietyName}】 的配方");
         }
+
         /// <summary>
         /// 复制一个新的配方
         /// </summary>
@@ -99,10 +107,11 @@ namespace HandlerUI.品种设定.Control
 
             }
             if (!VarietyNameIsExit(NewVarietyName))
-                Common.CopyFile(_VarietyPath+ _CurSelVarietyName + _FileType, _VarietyPath + NewVarietyName + _FileType, true);
+                Common.CopyFile(_VarietyPath+ _CurSelVarietyName + ConfigsManager._FileType, _VarietyPath + NewVarietyName + ConfigsManager._FileType, true);
             else
                 MessageBox.Show($"配方中已存在名为【{NewVarietyName}】 的配方");
         }
+
         /// <summary>
         /// 重新命名一个配方
         /// </summary>
@@ -115,7 +124,7 @@ namespace HandlerUI.品种设定.Control
                 return;
             }
             if (!VarietyNameIsExit(NewVarietyName))
-                Common.RenameFile(_VarietyPath + _CurSelVarietyName + _FileType, _VarietyPath + NewVarietyName + _FileType);
+                Common.RenameFile(_VarietyPath + _CurSelVarietyName + ConfigsManager._FileType, _VarietyPath + NewVarietyName + ConfigsManager._FileType);
             else
                 MessageBox.Show($"配方中已存在名为【{NewVarietyName}】 的配方");
         }
@@ -128,6 +137,7 @@ namespace HandlerUI.品种设定.Control
                 textBox_VarietyName.Text = _CurSelVarietyName;
             }
         }
+
         /// <summary>
         /// 判断配方名字是否存在，true 存在
         /// </summary>
@@ -148,6 +158,7 @@ namespace HandlerUI.品种设定.Control
             }
             return false;
         }
+
         private void button_Click(object sender, EventArgs e)
         {
             Button button = (Button)sender;

@@ -28,28 +28,31 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.testInterfaceView1 = new HandlerUI.品种设定.Control.TestInterfaceView();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(TestInterface));
+            this.testInterfaceView2 = new HandlerUI.品种设定.Control.TestInterfaceView();
             this.SuspendLayout();
             // 
-            // testInterfaceView1
+            // testInterfaceView2
             // 
-            this.testInterfaceView1.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.testInterfaceView1.Location = new System.Drawing.Point(0, 0);
-            this.testInterfaceView1.Name = "testInterfaceView1";
-            this.testInterfaceView1.Size = new System.Drawing.Size(286, 330);
-            this.testInterfaceView1.TabIndex = 0;
+            this.testInterfaceView2.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.testInterfaceView2.Font = new System.Drawing.Font("宋体", 11F);
+            this.testInterfaceView2.Location = new System.Drawing.Point(0, 0);
+            this.testInterfaceView2.Name = "testInterfaceView2";
+            this.testInterfaceView2.Size = new System.Drawing.Size(484, 269);
+            this.testInterfaceView2.TabIndex = 0;
             // 
             // TestInterface
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 12F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(286, 330);
-            this.Controls.Add(this.testInterfaceView1);
+            this.ClientSize = new System.Drawing.Size(484, 269);
+            this.Controls.Add(this.testInterfaceView2);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.MaximizeBox = false;
             this.MinimizeBox = false;
             this.Name = "TestInterface";
-            this.Text = "TestInterface";
+            this.Text = "测试接口设定";
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.TestInterface_FormClosing);
             this.ResumeLayout(false);
 
@@ -58,5 +61,6 @@
         #endregion
 
         private Control.TestInterfaceView testInterfaceView1;
+        private Control.TestInterfaceView testInterfaceView2;
     }
 }

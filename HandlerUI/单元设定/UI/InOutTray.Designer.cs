@@ -40,14 +40,14 @@
             this.inOutTrayView1.Dock = System.Windows.Forms.DockStyle.Fill;
             this.inOutTrayView1.Location = new System.Drawing.Point(0, 0);
             this.inOutTrayView1.Name = "inOutTrayView1";
-            this.inOutTrayView1.Size = new System.Drawing.Size(523, 369);
+            this.inOutTrayView1.Size = new System.Drawing.Size(647, 400);
             this.inOutTrayView1.TabIndex = 0;
             // 
             // InOutTray
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 12F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(523, 369);
+            this.ClientSize = new System.Drawing.Size(647, 400);
             this.Controls.Add(this.inOutTrayView1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));

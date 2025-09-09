@@ -1,116 +1,70 @@
-# 32Handler
+# IDE 和编辑器文件
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
 
-#### 介绍
-{**以下是 Gitee 平台说明，您可以替换此简介**
-Gitee 是 OSCHINA 推出的基于 Git 的代码托管平台（同时支持 SVN）。专为开发者提供稳定、高效、安全的云端软件开发协作平台
-无论是个人、团队、或是企业，都能够用 Gitee 实现代码托管、项目管理、协作开发。企业项目请看 [https://gitee.com/enterprises](https://gitee.com/enterprises)}
+# 编译输出
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]uild/
 
-#### 软件架构
-软件架构说明
+# NuGet 包
+packages/
+*.nupkg
 
+# 日志文件
+*.log
+*.log*
 
-#### 安装教程
+# 临时文件
+*.tmp
+*.temp
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+# 用户特定文件
+*.userprefs
 
-#### 使用说明 
+# 二进制文件
+*.dll
+*.pdb
+*.exe
+*.cache
+# 忽略多语言目录中的编译生成文件
+bin/AnyCPU/*/*.resources
+bin/AnyCPU/*/*.dll
+bin/AnyCPU/*/*.pdb
+bin/AnyCPU/*/*.cache
+bin/AnyCPU/*/*.tmp
+bin/AnyCPU/*/*
+!bin/AnyCPU/*/.*
 
-1.  xxxx
-2.  xxxx
-3.  xxxx
+# 多语言资源目录（编译生成，不需要保留）
+/bin/AnyCPU/en-US
+/bin/AnyCPU/ja-JP
+/bin/AnyCPU/ko-KR
+/bin/AnyCPU/vi-VN
+/bin/AnyCPU/zh
+/bin/AnyCPU/zh-TW
 
-#### 参与贡献
+# 特定文件排除（需要版本控制的配置文件）
+!bin/AnyCPU/data/sys.cfg
+!bin/AnyCPU/data/card_0.zaux
+!bin/AnyCPU/Doc/软件错误码.html
+!bin/AnyCPU/zmc/config.zpj
 
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
-
-
-#### 特技
-
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
-/.vs/NsDemo
-/bin/AnyCPU
-/HandlerData/obj/Debug
-/HandlerLog/obj/Debug
-/HandlerUI/obj/Debug
-/HDataBase/obj/Debug
-# 32Handler
-
-#### 介绍
-{**以下是 Gitee 平台说明，您可以替换此简介**
-Gitee 是 OSCHINA 推出的基于 Git 的代码托管平台（同时支持 SVN）。专为开发者提供稳定、高效、安全的云端软件开发协作平台
-无论是个人、团队、或是企业，都能够用 Gitee 实现代码托管、项目管理、协作开发。企业项目请看 [https://gitee.com/enterprises](https://gitee.com/enterprises)}
-
-#### 软件架构
-软件架构说明
-
-
-#### 安装教程
-
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### 使用说明 
-
-1.  xxxx
-2.  xxxx
-3.  xxxx
-
-#### 参与贡献
-
-1.  Fork 本仓库
-2.  新建 Feat_xxx 分支
-3.  提交代码
-4.  新建 Pull Request
-
-
-#### 特技
-
-1.  使用 Readme\_XXX.md 来支持不同的语言，例如 Readme\_en.md, Readme\_zh.md
-2.  Gitee 官方博客 [blog.gitee.com](https://blog.gitee.com)
-3.  你可以 [https://gitee.com/explore](https://gitee.com/explore) 这个地址来了解 Gitee 上的优秀开源项目
-4.  [GVP](https://gitee.com/gvp) 全称是 Gitee 最有价值开源项目，是综合评定出的优秀开源项目
-5.  Gitee 官方提供的使用手册 [https://gitee.com/help](https://gitee.com/help)
-6.  Gitee 封面人物是一档用来展示 Gitee 会员风采的栏目 [https://gitee.com/gitee-stars/](https://gitee.com/gitee-stars/)
-/.vs/NsDemo
-/HandlerUI/obj/Debug
-/.vs
-/HandlerData/obj
-/HandlerLog/obj
-/HandlerUI/obj
-
-/bin/AnyCPU/data/sys.cfg
-/bin/AnyCPU/data/card_0.zaux
-/bin/AnyCPU/Doc/软件错误码.html
-/bin/AnyCPU/zmc/config.zpj
+# 排除其他不需要的目录和文件
+/Ew.Data/bin/Debug
 /HandlerUI/obj
 /HandlerData/obj
 /HandlerLog/obj
-
 /NsDemo/obj/Debug
-
-/.vs/NsDemo
-/bin/AnyCPU
 /HandlerData/obj/Debug
 /HandlerLog/obj/Debug
 /HandlerUI/obj/Debug
-
-
-/NsDemo/obj/Debug
 /packages
-/HandlerData/.vs
-/HandlerLog/.vs
-/HandlerUI/.vs
-/HDataBase/.vs
-/NsDemo/.vs
-/.gitignore
+*.htm

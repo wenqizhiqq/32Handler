@@ -137,7 +137,7 @@
             // label4
             // 
             this.label4.Font = new System.Drawing.Font("微软雅黑", 11F, System.Drawing.FontStyle.Bold);
-            this.label4.Location = new System.Drawing.Point(7, 365);
+            this.label4.Location = new System.Drawing.Point(7, 371);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(85, 23);
             this.label4.TabIndex = 3;
@@ -186,7 +186,7 @@
             // 
             // label9
             // 
-            this.label9.Font = new System.Drawing.Font("微软雅黑", 9F);
+            this.label9.Font = new System.Drawing.Font("微软雅黑", 11F);
             this.label9.Location = new System.Drawing.Point(57, 38);
             this.label9.Name = "label9";
             this.label9.Size = new System.Drawing.Size(100, 19);
@@ -196,7 +196,7 @@
             // 
             // label10
             // 
-            this.label10.Font = new System.Drawing.Font("微软雅黑", 9F);
+            this.label10.Font = new System.Drawing.Font("微软雅黑", 11F);
             this.label10.Location = new System.Drawing.Point(76, 69);
             this.label10.Name = "label10";
             this.label10.Size = new System.Drawing.Size(81, 18);
@@ -206,7 +206,7 @@
             // 
             // label11
             // 
-            this.label11.Font = new System.Drawing.Font("微软雅黑", 9F);
+            this.label11.Font = new System.Drawing.Font("微软雅黑", 11F);
             this.label11.Location = new System.Drawing.Point(57, 122);
             this.label11.Name = "label11";
             this.label11.Size = new System.Drawing.Size(100, 18);
@@ -216,7 +216,7 @@
             // 
             // label12
             // 
-            this.label12.Font = new System.Drawing.Font("微软雅黑", 9F);
+            this.label12.Font = new System.Drawing.Font("微软雅黑", 11F);
             this.label12.Location = new System.Drawing.Point(57, 151);
             this.label12.Name = "label12";
             this.label12.Size = new System.Drawing.Size(100, 18);
@@ -226,7 +226,7 @@
             // 
             // label13
             // 
-            this.label13.Font = new System.Drawing.Font("微软雅黑", 9F);
+            this.label13.Font = new System.Drawing.Font("微软雅黑", 11F);
             this.label13.Location = new System.Drawing.Point(57, 211);
             this.label13.Name = "label13";
             this.label13.Size = new System.Drawing.Size(100, 18);
@@ -236,7 +236,7 @@
             // 
             // label14
             // 
-            this.label14.Font = new System.Drawing.Font("微软雅黑", 9F);
+            this.label14.Font = new System.Drawing.Font("微软雅黑", 11F);
             this.label14.Location = new System.Drawing.Point(57, 181);
             this.label14.Name = "label14";
             this.label14.Size = new System.Drawing.Size(100, 18);
@@ -246,7 +246,7 @@
             // 
             // label15
             // 
-            this.label15.Font = new System.Drawing.Font("微软雅黑", 9F);
+            this.label15.Font = new System.Drawing.Font("微软雅黑", 11F);
             this.label15.Location = new System.Drawing.Point(92, 262);
             this.label15.Name = "label15";
             this.label15.Size = new System.Drawing.Size(65, 18);
@@ -256,7 +256,7 @@
             // 
             // label16
             // 
-            this.label16.Font = new System.Drawing.Font("微软雅黑", 9F);
+            this.label16.Font = new System.Drawing.Font("微软雅黑", 11F);
             this.label16.Location = new System.Drawing.Point(57, 290);
             this.label16.Name = "label16";
             this.label16.Size = new System.Drawing.Size(100, 18);
@@ -266,7 +266,7 @@
             // 
             // label17
             // 
-            this.label17.Font = new System.Drawing.Font("微软雅黑", 9F);
+            this.label17.Font = new System.Drawing.Font("微软雅黑", 11F);
             this.label17.Location = new System.Drawing.Point(57, 321);
             this.label17.Name = "label17";
             this.label17.Size = new System.Drawing.Size(100, 18);
@@ -276,7 +276,7 @@
             // 
             // label18
             // 
-            this.label18.Font = new System.Drawing.Font("微软雅黑", 9F);
+            this.label18.Font = new System.Drawing.Font("微软雅黑", 11F);
             this.label18.Location = new System.Drawing.Point(57, 352);
             this.label18.Name = "label18";
             this.label18.Size = new System.Drawing.Size(100, 18);
@@ -286,8 +286,8 @@
             // 
             // label19
             // 
-            this.label19.Font = new System.Drawing.Font("微软雅黑", 9F);
-            this.label19.Location = new System.Drawing.Point(57, 400);
+            this.label19.Font = new System.Drawing.Font("微软雅黑", 11F);
+            this.label19.Location = new System.Drawing.Point(57, 402);
             this.label19.Name = "label19";
             this.label19.Size = new System.Drawing.Size(100, 18);
             this.label19.TabIndex = 18;
@@ -296,8 +296,8 @@
             // 
             // label20
             // 
-            this.label20.Font = new System.Drawing.Font("微软雅黑", 9F);
-            this.label20.Location = new System.Drawing.Point(57, 434);
+            this.label20.Font = new System.Drawing.Font("微软雅黑", 11F);
+            this.label20.Location = new System.Drawing.Point(57, 436);
             this.label20.Name = "label20";
             this.label20.Size = new System.Drawing.Size(100, 18);
             this.label20.TabIndex = 19;
@@ -306,8 +306,8 @@
             // 
             // label21
             // 
-            this.label21.Font = new System.Drawing.Font("微软雅黑", 9F);
-            this.label21.Location = new System.Drawing.Point(409, 69);
+            this.label21.Font = new System.Drawing.Font("微软雅黑", 11F);
+            this.label21.Location = new System.Drawing.Point(408, 69);
             this.label21.Name = "label21";
             this.label21.Size = new System.Drawing.Size(70, 18);
             this.label21.TabIndex = 21;
@@ -316,8 +316,8 @@
             // 
             // label22
             // 
-            this.label22.Font = new System.Drawing.Font("微软雅黑", 9F);
-            this.label22.Location = new System.Drawing.Point(407, 39);
+            this.label22.Font = new System.Drawing.Font("微软雅黑", 11F);
+            this.label22.Location = new System.Drawing.Point(406, 39);
             this.label22.Name = "label22";
             this.label22.Size = new System.Drawing.Size(73, 18);
             this.label22.TabIndex = 20;
@@ -326,7 +326,7 @@
             // 
             // label23
             // 
-            this.label23.Font = new System.Drawing.Font("微软雅黑", 9F);
+            this.label23.Font = new System.Drawing.Font("微软雅黑", 11F);
             this.label23.Location = new System.Drawing.Point(433, 151);
             this.label23.Name = "label23";
             this.label23.Size = new System.Drawing.Size(43, 18);
@@ -336,8 +336,8 @@
             // 
             // label24
             // 
-            this.label24.Font = new System.Drawing.Font("微软雅黑", 9F);
-            this.label24.Location = new System.Drawing.Point(433, 123);
+            this.label24.Font = new System.Drawing.Font("微软雅黑", 11F);
+            this.label24.Location = new System.Drawing.Point(430, 123);
             this.label24.Name = "label24";
             this.label24.Size = new System.Drawing.Size(46, 18);
             this.label24.TabIndex = 22;
@@ -346,8 +346,8 @@
             // 
             // label25
             // 
-            this.label25.Font = new System.Drawing.Font("微软雅黑", 9F);
-            this.label25.Location = new System.Drawing.Point(380, 296);
+            this.label25.Font = new System.Drawing.Font("微软雅黑", 11F);
+            this.label25.Location = new System.Drawing.Point(377, 295);
             this.label25.Name = "label25";
             this.label25.Size = new System.Drawing.Size(99, 18);
             this.label25.TabIndex = 27;
@@ -356,8 +356,8 @@
             // 
             // label26
             // 
-            this.label26.Font = new System.Drawing.Font("微软雅黑", 9F);
-            this.label26.Location = new System.Drawing.Point(380, 266);
+            this.label26.Font = new System.Drawing.Font("微软雅黑", 11F);
+            this.label26.Location = new System.Drawing.Point(377, 265);
             this.label26.Name = "label26";
             this.label26.Size = new System.Drawing.Size(99, 18);
             this.label26.TabIndex = 26;
@@ -366,8 +366,8 @@
             // 
             // label27
             // 
-            this.label27.Font = new System.Drawing.Font("微软雅黑", 9F);
-            this.label27.Location = new System.Drawing.Point(380, 237);
+            this.label27.Font = new System.Drawing.Font("微软雅黑", 11F);
+            this.label27.Location = new System.Drawing.Point(377, 236);
             this.label27.Name = "label27";
             this.label27.Size = new System.Drawing.Size(99, 18);
             this.label27.TabIndex = 25;
@@ -376,8 +376,8 @@
             // 
             // label28
             // 
-            this.label28.Font = new System.Drawing.Font("微软雅黑", 9F);
-            this.label28.Location = new System.Drawing.Point(383, 206);
+            this.label28.Font = new System.Drawing.Font("微软雅黑", 11F);
+            this.label28.Location = new System.Drawing.Point(380, 205);
             this.label28.Name = "label28";
             this.label28.Size = new System.Drawing.Size(96, 18);
             this.label28.TabIndex = 24;
@@ -386,8 +386,8 @@
             // 
             // label29
             // 
-            this.label29.Font = new System.Drawing.Font("微软雅黑", 9F);
-            this.label29.Location = new System.Drawing.Point(424, 348);
+            this.label29.Font = new System.Drawing.Font("微软雅黑", 11F);
+            this.label29.Location = new System.Drawing.Point(421, 349);
             this.label29.Name = "label29";
             this.label29.Size = new System.Drawing.Size(55, 18);
             this.label29.TabIndex = 28;
@@ -629,7 +629,7 @@
             // 
             this.textBox21.BackColor = System.Drawing.Color.DarkSeaGreen;
             this.textBox21.Font = new System.Drawing.Font("宋体", 12F);
-            this.textBox21.Location = new System.Drawing.Point(246, 399);
+            this.textBox21.Location = new System.Drawing.Point(246, 401);
             this.textBox21.Name = "textBox21";
             this.textBox21.Size = new System.Drawing.Size(80, 26);
             this.textBox21.TabIndex = 51;
@@ -640,7 +640,7 @@
             // 
             this.textBox22.BackColor = System.Drawing.Color.LightSkyBlue;
             this.textBox22.Font = new System.Drawing.Font("宋体", 12F);
-            this.textBox22.Location = new System.Drawing.Point(163, 399);
+            this.textBox22.Location = new System.Drawing.Point(163, 401);
             this.textBox22.Name = "textBox22";
             this.textBox22.Size = new System.Drawing.Size(80, 26);
             this.textBox22.TabIndex = 50;
@@ -651,7 +651,7 @@
             // 
             this.textBox23.BackColor = System.Drawing.Color.DarkSeaGreen;
             this.textBox23.Font = new System.Drawing.Font("宋体", 12F);
-            this.textBox23.Location = new System.Drawing.Point(246, 431);
+            this.textBox23.Location = new System.Drawing.Point(246, 433);
             this.textBox23.Name = "textBox23";
             this.textBox23.Size = new System.Drawing.Size(80, 26);
             this.textBox23.TabIndex = 53;
@@ -662,7 +662,7 @@
             // 
             this.textBox24.BackColor = System.Drawing.Color.LightSkyBlue;
             this.textBox24.Font = new System.Drawing.Font("宋体", 12F);
-            this.textBox24.Location = new System.Drawing.Point(163, 431);
+            this.textBox24.Location = new System.Drawing.Point(163, 433);
             this.textBox24.Name = "textBox24";
             this.textBox24.Size = new System.Drawing.Size(80, 26);
             this.textBox24.TabIndex = 52;
@@ -873,7 +873,7 @@
             this.button1.Font = new System.Drawing.Font("宋体", 12F);
             this.button1.Location = new System.Drawing.Point(448, 400);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(90, 34);
+            this.button1.Size = new System.Drawing.Size(100, 36);
             this.button1.TabIndex = 72;
             this.button1.Text = "应用";
             this.button1.UseVisualStyleBackColor = true;
@@ -968,7 +968,7 @@
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
             this.Name = "BinYieldCardControlView";
-            this.Size = new System.Drawing.Size(662, 462);
+            this.Size = new System.Drawing.Size(662, 467);
             this.ResumeLayout(false);
             this.PerformLayout();
 

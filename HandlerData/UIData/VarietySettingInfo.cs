@@ -14,10 +14,7 @@ namespace HandlerData.UIData
     /// </summary>
     public class VarietySettingInfo
     {
-        /// <summary>
-        /// 配方路径
-        /// </summary>
-        public static string _VarietySettingInfoPath { get; set; } = "D:\\HandlerData\\Variety\\";
+   
         /// <summary>
         /// 配方名
         /// </summary>

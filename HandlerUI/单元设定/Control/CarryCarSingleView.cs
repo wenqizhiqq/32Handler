@@ -37,7 +37,7 @@ namespace HandlerUI.单元设定.Control
 
         private void textBox1_KeyPress(object sender, KeyPressEventArgs e)
         {
-            TextBoxKeyPressHelper.TextBox_NumberKeyPress(sender, e);
+            TextBoxKeyPressHelper.Instance.TextBox_NumberKeyPress(sender, e);
             //try
             //{
             //    if (!(sender is TextBox textBox) || textBox.Tag == null)

@@ -37,13 +37,13 @@
             this.trayConveyView1.Dock = System.Windows.Forms.DockStyle.Fill;
             this.trayConveyView1.Location = new System.Drawing.Point(0, 0);
             this.trayConveyView1.Name = "trayConveyView1";
-            this.trayConveyView1.Size = new System.Drawing.Size(325, 170);
+            this.trayConveyView1.Size = new System.Drawing.Size(370, 188);
             this.trayConveyView1.TabIndex = 0;
             // 
             // TrayConvey
             // 
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
-            this.ClientSize = new System.Drawing.Size(325, 170);
+            this.ClientSize = new System.Drawing.Size(370, 188);
             this.Controls.Add(this.trayConveyView1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));

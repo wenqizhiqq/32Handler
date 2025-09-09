@@ -1,4 +1,4 @@
-﻿using Sunny.UI;
+﻿ 
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -41,10 +41,10 @@ namespace EW.Hanlder.Common.Commons
                     case TableLayoutPanel tableLayout:
                         ProcessContainerControl(tableLayout);
                         break;
-                    case UIGroupBox uiGroupBox when uiGroupBox.GetType() == typeof(UIGroupBox):
-                        ProcessContainerControl(uiGroupBox);
-                        break;
-                    case UIPanel uiPanel when uiPanel.GetType() == typeof(UIPanel):
+                    //case GroupBox uiGroupBox when uiGroupBox.GetType() == typeof(GroupBox):
+                    //    ProcessContainerControl(uiGroupBox);
+                        //break;
+                    case Panel uiPanel when uiPanel.GetType() == typeof(Panel):
                         ProcessContainerControl(uiPanel);
                         break;
                     case GroupBox groupBox:
@@ -74,7 +74,31 @@ namespace EW.Hanlder.Common.Commons
                 case "_ExcessivePressure":
                 case "_Speed":
                 case "_AccDec":
-                //case "_Speed":
+                case "_单IC接触力": 
+                case "_补偿IC":
+                case "_接触力":
+                case "_测试座压力_PV":
+                case "_测试座压力_SV": 
+                    TextBox_Decimal_KeyPress(sender, e);
+                    break;
+                case "textBox3":
+                case "textBox4":
+                case "textBox5":
+                case "textBox6":
+                case "textBox10":
+                case "textBox9":
+                case "textBox8":
+                case "textBox7":
+                case "textBox12":
+                case "textBox11":
+                case "textBox17":
+                case "textBox18":
+                case "textBox13":
+                case "textBox14":
+                case "textBox16":
+                case "textBox15":
+                case "textBox19":
+                case "textBox20":
                     TextBox_DecimalKeyPress(sender, e);
                     break; 
                 default:
@@ -103,7 +127,7 @@ namespace EW.Hanlder.Common.Commons
         /// <summary>
         /// 数字输入验证（只允许数字、退格、删除）
         /// </summary>
-        public static void TextBox_NumberKeyPress(object sender, KeyPressEventArgs e)
+        public   void TextBox_NumberKeyPress(object sender, KeyPressEventArgs e)
         {
             if (!char.IsControl(e.KeyChar) && !char.IsDigit(e.KeyChar))
             {
@@ -114,7 +138,7 @@ namespace EW.Hanlder.Common.Commons
         /// <summary>
         /// 小数输入验证（允许数字、小数点、退格、删除）
         /// </summary>
-        public static void TextBox_DecimalKeyPress(object sender, KeyPressEventArgs e)
+        public   void TextBox_DecimalKeyPress(object sender, KeyPressEventArgs e)
         {
             TextBox textBox = sender as TextBox;
 
@@ -152,7 +176,7 @@ namespace EW.Hanlder.Common.Commons
         /// <summary>
         /// 十六进制输入验证
         /// </summary>
-        public static void TextBox_HexKeyPress(object sender, KeyPressEventArgs e)
+        public   void TextBox_HexKeyPress(object sender, KeyPressEventArgs e)
         {
             // 允许控制字符
             if (char.IsControl(e.KeyChar))
@@ -172,7 +196,7 @@ namespace EW.Hanlder.Common.Commons
         /// <summary>
         /// 字母数字输入验证
         /// </summary>
-        public static void TextBox_AlphaNumericKeyPress(object sender, KeyPressEventArgs e)
+        public   void TextBox_AlphaNumericKeyPress(object sender, KeyPressEventArgs e)
         {
             // 允许控制字符
             if (char.IsControl(e.KeyChar))
@@ -188,7 +212,7 @@ namespace EW.Hanlder.Common.Commons
         /// <summary>
         /// 字母输入验证
         /// </summary>
-        public static void TextBox_AlphabeticKeyPress(object sender, KeyPressEventArgs e)
+        public   void TextBox_AlphabeticKeyPress(object sender, KeyPressEventArgs e)
         {
             // 允许控制字符
             if (char.IsControl(e.KeyChar))
@@ -204,7 +228,7 @@ namespace EW.Hanlder.Common.Commons
         /// <summary>
         /// 正则表达式验证
         /// </summary>
-        public static void TextBox_RegexKeyPress(object sender, KeyPressEventArgs e, string regexPattern)
+        public   void TextBox_RegexKeyPress(object sender, KeyPressEventArgs e, string regexPattern)
         {
             try
             {
@@ -231,5 +255,74 @@ namespace EW.Hanlder.Common.Commons
             }
         }
 
+        /// <summary>
+        /// 允许输入小数点、数字 =》不允许输入负数
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
+        public  void TextBox_Decimal_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            TextBox textBox = sender as TextBox;
+
+            // 允许退格键
+            if (e.KeyChar == (char)8)
+            {
+                e.Handled = false;
+                return;
+            }
+
+             
+            // 允许小数点
+            if (e.KeyChar == '.' || e.KeyChar == ',')
+            {
+                e.KeyChar = '.';
+
+                if (textBox.Text.Contains(".") ||
+                    textBox.Text == "-" ||
+                    string.IsNullOrEmpty(textBox.Text))
+                {
+                    e.Handled = true;
+                }
+                else
+                {
+                    e.Handled = false;
+                }
+                return;
+            }
+
+            // 允许数字
+            if (char.IsDigit(e.KeyChar))
+            {
+                e.Handled = false;
+                return;
+            }
+
+            // 阻止所有其他字符
+            e.Handled = true;
+        }
+
+        private void TextBox_KeyDown(object sender, KeyEventArgs e)
+        {
+            // 允许删除键和其他功能键
+            if (e.KeyCode == Keys.Delete ||
+                e.KeyCode == Keys.Left || e.KeyCode == Keys.Right ||
+                e.KeyCode == Keys.Home || e.KeyCode == Keys.End ||
+                e.KeyCode == Keys.Tab || e.KeyCode == Keys.Enter)
+            {
+                e.Handled = false;
+                return;
+            }
+
+            // 允许Ctrl组合键
+            if (e.Control &&
+                (e.KeyCode == Keys.A || e.KeyCode == Keys.C ||
+                 e.KeyCode == Keys.V || e.KeyCode == Keys.X))
+            {
+                e.Handled = false;
+                return;
+            }
+        }
+
+        
     }
 }

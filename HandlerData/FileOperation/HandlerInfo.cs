@@ -1,4 +1,5 @@
 ﻿using EW.Hanlder.Common.Commons;
+using EW.Hanlder.Common.Configs;
 using HandlerData.UIData;
 using System;
 
@@ -48,7 +49,7 @@ namespace HandlerData.FileOperation
         /// </summary>
         public  void SaveVarietySettingInfo()
         {
-            Common.NJsonSerializer(VarietySettingInfo._VarietySettingInfoPath + VarietySettingInfo._CurVarietySettingInfoName + ".json", _VarietySettingInfo);
+            Common.NJsonSerializer(ConfigsManager._VarietySettingInfoPath + VarietySettingInfo._CurVarietySettingInfoName + ConfigsManager._FileType, _VarietySettingInfo);
 
             TipShowInfoHelper.ShowTipInfo();
         }
@@ -58,7 +59,7 @@ namespace HandlerData.FileOperation
         /// </summary>
         public  void LoadVarietySettingInfo()
         {
-            _VarietySettingInfo = Common.NJsonUnserializer<VarietySettingInfo>(VarietySettingInfo._VarietySettingInfoPath + VarietySettingInfo._CurVarietySettingInfoName + ".json");
+            _VarietySettingInfo = Common.NJsonUnserializer<VarietySettingInfo>(ConfigsManager._VarietySettingInfoPath + VarietySettingInfo._CurVarietySettingInfoName + ConfigsManager._FileType);
             if (_VarietySettingInfo == null ) { _VarietySettingInfo = new VarietySettingInfo(); }
         }
 
