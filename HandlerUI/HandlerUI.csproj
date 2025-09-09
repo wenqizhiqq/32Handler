@@ -1013,6 +1013,10 @@
     <None Include="Resources\状态显示-检测区域.png" />
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="..\Ew.Data\Ew.Data.csproj">
+      <Project>{ef346eca-600f-412f-8c21-468cd3add704}</Project>
+      <Name>Ew.Data</Name>
+    </ProjectReference>
     <ProjectReference Include="..\EW.Hanlder.Common\EW.Hanlder.Common.csproj">
       <Project>{e8f46d5c-9892-4b58-88e4-33ff68d97f01}</Project>
       <Name>EW.Hanlder.Common</Name>
@@ -1035,6 +1039,10 @@
   </ItemGroup>
   <ItemGroup>
     <Resource Include="Resources\1X2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Resources\height.png" />
+    <Content Include="Resources\trayh1.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

@@ -118,148 +118,154 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-  <data name="Bin良率卡控" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Bin良率卡控.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="bin设定" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\bin设定.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="EW" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\EW.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="loading_gif" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\loading-gif.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="TrayType_TraySize" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\TrayType_TraySize.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="_1X2" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\1X2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="_2X4" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\2X4.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="_2X6" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\2X6.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="_2X8" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\2X8.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="信息记录" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\信息记录.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="单元设定" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\单元设定.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="单元设定_上下料臂" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\单元设定_上下料臂.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="单元设定_偏移" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\单元设定_偏移.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="单元设定_小车" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\单元设定_小车.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="单元设定_料盘传送" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\单元设定_料盘传送.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="单元设定_测试臂" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\单元设定_测试臂.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="单元设定_转移参数" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\单元设定_转移参数.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="单元设定_进出p盘" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\单元设定_进出p盘.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
   <data name="单元设定_速度" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\单元设定_速度.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="品种维护" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\品种维护.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="品种设定" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\品种设定.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="品种设定_温度" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\品种设定-温度.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="多语言" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\多语言.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="料盘" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\料盘.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="模式设定" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\模式设定.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="测试接口" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\测试接口.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="测试模式" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\测试模式.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="测试臂" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\测试臂.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="清洁盘" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\清洁盘.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="温度设定" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\温度设定.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="状态显示" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\状态显示.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="状态显示_下料区域" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\状态显示-下料区域.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="状态显示_出料区域" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\状态显示-出料区域.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="状态显示_历史结果" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\状态显示-历史结果.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="状态显示_批次数据统计" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\状态显示-批次数据统计.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="状态显示_报警统计" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\状态显示-报警统计.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="状态显示_料盘分类" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\状态显示-料盘分类.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="状态显示_检测区域" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\状态显示-检测区域.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="状态显示_测试工位统计Bin" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\状态显示-测试工位统计Bin.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="状态显示_测试工位统计Site" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\状态显示-测试工位统计Site.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="状态显示_温度检测" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\状态显示-温度检测.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="状态显示_进料区域" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\状态显示-进料区域.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="登录" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\登录.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="维护配置" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\维护配置.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="维护配置_安全设定" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\维护配置_安全设定.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="维护配置_接触力校准" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\维护配置_接触力校准.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="维护配置_温度偏移" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\维护配置_温度偏移.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="料盘" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\料盘.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_2X8" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\2X8.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="状态显示_下料区域" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\状态显示-下料区域.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="账号诊断" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\账号诊断.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="状态显示_出料区域" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\状态显示-出料区域.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="多语言" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\多语言.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="状态显示_测试工位统计Site" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\状态显示-测试工位统计Site.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="模式设定" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\模式设定.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="单元设定" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\单元设定.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="状态显示_批次数据统计" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\状态显示-批次数据统计.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="品种维护" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\品种维护.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="状态显示_检测区域" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\状态显示-检测区域.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="状态显示_温度检测" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\状态显示-温度检测.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="TrayType_TraySize" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\TrayType_TraySize.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Bin良率卡控" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Bin良率卡控.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="品种设定_温度" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\品种设定-温度.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_2X4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\2X4.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="维护配置_温度偏移" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\维护配置_温度偏移.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="维护配置_安全设定" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\维护配置_安全设定.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="测试臂" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\测试臂.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="品种设定" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\品种设定.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="清洁盘" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\清洁盘.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="状态显示" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\状态显示.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="单元设定_料盘传送" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\单元设定_料盘传送.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_1X2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\1X2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="单元设定_测试臂" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\单元设定_测试臂.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="状态显示_进料区域" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\状态显示-进料区域.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="测试接口" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\测试接口.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="状态显示_料盘分类" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\状态显示-料盘分类.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="状态显示_测试工位统计Bin" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\状态显示-测试工位统计Bin.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="单元设定_偏移" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\单元设定_偏移.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="单元设定_进出p盘" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\单元设定_进出p盘.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="测试模式" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\测试模式.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="EW" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\EW.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="单元设定_小车" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\单元设定_小车.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="状态显示_报警统计" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\状态显示-报警统计.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="维护配置" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\维护配置.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="温度设定" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\温度设定.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="loading_gif" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\loading-gif.gif;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="登录" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\登录.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="信息记录" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\信息记录.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="单元设定_转移参数" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\单元设定_转移参数.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="单元设定_上下料臂" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\单元设定_上下料臂.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="bin设定" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\bin设定.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="_2X6" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\2X6.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="状态显示_历史结果" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\状态显示-历史结果.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="height" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\height.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="trayh1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\trayh1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
 </root>

@@ -107,6 +107,7 @@
     <Compile Include="DB\Enums\DataProvider.cs" />
     <Compile Include="DB\Factorys\DbManagerFactory.cs" />
     <Compile Include="DB\Propertys\PropertysCombineSql.cs" />
+    <Compile Include="Models\GPIBs\GPIB_ConfigsInfo.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup />

@@ -16,15 +16,18 @@ namespace HandlerUI.单元设定.Control
             InitData();
             TextBoxKeyPressHelper.Instance.ProcessControlsRecursive(groupBox1);
         }
+
         public void SetLanguage(string lang)
         {
             NLanguage.LanguageHelper.Instance.SetContainerControlLanguage(System.Reflection.Assembly.GetExecutingAssembly(), "Language.单元设定", this);
             //LanguageCHanged();
         }
+
         private string GetResxString(string key)
         {
             return NLanguage.LanguageHelper.Instance.GetString(System.Reflection.Assembly.GetExecutingAssembly(), "Language.单元设定", GetType().Name, key);
         }
+
         private void InitData()
         {
             TrayConveyInfo info = HandlerInfo.Instance._UnitSetInfo._TrayConveyInfo;
@@ -42,7 +45,7 @@ namespace HandlerUI.单元设定.Control
 
         private void textBox1_KeyPress(object sender, KeyPressEventArgs e)
         {
-            TextBoxKeyPressHelper.TextBox_NumberKeyPress(sender, e);
+            TextBoxKeyPressHelper.Instance.TextBox_NumberKeyPress(sender, e);
         }
     }
 }

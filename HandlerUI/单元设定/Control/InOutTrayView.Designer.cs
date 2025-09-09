@@ -81,9 +81,9 @@
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(28, 47);
+            this.label1.Location = new System.Drawing.Point(33, 50);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(101, 12);
+            this.label1.Size = new System.Drawing.Size(127, 15);
             this.label1.TabIndex = 0;
             this.label1.Text = "料盘进出传送超时";
             this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
@@ -91,7 +91,7 @@
             // textBox1
             // 
             this.textBox1.Font = new System.Drawing.Font("宋体", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.textBox1.Location = new System.Drawing.Point(137, 42);
+            this.textBox1.Location = new System.Drawing.Point(168, 45);
             this.textBox1.Name = "textBox1";
             this.textBox1.Size = new System.Drawing.Size(90, 26);
             this.textBox1.TabIndex = 1;
@@ -100,25 +100,25 @@
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(233, 49);
+            this.label2.Location = new System.Drawing.Point(264, 52);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(17, 12);
+            this.label2.Size = new System.Drawing.Size(23, 15);
             this.label2.TabIndex = 2;
             this.label2.Text = "ms";
             // 
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(496, 49);
+            this.label3.Location = new System.Drawing.Point(577, 49);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(17, 12);
+            this.label3.Size = new System.Drawing.Size(23, 15);
             this.label3.TabIndex = 5;
             this.label3.Text = "ms";
             // 
             // textBox2
             // 
             this.textBox2.Font = new System.Drawing.Font("宋体", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.textBox2.Location = new System.Drawing.Point(400, 42);
+            this.textBox2.Location = new System.Drawing.Point(481, 42);
             this.textBox2.Name = "textBox2";
             this.textBox2.Size = new System.Drawing.Size(90, 26);
             this.textBox2.TabIndex = 4;
@@ -127,9 +127,9 @@
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(293, 48);
+            this.label4.Location = new System.Drawing.Point(347, 48);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(101, 12);
+            this.label4.Size = new System.Drawing.Size(127, 15);
             this.label4.TabIndex = 3;
             this.label4.Text = "料盘进出到位确认";
             this.label4.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
@@ -137,16 +137,16 @@
             // label5
             // 
             this.label5.AutoSize = true;
-            this.label5.Location = new System.Drawing.Point(233, 82);
+            this.label5.Location = new System.Drawing.Point(264, 85);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(17, 12);
+            this.label5.Size = new System.Drawing.Size(23, 15);
             this.label5.TabIndex = 8;
             this.label5.Text = "ms";
             // 
             // textBox3
             // 
             this.textBox3.Font = new System.Drawing.Font("宋体", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.textBox3.Location = new System.Drawing.Point(137, 74);
+            this.textBox3.Location = new System.Drawing.Point(168, 77);
             this.textBox3.Name = "textBox3";
             this.textBox3.Size = new System.Drawing.Size(90, 26);
             this.textBox3.TabIndex = 7;
@@ -155,9 +155,9 @@
             // label6
             // 
             this.label6.AutoSize = true;
-            this.label6.Location = new System.Drawing.Point(28, 78);
+            this.label6.Location = new System.Drawing.Point(33, 81);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(101, 12);
+            this.label6.Size = new System.Drawing.Size(127, 15);
             this.label6.TabIndex = 6;
             this.label6.Text = "料盘进出接近确认";
             this.label6.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
@@ -165,16 +165,16 @@
             // label7
             // 
             this.label7.AutoSize = true;
-            this.label7.Location = new System.Drawing.Point(496, 78);
+            this.label7.Location = new System.Drawing.Point(577, 78);
             this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(17, 12);
+            this.label7.Size = new System.Drawing.Size(23, 15);
             this.label7.TabIndex = 11;
             this.label7.Text = "ms";
             // 
             // textBox4
             // 
             this.textBox4.Font = new System.Drawing.Font("宋体", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.textBox4.Location = new System.Drawing.Point(400, 74);
+            this.textBox4.Location = new System.Drawing.Point(481, 74);
             this.textBox4.Name = "textBox4";
             this.textBox4.Size = new System.Drawing.Size(90, 26);
             this.textBox4.TabIndex = 10;
@@ -183,9 +183,9 @@
             // label8
             // 
             this.label8.AutoSize = true;
-            this.label8.Location = new System.Drawing.Point(317, 79);
+            this.label8.Location = new System.Drawing.Point(377, 79);
             this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(77, 12);
+            this.label8.Size = new System.Drawing.Size(97, 15);
             this.label8.TabIndex = 9;
             this.label8.Text = "料盘锁定时间";
             this.label8.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
@@ -193,16 +193,16 @@
             // label9
             // 
             this.label9.AutoSize = true;
-            this.label9.Location = new System.Drawing.Point(233, 114);
+            this.label9.Location = new System.Drawing.Point(264, 117);
             this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(17, 12);
+            this.label9.Size = new System.Drawing.Size(23, 15);
             this.label9.TabIndex = 14;
             this.label9.Text = "ms";
             // 
             // textBox5
             // 
             this.textBox5.Font = new System.Drawing.Font("宋体", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.textBox5.Location = new System.Drawing.Point(137, 106);
+            this.textBox5.Location = new System.Drawing.Point(168, 109);
             this.textBox5.Name = "textBox5";
             this.textBox5.Size = new System.Drawing.Size(90, 26);
             this.textBox5.TabIndex = 13;
@@ -211,9 +211,9 @@
             // label10
             // 
             this.label10.AutoSize = true;
-            this.label10.Location = new System.Drawing.Point(28, 113);
+            this.label10.Location = new System.Drawing.Point(33, 116);
             this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(101, 12);
+            this.label10.Size = new System.Drawing.Size(127, 15);
             this.label10.TabIndex = 12;
             this.label10.Text = "分盘气缸动作时间";
             this.label10.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
@@ -221,16 +221,16 @@
             // label11
             // 
             this.label11.AutoSize = true;
-            this.label11.Location = new System.Drawing.Point(496, 113);
+            this.label11.Location = new System.Drawing.Point(577, 113);
             this.label11.Name = "label11";
-            this.label11.Size = new System.Drawing.Size(17, 12);
+            this.label11.Size = new System.Drawing.Size(23, 15);
             this.label11.TabIndex = 17;
             this.label11.Text = "ms";
             // 
             // textBox6
             // 
             this.textBox6.Font = new System.Drawing.Font("宋体", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.textBox6.Location = new System.Drawing.Point(400, 106);
+            this.textBox6.Location = new System.Drawing.Point(481, 106);
             this.textBox6.Name = "textBox6";
             this.textBox6.Size = new System.Drawing.Size(90, 26);
             this.textBox6.TabIndex = 16;
@@ -239,9 +239,9 @@
             // label12
             // 
             this.label12.AutoSize = true;
-            this.label12.Location = new System.Drawing.Point(269, 113);
+            this.label12.Location = new System.Drawing.Point(317, 113);
             this.label12.Name = "label12";
-            this.label12.Size = new System.Drawing.Size(125, 12);
+            this.label12.Size = new System.Drawing.Size(157, 15);
             this.label12.TabIndex = 15;
             this.label12.Text = "顶盘气缸到位超时时间";
             this.label12.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
@@ -249,16 +249,16 @@
             // label13
             // 
             this.label13.AutoSize = true;
-            this.label13.Location = new System.Drawing.Point(233, 147);
+            this.label13.Location = new System.Drawing.Point(264, 150);
             this.label13.Name = "label13";
-            this.label13.Size = new System.Drawing.Size(17, 12);
+            this.label13.Size = new System.Drawing.Size(22, 15);
             this.label13.TabIndex = 20;
             this.label13.Text = "次";
             // 
             // textBox7
             // 
             this.textBox7.Font = new System.Drawing.Font("宋体", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.textBox7.Location = new System.Drawing.Point(137, 139);
+            this.textBox7.Location = new System.Drawing.Point(168, 142);
             this.textBox7.Name = "textBox7";
             this.textBox7.Size = new System.Drawing.Size(90, 26);
             this.textBox7.TabIndex = 19;
@@ -267,9 +267,9 @@
             // label14
             // 
             this.label14.AutoSize = true;
-            this.label14.Location = new System.Drawing.Point(4, 143);
+            this.label14.Location = new System.Drawing.Point(3, 148);
             this.label14.Name = "label14";
-            this.label14.Size = new System.Drawing.Size(125, 12);
+            this.label14.Size = new System.Drawing.Size(157, 15);
             this.label14.TabIndex = 18;
             this.label14.Text = "气缸动作失败重试次数";
             this.label14.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
@@ -277,16 +277,16 @@
             // label15
             // 
             this.label15.AutoSize = true;
-            this.label15.Location = new System.Drawing.Point(496, 146);
+            this.label15.Location = new System.Drawing.Point(577, 146);
             this.label15.Name = "label15";
-            this.label15.Size = new System.Drawing.Size(17, 12);
+            this.label15.Size = new System.Drawing.Size(23, 15);
             this.label15.TabIndex = 23;
             this.label15.Text = "ms";
             // 
             // textBox8
             // 
             this.textBox8.Font = new System.Drawing.Font("宋体", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.textBox8.Location = new System.Drawing.Point(400, 139);
+            this.textBox8.Location = new System.Drawing.Point(481, 139);
             this.textBox8.Name = "textBox8";
             this.textBox8.Size = new System.Drawing.Size(90, 26);
             this.textBox8.TabIndex = 22;
@@ -295,9 +295,9 @@
             // label16
             // 
             this.label16.AutoSize = true;
-            this.label16.Location = new System.Drawing.Point(305, 146);
+            this.label16.Location = new System.Drawing.Point(362, 146);
             this.label16.Name = "label16";
-            this.label16.Size = new System.Drawing.Size(89, 12);
+            this.label16.Size = new System.Drawing.Size(112, 15);
             this.label16.TabIndex = 21;
             this.label16.Text = "隔离门打开时间";
             this.label16.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
@@ -305,7 +305,7 @@
             // textBox9
             // 
             this.textBox9.Font = new System.Drawing.Font("宋体", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.textBox9.Location = new System.Drawing.Point(137, 171);
+            this.textBox9.Location = new System.Drawing.Point(168, 174);
             this.textBox9.Name = "textBox9";
             this.textBox9.Size = new System.Drawing.Size(90, 26);
             this.textBox9.TabIndex = 25;
@@ -314,9 +314,9 @@
             // label18
             // 
             this.label18.AutoSize = true;
-            this.label18.Location = new System.Drawing.Point(52, 176);
+            this.label18.Location = new System.Drawing.Point(63, 178);
             this.label18.Name = "label18";
-            this.label18.Size = new System.Drawing.Size(77, 12);
+            this.label18.Size = new System.Drawing.Size(97, 15);
             this.label18.TabIndex = 24;
             this.label18.Text = "料盘敲击次数";
             this.label18.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
@@ -324,16 +324,16 @@
             // label19
             // 
             this.label19.AutoSize = true;
-            this.label19.Location = new System.Drawing.Point(496, 179);
+            this.label19.Location = new System.Drawing.Point(577, 179);
             this.label19.Name = "label19";
-            this.label19.Size = new System.Drawing.Size(17, 12);
+            this.label19.Size = new System.Drawing.Size(23, 15);
             this.label19.TabIndex = 29;
             this.label19.Text = "ms";
             // 
             // textBox10
             // 
             this.textBox10.Font = new System.Drawing.Font("宋体", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.textBox10.Location = new System.Drawing.Point(400, 171);
+            this.textBox10.Location = new System.Drawing.Point(481, 171);
             this.textBox10.Name = "textBox10";
             this.textBox10.Size = new System.Drawing.Size(90, 26);
             this.textBox10.TabIndex = 28;
@@ -342,9 +342,9 @@
             // label20
             // 
             this.label20.AutoSize = true;
-            this.label20.Location = new System.Drawing.Point(317, 176);
+            this.label20.Location = new System.Drawing.Point(377, 176);
             this.label20.Name = "label20";
-            this.label20.Size = new System.Drawing.Size(77, 12);
+            this.label20.Size = new System.Drawing.Size(97, 15);
             this.label20.TabIndex = 27;
             this.label20.Text = "料盘敲击时间";
             this.label20.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
@@ -352,7 +352,7 @@
             // textBox11
             // 
             this.textBox11.Font = new System.Drawing.Font("宋体", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.textBox11.Location = new System.Drawing.Point(137, 203);
+            this.textBox11.Location = new System.Drawing.Point(168, 206);
             this.textBox11.Name = "textBox11";
             this.textBox11.Size = new System.Drawing.Size(90, 26);
             this.textBox11.TabIndex = 31;
@@ -361,9 +361,9 @@
             // label22
             // 
             this.label22.AutoSize = true;
-            this.label22.Location = new System.Drawing.Point(40, 210);
+            this.label22.Location = new System.Drawing.Point(48, 213);
             this.label22.Name = "label22";
-            this.label22.Size = new System.Drawing.Size(89, 12);
+            this.label22.Size = new System.Drawing.Size(112, 15);
             this.label22.TabIndex = 30;
             this.label22.Text = "预温盘敲击次数";
             this.label22.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
@@ -371,16 +371,16 @@
             // label23
             // 
             this.label23.AutoSize = true;
-            this.label23.Location = new System.Drawing.Point(496, 210);
+            this.label23.Location = new System.Drawing.Point(577, 210);
             this.label23.Name = "label23";
-            this.label23.Size = new System.Drawing.Size(17, 12);
+            this.label23.Size = new System.Drawing.Size(23, 15);
             this.label23.TabIndex = 35;
             this.label23.Text = "ms";
             // 
             // textBox12
             // 
             this.textBox12.Font = new System.Drawing.Font("宋体", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.textBox12.Location = new System.Drawing.Point(400, 203);
+            this.textBox12.Location = new System.Drawing.Point(481, 203);
             this.textBox12.Name = "textBox12";
             this.textBox12.Size = new System.Drawing.Size(90, 26);
             this.textBox12.TabIndex = 34;
@@ -389,9 +389,9 @@
             // label24
             // 
             this.label24.AutoSize = true;
-            this.label24.Location = new System.Drawing.Point(305, 210);
+            this.label24.Location = new System.Drawing.Point(362, 210);
             this.label24.Name = "label24";
-            this.label24.Size = new System.Drawing.Size(89, 12);
+            this.label24.Size = new System.Drawing.Size(112, 15);
             this.label24.TabIndex = 33;
             this.label24.Text = "预温盘敲击时间";
             // 
@@ -401,7 +401,7 @@
             this.checkBox1.CheckAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.checkBox1.Location = new System.Drawing.Point(46, 20);
             this.checkBox1.Name = "checkBox1";
-            this.checkBox1.Size = new System.Drawing.Size(96, 16);
+            this.checkBox1.Size = new System.Drawing.Size(116, 19);
             this.checkBox1.TabIndex = 36;
             this.checkBox1.Tag = "_ChipFloatCheck";
             this.checkBox1.Text = "芯片浮动检查";
@@ -418,9 +418,10 @@
             this.groupBox1.Controls.Add(this.label27);
             this.groupBox1.Controls.Add(this.label26);
             this.groupBox1.Controls.Add(this.label25);
-            this.groupBox1.Location = new System.Drawing.Point(3, 246);
+            this.groupBox1.Font = new System.Drawing.Font("宋体", 11F);
+            this.groupBox1.Location = new System.Drawing.Point(3, 259);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Size = new System.Drawing.Size(529, 78);
+            this.groupBox1.Size = new System.Drawing.Size(631, 78);
             this.groupBox1.TabIndex = 37;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "手自动换盘";
@@ -430,7 +431,7 @@
             this.comboBox4.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.comboBox4.Font = new System.Drawing.Font("宋体", 12F);
             this.comboBox4.FormattingEnabled = true;
-            this.comboBox4.Location = new System.Drawing.Point(385, 46);
+            this.comboBox4.Location = new System.Drawing.Point(485, 41);
             this.comboBox4.Name = "comboBox4";
             this.comboBox4.Size = new System.Drawing.Size(90, 24);
             this.comboBox4.TabIndex = 7;
@@ -441,7 +442,7 @@
             this.comboBox3.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.comboBox3.Font = new System.Drawing.Font("宋体", 12F);
             this.comboBox3.FormattingEnabled = true;
-            this.comboBox3.Location = new System.Drawing.Point(385, 14);
+            this.comboBox3.Location = new System.Drawing.Point(485, 9);
             this.comboBox3.Name = "comboBox3";
             this.comboBox3.Size = new System.Drawing.Size(90, 24);
             this.comboBox3.TabIndex = 6;
@@ -452,7 +453,7 @@
             this.comboBox2.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.comboBox2.Font = new System.Drawing.Font("宋体", 12F);
             this.comboBox2.FormattingEnabled = true;
-            this.comboBox2.Location = new System.Drawing.Point(122, 46);
+            this.comboBox2.Location = new System.Drawing.Point(171, 46);
             this.comboBox2.Name = "comboBox2";
             this.comboBox2.Size = new System.Drawing.Size(90, 24);
             this.comboBox2.TabIndex = 5;
@@ -463,7 +464,7 @@
             this.comboBox1.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.comboBox1.Font = new System.Drawing.Font("宋体", 12F);
             this.comboBox1.FormattingEnabled = true;
-            this.comboBox1.Location = new System.Drawing.Point(122, 14);
+            this.comboBox1.Location = new System.Drawing.Point(171, 14);
             this.comboBox1.Name = "comboBox1";
             this.comboBox1.Size = new System.Drawing.Size(90, 24);
             this.comboBox1.TabIndex = 4;
@@ -472,45 +473,45 @@
             // label28
             // 
             this.label28.AutoSize = true;
-            this.label28.Location = new System.Drawing.Point(320, 52);
+            this.label28.Location = new System.Drawing.Point(399, 45);
             this.label28.Name = "label28";
-            this.label28.Size = new System.Drawing.Size(59, 12);
+            this.label28.Size = new System.Drawing.Size(79, 15);
             this.label28.TabIndex = 3;
             this.label28.Text = "TrayAuto4";
             // 
             // label27
             // 
             this.label27.AutoSize = true;
-            this.label27.Location = new System.Drawing.Point(320, 19);
+            this.label27.Location = new System.Drawing.Point(399, 14);
             this.label27.Name = "label27";
-            this.label27.Size = new System.Drawing.Size(59, 12);
+            this.label27.Size = new System.Drawing.Size(79, 15);
             this.label27.TabIndex = 2;
             this.label27.Text = "TrayAuto3";
             // 
             // label26
             // 
             this.label26.AutoSize = true;
-            this.label26.Location = new System.Drawing.Point(55, 50);
+            this.label26.Location = new System.Drawing.Point(87, 49);
             this.label26.Name = "label26";
-            this.label26.Size = new System.Drawing.Size(59, 12);
+            this.label26.Size = new System.Drawing.Size(79, 15);
             this.label26.TabIndex = 1;
             this.label26.Text = "TrayAuto2";
             // 
             // label25
             // 
             this.label25.AutoSize = true;
-            this.label25.Location = new System.Drawing.Point(55, 21);
+            this.label25.Location = new System.Drawing.Point(87, 18);
             this.label25.Name = "label25";
-            this.label25.Size = new System.Drawing.Size(59, 12);
+            this.label25.Size = new System.Drawing.Size(79, 15);
             this.label25.TabIndex = 0;
             this.label25.Text = "TrayAuto1";
             // 
             // button1
             // 
-            this.button1.Font = new System.Drawing.Font("宋体", 13F, System.Drawing.FontStyle.Bold);
-            this.button1.Location = new System.Drawing.Point(210, 332);
+            this.button1.Font = new System.Drawing.Font("宋体", 12F);
+            this.button1.Location = new System.Drawing.Point(255, 354);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(100, 34);
+            this.button1.Size = new System.Drawing.Size(100, 36);
             this.button1.TabIndex = 38;
             this.button1.Text = "应用";
             this.button1.UseVisualStyleBackColor = true;
@@ -553,9 +554,10 @@
             this.groupBox3.Controls.Add(this.textBox6);
             this.groupBox3.Controls.Add(this.label14);
             this.groupBox3.Controls.Add(this.label11);
-            this.groupBox3.Location = new System.Drawing.Point(6, 5);
+            this.groupBox3.Font = new System.Drawing.Font("宋体", 11F);
+            this.groupBox3.Location = new System.Drawing.Point(7, 7);
             this.groupBox3.Name = "groupBox3";
-            this.groupBox3.Size = new System.Drawing.Size(526, 235);
+            this.groupBox3.Size = new System.Drawing.Size(627, 245);
             this.groupBox3.TabIndex = 40;
             this.groupBox3.TabStop = false;
             this.groupBox3.Text = "参数设定";
@@ -568,7 +570,7 @@
             this.Controls.Add(this.button1);
             this.Controls.Add(this.groupBox1);
             this.Name = "InOutTrayView";
-            this.Size = new System.Drawing.Size(539, 376);
+            this.Size = new System.Drawing.Size(645, 406);
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
             this.groupBox3.ResumeLayout(false);
