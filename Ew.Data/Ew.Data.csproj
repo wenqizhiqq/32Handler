@@ -107,7 +107,12 @@
     <Compile Include="DB\Enums\DataProvider.cs" />
     <Compile Include="DB\Factorys\DbManagerFactory.cs" />
     <Compile Include="DB\Propertys\PropertysCombineSql.cs" />
+    <Compile Include="Enums\StatisticsMode.cs" />
+    <Compile Include="Models\AlarmInfo.cs" />
+    <Compile Include="Models\CounterInfo.cs" />
     <Compile Include="Models\GPIBs\GPIB_ConfigsInfo.cs" />
+    <Compile Include="Models\TestCategorys\BinSummary.cs" />
+    <Compile Include="Models\TestCategorys\SitBinSummary.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup />

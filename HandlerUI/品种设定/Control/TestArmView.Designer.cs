@@ -65,7 +65,6 @@
             this.textBox20 = new System.Windows.Forms.TextBox();
             this.label13 = new System.Windows.Forms.Label();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
-            this.label20 = new System.Windows.Forms.Label();
             this.label18 = new System.Windows.Forms.Label();
             this.label19 = new System.Windows.Forms.Label();
             this.textBox23 = new System.Windows.Forms.TextBox();
@@ -86,6 +85,7 @@
             this.checkBox1 = new System.Windows.Forms.CheckBox();
             this.textBox22 = new System.Windows.Forms.TextBox();
             this.label14 = new System.Windows.Forms.Label();
+            this.label20 = new System.Windows.Forms.Label();
             this.label21 = new System.Windows.Forms.Label();
             this.label22 = new System.Windows.Forms.Label();
             this.label23 = new System.Windows.Forms.Label();
@@ -206,7 +206,7 @@
             // 
             this.label3.AutoSize = true;
             this.label3.Font = new System.Drawing.Font("微软雅黑", 11F);
-            this.label3.Location = new System.Drawing.Point(25, 78);
+            this.label3.Location = new System.Drawing.Point(27, 75);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(69, 20);
             this.label3.TabIndex = 5;
@@ -245,7 +245,7 @@
             // 
             this.label6.AutoSize = true;
             this.label6.Font = new System.Drawing.Font("微软雅黑", 11F);
-            this.label6.Location = new System.Drawing.Point(13, 107);
+            this.label6.Location = new System.Drawing.Point(12, 105);
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(84, 20);
             this.label6.TabIndex = 8;
@@ -256,7 +256,7 @@
             // 
             this.label7.AutoSize = true;
             this.label7.Font = new System.Drawing.Font("微软雅黑", 11F);
-            this.label7.Location = new System.Drawing.Point(40, 171);
+            this.label7.Location = new System.Drawing.Point(40, 169);
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(54, 20);
             this.label7.TabIndex = 11;
@@ -359,7 +359,7 @@
             // 
             this.label9.AutoSize = true;
             this.label9.Font = new System.Drawing.Font("微软雅黑", 11F);
-            this.label9.Location = new System.Drawing.Point(40, 229);
+            this.label9.Location = new System.Drawing.Point(40, 227);
             this.label9.Name = "label9";
             this.label9.Size = new System.Drawing.Size(54, 20);
             this.label9.TabIndex = 18;
@@ -370,7 +370,7 @@
             // 
             this.label10.AutoSize = true;
             this.label10.Font = new System.Drawing.Font("微软雅黑", 11F);
-            this.label10.Location = new System.Drawing.Point(25, 289);
+            this.label10.Location = new System.Drawing.Point(25, 288);
             this.label10.Name = "label10";
             this.label10.Size = new System.Drawing.Size(69, 20);
             this.label10.TabIndex = 23;
@@ -417,7 +417,7 @@
             // 
             this.label11.AutoSize = true;
             this.label11.Font = new System.Drawing.Font("微软雅黑", 11F);
-            this.label11.Location = new System.Drawing.Point(25, 322);
+            this.label11.Location = new System.Drawing.Point(25, 320);
             this.label11.Name = "label11";
             this.label11.Size = new System.Drawing.Size(69, 20);
             this.label11.TabIndex = 26;
@@ -464,7 +464,7 @@
             // 
             this.label12.AutoSize = true;
             this.label12.Font = new System.Drawing.Font("微软雅黑", 11F);
-            this.label12.Location = new System.Drawing.Point(40, 354);
+            this.label12.Location = new System.Drawing.Point(40, 352);
             this.label12.Name = "label12";
             this.label12.Size = new System.Drawing.Size(54, 20);
             this.label12.TabIndex = 29;
@@ -530,21 +530,11 @@
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "接触位置校准";
             // 
-            // label20
-            // 
-            this.label20.AutoSize = true;
-            this.label20.Font = new System.Drawing.Font("微软雅黑", 9F);
-            this.label20.Location = new System.Drawing.Point(488, 530);
-            this.label20.Name = "label20";
-            this.label20.Size = new System.Drawing.Size(30, 17);
-            this.label20.TabIndex = 49;
-            this.label20.Text = "mm";
-            // 
             // label18
             // 
             this.label18.AutoSize = true;
             this.label18.Font = new System.Drawing.Font("微软雅黑", 11F);
-            this.label18.Location = new System.Drawing.Point(388, 61);
+            this.label18.Location = new System.Drawing.Point(395, 58);
             this.label18.Name = "label18";
             this.label18.Size = new System.Drawing.Size(63, 20);
             this.label18.TabIndex = 39;
@@ -555,7 +545,7 @@
             // 
             this.label19.AutoSize = true;
             this.label19.Font = new System.Drawing.Font("微软雅黑", 11F);
-            this.label19.Location = new System.Drawing.Point(292, 61);
+            this.label19.Location = new System.Drawing.Point(300, 59);
             this.label19.Name = "label19";
             this.label19.Size = new System.Drawing.Size(65, 20);
             this.label19.TabIndex = 38;
@@ -748,6 +738,16 @@
             this.label14.TabIndex = 38;
             this.label14.Text = "校准偏移";
             this.label14.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
+            // label20
+            // 
+            this.label20.AutoSize = true;
+            this.label20.Font = new System.Drawing.Font("微软雅黑", 9F);
+            this.label20.Location = new System.Drawing.Point(488, 530);
+            this.label20.Name = "label20";
+            this.label20.Size = new System.Drawing.Size(30, 17);
+            this.label20.TabIndex = 49;
+            this.label20.Text = "mm";
             // 
             // label21
             // 

@@ -29,6 +29,7 @@
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormMain));
             this.LabSWUser = new System.Windows.Forms.Label();
             this.Date = new System.Windows.Forms.Label();
             this.Time = new System.Windows.Forms.Label();
@@ -63,29 +64,32 @@
             this.mainView1 = new HandlerUI.MainView();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.contextMenu_VarietySetting = new System.Windows.Forms.ContextMenuStrip(this.components);
-            this.品种维护 = new System.Windows.Forms.ToolStripMenuItem();
-            this.测试模式 = new System.Windows.Forms.ToolStripMenuItem();
+            this.温度 = new System.Windows.Forms.ToolStripMenuItem();
             this.料盘 = new System.Windows.Forms.ToolStripMenuItem();
             this.测试臂 = new System.Windows.Forms.ToolStripMenuItem();
+            this.清洁盘 = new System.Windows.Forms.ToolStripMenuItem();
+            this.测试模式 = new System.Windows.Forms.ToolStripMenuItem();
+            this.品种维护 = new System.Windows.Forms.ToolStripMenuItem();
             this.测试接口 = new System.Windows.Forms.ToolStripMenuItem();
             this.bin设定 = new System.Windows.Forms.ToolStripMenuItem();
             this.bin良率卡控 = new System.Windows.Forms.ToolStripMenuItem();
-            this.温度 = new System.Windows.Forms.ToolStripMenuItem();
-            this.清洁盘 = new System.Windows.Forms.ToolStripMenuItem();
             this.contextMenu_UnitSetting = new System.Windows.Forms.ContextMenuStrip(this.components);
             this.速度 = new System.Windows.Forms.ToolStripMenuItem();
-            this.上下料臂 = new System.Windows.Forms.ToolStripMenuItem();
             this.小车 = new System.Windows.Forms.ToolStripMenuItem();
-            this.单元设定_测试臂 = new System.Windows.Forms.ToolStripMenuItem();
-            this.料盘传送 = new System.Windows.Forms.ToolStripMenuItem();
-            this.进出盘 = new System.Windows.Forms.ToolStripMenuItem();
             this.偏移 = new System.Windows.Forms.ToolStripMenuItem();
+            this.进出盘 = new System.Windows.Forms.ToolStripMenuItem();
+            this.单元设定_测试臂 = new System.Windows.Forms.ToolStripMenuItem();
+            this.上下料臂 = new System.Windows.Forms.ToolStripMenuItem();
+            this.料盘传送 = new System.Windows.Forms.ToolStripMenuItem();
             this.应用参数至其他品种 = new System.Windows.Forms.ToolStripMenuItem();
             this.contextMenu_MaintainConfig = new System.Windows.Forms.ContextMenuStrip(this.components);
             this.安全设定 = new System.Windows.Forms.ToolStripMenuItem();
             this.温度偏移 = new System.Windows.Forms.ToolStripMenuItem();
             this.接触力校准 = new System.Windows.Forms.ToolStripMenuItem();
             this.contextMenu_StatusDisplay = new System.Windows.Forms.ContextMenuStrip(this.components);
+            this.时间统计 = new System.Windows.Forms.ToolStripMenuItem();
+            this.料盘分类 = new System.Windows.Forms.ToolStripMenuItem();
+            this.温度检测 = new System.Windows.Forms.ToolStripMenuItem();
             this.进料区域 = new System.Windows.Forms.ToolStripMenuItem();
             this.检测区域 = new System.Windows.Forms.ToolStripMenuItem();
             this.下料区域 = new System.Windows.Forms.ToolStripMenuItem();
@@ -93,9 +97,8 @@
             this.测试工位统计_Site = new System.Windows.Forms.ToolStripMenuItem();
             this.测试工位统计_Bin = new System.Windows.Forms.ToolStripMenuItem();
             this.结果历史 = new System.Windows.Forms.ToolStripMenuItem();
-            this.温度检测 = new System.Windows.Forms.ToolStripMenuItem();
-            this.料盘分类 = new System.Windows.Forms.ToolStripMenuItem();
             this.报警统计 = new System.Windows.Forms.ToolStripMenuItem();
+            this.suckerJamToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             ((System.ComponentModel.ISupportInitialize)(this.splitContainer1)).BeginInit();
             this.splitContainer1.Panel1.SuspendLayout();
             this.splitContainer1.Panel2.SuspendLayout();
@@ -399,44 +402,34 @@
             // 
             this.contextMenu_VarietySetting.ImageScalingSize = new System.Drawing.Size(20, 20);
             this.contextMenu_VarietySetting.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.品种维护,
-            this.测试模式,
+            this.温度,
             this.料盘,
             this.测试臂,
+            this.清洁盘,
+            this.测试模式,
+            this.品种维护,
             this.测试接口,
             this.bin设定,
-            this.bin良率卡控,
-            this.温度,
-            this.清洁盘});
+            this.bin良率卡控});
             this.contextMenu_VarietySetting.Name = "contextMenuStripBin";
-            this.contextMenu_VarietySetting.Size = new System.Drawing.Size(185, 260);
+            this.contextMenu_VarietySetting.Size = new System.Drawing.Size(173, 238);
             // 
-            // 品种维护
+            // 温度
             // 
-            this.品种维护.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.品种维护.Image = global::HandlerUI.Properties.Resources.品种维护;
-            this.品种维护.Name = "品种维护";
-            this.品种维护.Size = new System.Drawing.Size(184, 26);
-            this.品种维护.Tag = "品种维护";
-            this.品种维护.Text = "品种维护";
-            this.品种维护.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
-            // 
-            // 测试模式
-            // 
-            this.测试模式.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.测试模式.Image = global::HandlerUI.Properties.Resources.测试模式;
-            this.测试模式.Name = "测试模式";
-            this.测试模式.Size = new System.Drawing.Size(184, 26);
-            this.测试模式.Tag = "测试模式";
-            this.测试模式.Text = "测试模式";
-            this.测试模式.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
+            this.温度.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.温度.Image = global::HandlerUI.Properties.Resources.品种设定_温度;
+            this.温度.Name = "温度";
+            this.温度.Size = new System.Drawing.Size(172, 26);
+            this.温度.Tag = "温度";
+            this.温度.Text = "温度";
+            this.温度.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
             // 
             // 料盘
             // 
             this.料盘.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
             this.料盘.Image = global::HandlerUI.Properties.Resources.料盘;
             this.料盘.Name = "料盘";
-            this.料盘.Size = new System.Drawing.Size(184, 26);
+            this.料盘.Size = new System.Drawing.Size(172, 26);
             this.料盘.Tag = "料盘";
             this.料盘.Text = "料盘";
             this.料盘.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
@@ -446,17 +439,47 @@
             this.测试臂.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
             this.测试臂.Image = global::HandlerUI.Properties.Resources.测试臂;
             this.测试臂.Name = "测试臂";
-            this.测试臂.Size = new System.Drawing.Size(184, 26);
+            this.测试臂.Size = new System.Drawing.Size(172, 26);
             this.测试臂.Tag = "测试臂";
             this.测试臂.Text = "测试臂";
             this.测试臂.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
+            // 
+            // 清洁盘
+            // 
+            this.清洁盘.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold);
+            this.清洁盘.Image = global::HandlerUI.Properties.Resources.清洁盘;
+            this.清洁盘.Name = "清洁盘";
+            this.清洁盘.Size = new System.Drawing.Size(172, 26);
+            this.清洁盘.Tag = "清洁盘";
+            this.清洁盘.Text = "清洁盘";
+            this.清洁盘.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
+            // 
+            // 测试模式
+            // 
+            this.测试模式.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.测试模式.Image = global::HandlerUI.Properties.Resources.测试模式;
+            this.测试模式.Name = "测试模式";
+            this.测试模式.Size = new System.Drawing.Size(172, 26);
+            this.测试模式.Tag = "测试模式";
+            this.测试模式.Text = "测试模式";
+            this.测试模式.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
+            // 
+            // 品种维护
+            // 
+            this.品种维护.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.品种维护.Image = global::HandlerUI.Properties.Resources.品种维护;
+            this.品种维护.Name = "品种维护";
+            this.品种维护.Size = new System.Drawing.Size(172, 26);
+            this.品种维护.Tag = "品种维护";
+            this.品种维护.Text = "品种维护";
+            this.品种维护.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
             // 
             // 测试接口
             // 
             this.测试接口.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
             this.测试接口.Image = global::HandlerUI.Properties.Resources.测试接口;
             this.测试接口.Name = "测试接口";
-            this.测试接口.Size = new System.Drawing.Size(184, 26);
+            this.测试接口.Size = new System.Drawing.Size(172, 26);
             this.测试接口.Tag = "测试接口";
             this.测试接口.Text = "测试接口";
             this.测试接口.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
@@ -466,7 +489,7 @@
             this.bin设定.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
             this.bin设定.Image = global::HandlerUI.Properties.Resources.bin设定;
             this.bin设定.Name = "bin设定";
-            this.bin设定.Size = new System.Drawing.Size(184, 26);
+            this.bin设定.Size = new System.Drawing.Size(172, 26);
             this.bin设定.Tag = "bin设定";
             this.bin设定.Text = "Bin设定";
             this.bin设定.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
@@ -476,42 +499,22 @@
             this.bin良率卡控.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold);
             this.bin良率卡控.Image = global::HandlerUI.Properties.Resources.Bin良率卡控;
             this.bin良率卡控.Name = "bin良率卡控";
-            this.bin良率卡控.Size = new System.Drawing.Size(184, 26);
+            this.bin良率卡控.Size = new System.Drawing.Size(172, 26);
             this.bin良率卡控.Tag = "bin良率卡控";
             this.bin良率卡控.Text = "bin良率卡控";
             this.bin良率卡控.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
-            // 
-            // 温度
-            // 
-            this.温度.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.温度.Image = global::HandlerUI.Properties.Resources.品种设定_温度;
-            this.温度.Name = "温度";
-            this.温度.Size = new System.Drawing.Size(184, 26);
-            this.温度.Tag = "温度";
-            this.温度.Text = "温度";
-            this.温度.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
-            // 
-            // 清洁盘
-            // 
-            this.清洁盘.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold);
-            this.清洁盘.Image = global::HandlerUI.Properties.Resources.清洁盘;
-            this.清洁盘.Name = "清洁盘";
-            this.清洁盘.Size = new System.Drawing.Size(184, 26);
-            this.清洁盘.Tag = "清洁盘";
-            this.清洁盘.Text = "清洁盘";
-            this.清洁盘.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
             // 
             // contextMenu_UnitSetting
             // 
             this.contextMenu_UnitSetting.ImageScalingSize = new System.Drawing.Size(20, 20);
             this.contextMenu_UnitSetting.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.速度,
-            this.上下料臂,
             this.小车,
-            this.单元设定_测试臂,
-            this.料盘传送,
-            this.进出盘,
             this.偏移,
+            this.进出盘,
+            this.单元设定_测试臂,
+            this.上下料臂,
+            this.料盘传送,
             this.应用参数至其他品种});
             this.contextMenu_UnitSetting.Name = "contextMenu_UnitSetting";
             this.contextMenu_UnitSetting.Size = new System.Drawing.Size(227, 212);
@@ -526,16 +529,6 @@
             this.速度.Text = "速度";
             this.速度.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
             // 
-            // 上下料臂
-            // 
-            this.上下料臂.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold);
-            this.上下料臂.Image = global::HandlerUI.Properties.Resources.单元设定_上下料臂;
-            this.上下料臂.Name = "上下料臂";
-            this.上下料臂.Size = new System.Drawing.Size(226, 26);
-            this.上下料臂.Tag = "上下料臂";
-            this.上下料臂.Text = "上下料臂";
-            this.上下料臂.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
-            // 
             // 小车
             // 
             this.小车.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold);
@@ -546,25 +539,15 @@
             this.小车.Text = "小车";
             this.小车.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
             // 
-            // 单元设定_测试臂
+            // 偏移
             // 
-            this.单元设定_测试臂.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold);
-            this.单元设定_测试臂.Image = global::HandlerUI.Properties.Resources.单元设定_测试臂;
-            this.单元设定_测试臂.Name = "单元设定_测试臂";
-            this.单元设定_测试臂.Size = new System.Drawing.Size(226, 26);
-            this.单元设定_测试臂.Tag = "测试臂";
-            this.单元设定_测试臂.Text = "测试臂";
-            this.单元设定_测试臂.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
-            // 
-            // 料盘传送
-            // 
-            this.料盘传送.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold);
-            this.料盘传送.Image = global::HandlerUI.Properties.Resources.单元设定_料盘传送;
-            this.料盘传送.Name = "料盘传送";
-            this.料盘传送.Size = new System.Drawing.Size(226, 26);
-            this.料盘传送.Tag = "料盘传送";
-            this.料盘传送.Text = "料盘传送";
-            this.料盘传送.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
+            this.偏移.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold);
+            this.偏移.Image = global::HandlerUI.Properties.Resources.单元设定_偏移;
+            this.偏移.Name = "偏移";
+            this.偏移.Size = new System.Drawing.Size(226, 26);
+            this.偏移.Tag = "偏移";
+            this.偏移.Text = "偏移";
+            this.偏移.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
             // 
             // 进出盘
             // 
@@ -576,15 +559,35 @@
             this.进出盘.Text = "进出盘";
             this.进出盘.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
             // 
-            // 偏移
+            // 单元设定_测试臂
             // 
-            this.偏移.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold);
-            this.偏移.Image = global::HandlerUI.Properties.Resources.单元设定_偏移;
-            this.偏移.Name = "偏移";
-            this.偏移.Size = new System.Drawing.Size(226, 26);
-            this.偏移.Tag = "偏移";
-            this.偏移.Text = "偏移";
-            this.偏移.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
+            this.单元设定_测试臂.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold);
+            this.单元设定_测试臂.Image = global::HandlerUI.Properties.Resources.单元设定_测试臂;
+            this.单元设定_测试臂.Name = "单元设定_测试臂";
+            this.单元设定_测试臂.Size = new System.Drawing.Size(226, 26);
+            this.单元设定_测试臂.Tag = "测试臂";
+            this.单元设定_测试臂.Text = "测试臂";
+            this.单元设定_测试臂.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
+            // 
+            // 上下料臂
+            // 
+            this.上下料臂.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold);
+            this.上下料臂.Image = global::HandlerUI.Properties.Resources.单元设定_上下料臂;
+            this.上下料臂.Name = "上下料臂";
+            this.上下料臂.Size = new System.Drawing.Size(226, 26);
+            this.上下料臂.Tag = "上下料臂";
+            this.上下料臂.Text = "上下料臂";
+            this.上下料臂.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
+            // 
+            // 料盘传送
+            // 
+            this.料盘传送.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold);
+            this.料盘传送.Image = global::HandlerUI.Properties.Resources.单元设定_料盘传送;
+            this.料盘传送.Name = "料盘传送";
+            this.料盘传送.Size = new System.Drawing.Size(226, 26);
+            this.料盘传送.Tag = "料盘传送";
+            this.料盘传送.Text = "料盘传送";
+            this.料盘传送.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
             // 
             // 应用参数至其他品种
             // 
@@ -638,6 +641,9 @@
             // contextMenu_StatusDisplay
             // 
             this.contextMenu_StatusDisplay.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.时间统计,
+            this.料盘分类,
+            this.温度检测,
             this.进料区域,
             this.检测区域,
             this.下料区域,
@@ -645,20 +651,47 @@
             this.测试工位统计_Site,
             this.测试工位统计_Bin,
             this.结果历史,
-            this.温度检测,
-            this.料盘分类,
-            this.报警统计});
+            this.报警统计,
+            this.suckerJamToolStripMenuItem});
             this.contextMenu_StatusDisplay.Name = "contextMenu_StatusDisplay";
-            this.contextMenu_StatusDisplay.Size = new System.Drawing.Size(213, 264);
+            this.contextMenu_StatusDisplay.Size = new System.Drawing.Size(220, 338);
+            // 
+            // 时间统计
+            // 
+            this.时间统计.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold);
+            this.时间统计.Image = global::HandlerUI.Properties.Resources.单元设定_速度;
+            this.时间统计.Name = "时间统计";
+            this.时间统计.Size = new System.Drawing.Size(219, 26);
+            this.时间统计.Text = "时间统计";
+            // 
+            // 料盘分类
+            // 
+            this.料盘分类.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold);
+            this.料盘分类.Image = global::HandlerUI.Properties.Resources.状态显示_料盘分类;
+            this.料盘分类.Name = "料盘分类";
+            this.料盘分类.Size = new System.Drawing.Size(219, 26);
+            this.料盘分类.Tag = "料盘分类";
+            this.料盘分类.Text = "料盘分类";
+            this.料盘分类.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
+            // 
+            // 温度检测
+            // 
+            this.温度检测.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold);
+            this.温度检测.Image = global::HandlerUI.Properties.Resources.状态显示_温度检测;
+            this.温度检测.Name = "温度检测";
+            this.温度检测.Size = new System.Drawing.Size(219, 26);
+            this.温度检测.Tag = "温度检测";
+            this.温度检测.Text = "温度监测";
+            this.温度检测.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
             // 
             // 进料区域
             // 
             this.进料区域.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold);
             this.进料区域.Image = global::HandlerUI.Properties.Resources.状态显示_进料区域;
             this.进料区域.Name = "进料区域";
-            this.进料区域.Size = new System.Drawing.Size(212, 26);
+            this.进料区域.Size = new System.Drawing.Size(219, 26);
             this.进料区域.Tag = "进料区域";
-            this.进料区域.Text = "进料区域";
+            this.进料区域.Text = "入料区域";
             this.进料区域.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
             // 
             // 检测区域
@@ -666,9 +699,9 @@
             this.检测区域.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold);
             this.检测区域.Image = global::HandlerUI.Properties.Resources.状态显示_检测区域;
             this.检测区域.Name = "检测区域";
-            this.检测区域.Size = new System.Drawing.Size(212, 26);
+            this.检测区域.Size = new System.Drawing.Size(219, 26);
             this.检测区域.Tag = "检测区域";
-            this.检测区域.Text = "检测区域";
+            this.检测区域.Text = "测试区域";
             this.检测区域.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
             // 
             // 下料区域
@@ -676,9 +709,9 @@
             this.下料区域.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold);
             this.下料区域.Image = global::HandlerUI.Properties.Resources.状态显示_出料区域;
             this.下料区域.Name = "下料区域";
-            this.下料区域.Size = new System.Drawing.Size(212, 26);
+            this.下料区域.Size = new System.Drawing.Size(219, 26);
             this.下料区域.Tag = "下料区域";
-            this.下料区域.Text = "下料区域";
+            this.下料区域.Text = "出料区域";
             this.下料区域.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
             // 
             // 批次数据统计
@@ -686,7 +719,7 @@
             this.批次数据统计.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold);
             this.批次数据统计.Image = global::HandlerUI.Properties.Resources.状态显示_批次数据统计;
             this.批次数据统计.Name = "批次数据统计";
-            this.批次数据统计.Size = new System.Drawing.Size(212, 26);
+            this.批次数据统计.Size = new System.Drawing.Size(219, 26);
             this.批次数据统计.Tag = "批次数据统计";
             this.批次数据统计.Text = "批次数据统计";
             this.批次数据统计.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
@@ -696,9 +729,9 @@
             this.测试工位统计_Site.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold);
             this.测试工位统计_Site.Image = global::HandlerUI.Properties.Resources.状态显示_测试工位统计Site;
             this.测试工位统计_Site.Name = "测试工位统计_Site";
-            this.测试工位统计_Site.Size = new System.Drawing.Size(212, 26);
+            this.测试工位统计_Site.Size = new System.Drawing.Size(219, 26);
             this.测试工位统计_Site.Tag = "测试工位统计_Site";
-            this.测试工位统计_Site.Text = "测试工位统计_Site";
+            this.测试工位统计_Site.Text = "测试工位统计";
             this.测试工位统计_Site.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
             // 
             // 测试工位统计_Bin
@@ -706,9 +739,9 @@
             this.测试工位统计_Bin.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold);
             this.测试工位统计_Bin.Image = global::HandlerUI.Properties.Resources.状态显示_测试工位统计Bin;
             this.测试工位统计_Bin.Name = "测试工位统计_Bin";
-            this.测试工位统计_Bin.Size = new System.Drawing.Size(212, 26);
+            this.测试工位统计_Bin.Size = new System.Drawing.Size(219, 26);
             this.测试工位统计_Bin.Tag = "测试工位统计_Bin";
-            this.测试工位统计_Bin.Text = "测试工位统计_Bin";
+            this.测试工位统计_Bin.Text = "测试分类统计";
             this.测试工位统计_Bin.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
             // 
             // 结果历史
@@ -716,53 +749,42 @@
             this.结果历史.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold);
             this.结果历史.Image = global::HandlerUI.Properties.Resources.状态显示_历史结果;
             this.结果历史.Name = "结果历史";
-            this.结果历史.Size = new System.Drawing.Size(212, 26);
+            this.结果历史.Size = new System.Drawing.Size(219, 26);
             this.结果历史.Tag = "结果历史";
-            this.结果历史.Text = "结果历史";
+            this.结果历史.Text = "测试结果历史";
             this.结果历史.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
-            // 
-            // 温度检测
-            // 
-            this.温度检测.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold);
-            this.温度检测.Image = global::HandlerUI.Properties.Resources.状态显示_温度检测;
-            this.温度检测.Name = "温度检测";
-            this.温度检测.Size = new System.Drawing.Size(212, 26);
-            this.温度检测.Tag = "温度检测";
-            this.温度检测.Text = "温度检测";
-            this.温度检测.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
-            // 
-            // 料盘分类
-            // 
-            this.料盘分类.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold);
-            this.料盘分类.Image = global::HandlerUI.Properties.Resources.状态显示_料盘分类;
-            this.料盘分类.Name = "料盘分类";
-            this.料盘分类.Size = new System.Drawing.Size(212, 26);
-            this.料盘分类.Tag = "料盘分类";
-            this.料盘分类.Text = "料盘分类";
-            this.料盘分类.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
             // 
             // 报警统计
             // 
             this.报警统计.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold);
             this.报警统计.Image = global::HandlerUI.Properties.Resources.状态显示_报警统计;
             this.报警统计.Name = "报警统计";
-            this.报警统计.Size = new System.Drawing.Size(212, 26);
+            this.报警统计.Size = new System.Drawing.Size(219, 26);
             this.报警统计.Tag = "报警统计";
-            this.报警统计.Text = "报警统计";
+            this.报警统计.Text = "Jam统计/批次";
             this.报警统计.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
+            // 
+            // suckerJamToolStripMenuItem
+            // 
+            this.suckerJamToolStripMenuItem.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold);
+            this.suckerJamToolStripMenuItem.Image = global::HandlerUI.Properties.Resources.模式设定;
+            this.suckerJamToolStripMenuItem.Name = "suckerJamToolStripMenuItem";
+            this.suckerJamToolStripMenuItem.Size = new System.Drawing.Size(219, 26);
+            this.suckerJamToolStripMenuItem.Text = "Sucker Jam Chart";
             // 
             // FormMain
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 12F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
             this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(964, 689);
             this.Controls.Add(this.splitContainer1);
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
+            this.MaximizeBox = false;
+            this.MinimizeBox = false;
             this.Name = "FormMain";
-            this.ShowIcon = false;
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Tag = "9999";
-            this.Text = "NeuralSys-主界面";
+            this.Text = "EW 0320AP Handler";
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.MainView_FormClosing);
             this.Load += new System.EventHandler(this.MainView_Load);
             this.splitContainer1.Panel1.ResumeLayout(false);
@@ -851,5 +873,7 @@
         private System.Windows.Forms.ToolStripMenuItem 温度检测;
         private System.Windows.Forms.ToolStripMenuItem 料盘分类;
         private System.Windows.Forms.ToolStripMenuItem 报警统计;
+        private System.Windows.Forms.ToolStripMenuItem suckerJamToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem 时间统计;
     }
 }

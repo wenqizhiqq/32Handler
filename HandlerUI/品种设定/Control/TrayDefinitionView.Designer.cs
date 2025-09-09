@@ -30,11 +30,8 @@
         {
             this.tabControl1 = new System.Windows.Forms.TabControl();
             this.tabPage1 = new System.Windows.Forms.TabPage();
-            this.trayType_CarType1 = new HandlerUI.品种设定.Control.TrayType();
             this.tabPage2 = new System.Windows.Forms.TabPage();
-            this.trayType_CarType2 = new HandlerUI.品种设定.Control.TrayType();
             this.tabPage3 = new System.Windows.Forms.TabPage();
-            this.trayType_CarType3 = new HandlerUI.品种设定.Control.TrayType();
             this.tabPage4 = new System.Windows.Forms.TabPage();
             this.label16 = new System.Windows.Forms.Label();
             this.label15 = new System.Windows.Forms.Label();
@@ -52,7 +49,6 @@
             this.label9 = new System.Windows.Forms.Label();
             this.label8 = new System.Windows.Forms.Label();
             this.tabPage5 = new System.Windows.Forms.TabPage();
-            this.trayType_Tem = new HandlerUI.品种设定.Control.TrayType();
             this.tabPage6 = new System.Windows.Forms.TabPage();
             this.groupBox2 = new System.Windows.Forms.GroupBox();
             this.comboBox_TrayDefRotateULoad = new System.Windows.Forms.ComboBox();
@@ -72,6 +68,10 @@
             this.dataGridView_TrayDef = new System.Windows.Forms.DataGridView();
             this.button_Apply = new System.Windows.Forms.Button();
             this.flowLayoutPanel1 = new System.Windows.Forms.FlowLayoutPanel();
+            this.trayType_CarType1 = new HandlerUI.品种设定.Control.TrayType();
+            this.trayType_CarType2 = new HandlerUI.品种设定.Control.TrayType();
+            this.trayType_CarType3 = new HandlerUI.品种设定.Control.TrayType();
+            this.trayType_Tem = new HandlerUI.品种设定.Control.TrayType();
             this.tabControl1.SuspendLayout();
             this.tabPage1.SuspendLayout();
             this.tabPage2.SuspendLayout();
@@ -100,7 +100,7 @@
             this.tabControl1.Location = new System.Drawing.Point(0, 0);
             this.tabControl1.Name = "tabControl1";
             this.tabControl1.SelectedIndex = 0;
-            this.tabControl1.Size = new System.Drawing.Size(709, 475);
+            this.tabControl1.Size = new System.Drawing.Size(709, 477);
             this.tabControl1.TabIndex = 0;
             // 
             // tabPage1
@@ -110,21 +110,11 @@
             this.tabPage1.Location = new System.Drawing.Point(4, 29);
             this.tabPage1.Name = "tabPage1";
             this.tabPage1.Padding = new System.Windows.Forms.Padding(3);
-            this.tabPage1.Size = new System.Drawing.Size(701, 442);
+            this.tabPage1.Size = new System.Drawing.Size(701, 444);
             this.tabPage1.TabIndex = 0;
             this.tabPage1.Tag = "料盘类型1";
             this.tabPage1.Text = "料盘类型1";
             this.tabPage1.UseVisualStyleBackColor = true;
-            // 
-            // trayType_CarType1
-            // 
-            this.trayType_CarType1.BackColor = System.Drawing.Color.White;
-            this.trayType_CarType1.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.trayType_CarType1.Location = new System.Drawing.Point(3, 3);
-            this.trayType_CarType1.Margin = new System.Windows.Forms.Padding(4);
-            this.trayType_CarType1.Name = "trayType_CarType1";
-            this.trayType_CarType1.Size = new System.Drawing.Size(695, 436);
-            this.trayType_CarType1.TabIndex = 0;
             // 
             // tabPage2
             // 
@@ -133,20 +123,11 @@
             this.tabPage2.Location = new System.Drawing.Point(4, 29);
             this.tabPage2.Name = "tabPage2";
             this.tabPage2.Padding = new System.Windows.Forms.Padding(3);
-            this.tabPage2.Size = new System.Drawing.Size(701, 442);
+            this.tabPage2.Size = new System.Drawing.Size(701, 472);
             this.tabPage2.TabIndex = 1;
             this.tabPage2.Tag = "料盘类型2";
             this.tabPage2.Text = "料盘类型2";
             this.tabPage2.UseVisualStyleBackColor = true;
-            // 
-            // trayType_CarType2
-            // 
-            this.trayType_CarType2.BackColor = System.Drawing.Color.White;
-            this.trayType_CarType2.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.trayType_CarType2.Location = new System.Drawing.Point(3, 3);
-            this.trayType_CarType2.Name = "trayType_CarType2";
-            this.trayType_CarType2.Size = new System.Drawing.Size(695, 436);
-            this.trayType_CarType2.TabIndex = 0;
             // 
             // tabPage3
             // 
@@ -155,20 +136,11 @@
             this.tabPage3.Location = new System.Drawing.Point(4, 29);
             this.tabPage3.Name = "tabPage3";
             this.tabPage3.Padding = new System.Windows.Forms.Padding(3);
-            this.tabPage3.Size = new System.Drawing.Size(701, 442);
+            this.tabPage3.Size = new System.Drawing.Size(701, 472);
             this.tabPage3.TabIndex = 2;
             this.tabPage3.Tag = "料盘类型3";
             this.tabPage3.Text = "料盘类型3";
             this.tabPage3.UseVisualStyleBackColor = true;
-            // 
-            // trayType_CarType3
-            // 
-            this.trayType_CarType3.BackColor = System.Drawing.Color.White;
-            this.trayType_CarType3.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.trayType_CarType3.Location = new System.Drawing.Point(3, 3);
-            this.trayType_CarType3.Name = "trayType_CarType3";
-            this.trayType_CarType3.Size = new System.Drawing.Size(695, 436);
-            this.trayType_CarType3.TabIndex = 0;
             // 
             // tabPage4
             // 
@@ -190,7 +162,7 @@
             this.tabPage4.Font = new System.Drawing.Font("微软雅黑", 9F);
             this.tabPage4.Location = new System.Drawing.Point(4, 29);
             this.tabPage4.Name = "tabPage4";
-            this.tabPage4.Size = new System.Drawing.Size(701, 442);
+            this.tabPage4.Size = new System.Drawing.Size(701, 472);
             this.tabPage4.TabIndex = 3;
             this.tabPage4.Tag = "小车";
             this.tabPage4.Text = "小车";
@@ -339,20 +311,11 @@
             this.tabPage5.Location = new System.Drawing.Point(4, 29);
             this.tabPage5.Name = "tabPage5";
             this.tabPage5.Padding = new System.Windows.Forms.Padding(3);
-            this.tabPage5.Size = new System.Drawing.Size(701, 442);
+            this.tabPage5.Size = new System.Drawing.Size(701, 472);
             this.tabPage5.TabIndex = 4;
             this.tabPage5.Tag = "加热/制冷板";
             this.tabPage5.Text = "加热/制冷板";
             this.tabPage5.UseVisualStyleBackColor = true;
-            // 
-            // trayType_Tem
-            // 
-            this.trayType_Tem.BackColor = System.Drawing.Color.White;
-            this.trayType_Tem.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.trayType_Tem.Location = new System.Drawing.Point(3, 3);
-            this.trayType_Tem.Name = "trayType_Tem";
-            this.trayType_Tem.Size = new System.Drawing.Size(695, 436);
-            this.trayType_Tem.TabIndex = 0;
             // 
             // tabPage6
             // 
@@ -361,7 +324,7 @@
             this.tabPage6.Font = new System.Drawing.Font("微软雅黑", 9F);
             this.tabPage6.Location = new System.Drawing.Point(4, 29);
             this.tabPage6.Name = "tabPage6";
-            this.tabPage6.Size = new System.Drawing.Size(701, 442);
+            this.tabPage6.Size = new System.Drawing.Size(701, 472);
             this.tabPage6.TabIndex = 5;
             this.tabPage6.Tag = "料盘定义";
             this.tabPage6.Text = "料盘定义";
@@ -565,11 +528,48 @@
             this.flowLayoutPanel1.BackColor = System.Drawing.Color.White;
             this.flowLayoutPanel1.Controls.Add(this.button_Apply);
             this.flowLayoutPanel1.FlowDirection = System.Windows.Forms.FlowDirection.RightToLeft;
-            this.flowLayoutPanel1.Location = new System.Drawing.Point(8, 415);
+            this.flowLayoutPanel1.Location = new System.Drawing.Point(8, 418);
             this.flowLayoutPanel1.Margin = new System.Windows.Forms.Padding(3, 3, 3, 5);
             this.flowLayoutPanel1.Name = "flowLayoutPanel1";
             this.flowLayoutPanel1.Size = new System.Drawing.Size(694, 50);
             this.flowLayoutPanel1.TabIndex = 1;
+            // 
+            // trayType_CarType1
+            // 
+            this.trayType_CarType1.BackColor = System.Drawing.Color.White;
+            this.trayType_CarType1.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.trayType_CarType1.Location = new System.Drawing.Point(3, 3);
+            this.trayType_CarType1.Margin = new System.Windows.Forms.Padding(4);
+            this.trayType_CarType1.Name = "trayType_CarType1";
+            this.trayType_CarType1.Size = new System.Drawing.Size(695, 438);
+            this.trayType_CarType1.TabIndex = 0;
+            // 
+            // trayType_CarType2
+            // 
+            this.trayType_CarType2.BackColor = System.Drawing.Color.White;
+            this.trayType_CarType2.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.trayType_CarType2.Location = new System.Drawing.Point(3, 3);
+            this.trayType_CarType2.Name = "trayType_CarType2";
+            this.trayType_CarType2.Size = new System.Drawing.Size(695, 466);
+            this.trayType_CarType2.TabIndex = 0;
+            // 
+            // trayType_CarType3
+            // 
+            this.trayType_CarType3.BackColor = System.Drawing.Color.White;
+            this.trayType_CarType3.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.trayType_CarType3.Location = new System.Drawing.Point(3, 3);
+            this.trayType_CarType3.Name = "trayType_CarType3";
+            this.trayType_CarType3.Size = new System.Drawing.Size(695, 466);
+            this.trayType_CarType3.TabIndex = 0;
+            // 
+            // trayType_Tem
+            // 
+            this.trayType_Tem.BackColor = System.Drawing.Color.White;
+            this.trayType_Tem.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.trayType_Tem.Location = new System.Drawing.Point(3, 3);
+            this.trayType_Tem.Name = "trayType_Tem";
+            this.trayType_Tem.Size = new System.Drawing.Size(695, 466);
+            this.trayType_Tem.TabIndex = 0;
             // 
             // TrayDefinitionView
             // 
@@ -578,7 +578,7 @@
             this.Controls.Add(this.flowLayoutPanel1);
             this.Controls.Add(this.tabControl1);
             this.Name = "TrayDefinitionView";
-            this.Size = new System.Drawing.Size(709, 475);
+            this.Size = new System.Drawing.Size(709, 477);
             this.tabControl1.ResumeLayout(false);
             this.tabPage1.ResumeLayout(false);
             this.tabPage2.ResumeLayout(false);

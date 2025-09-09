@@ -126,5 +126,10 @@ namespace HandlerUI.品种设定.Control
         {
             Initialize();
         }
+
+        private void txt_connect_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            TextBoxKeyPressHelper.Instance.TextBox_Decimal_KeyPress(sender, e);
+        }
     }
 }

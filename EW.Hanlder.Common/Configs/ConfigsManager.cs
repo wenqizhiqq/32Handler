@@ -45,5 +45,15 @@ namespace EW.Hanlder.Common.Configs
         /// </summary>
         public static string _VarietySettingInfoPath { get; set; } =  Path.Combine(Path.Combine(path, "HandlerData"), "Variety"); // "D:\\HandlerData\\Variety\\";
         #endregion
+
+        #region 速度信息  
+        public static string speedFilePath = Path.Combine((Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "INIConfigs", "Speeds")), "Speed.ini");
+        public static string speedKey = "SpeedData";
+        #endregion
+
+        /// <summary>
+        /// 计数器清零
+        /// </summary>
+        public static string clearCounterFilePath = Path.Combine((Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "INIConfigs", "CleaerCounter")), "CleaerCounter.ini");
     }
 }

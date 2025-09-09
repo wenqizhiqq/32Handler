@@ -205,6 +205,7 @@
             this.txt_connect.Size = new System.Drawing.Size(100, 26);
             this.txt_connect.TabIndex = 8;
             this.txt_connect.Text = "10";
+            this.txt_connect.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txt_connect_KeyPress);
             // 
             // txt_tester_times
             // 
@@ -214,6 +215,7 @@
             this.txt_tester_times.Size = new System.Drawing.Size(100, 26);
             this.txt_tester_times.TabIndex = 8;
             this.txt_tester_times.Text = "500000";
+            this.txt_tester_times.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txt_connect_KeyPress);
             // 
             // label10
             // 
@@ -290,6 +292,7 @@
             this.txt_alarm_times.Size = new System.Drawing.Size(100, 26);
             this.txt_alarm_times.TabIndex = 9;
             this.txt_alarm_times.Text = "15000";
+            this.txt_alarm_times.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txt_connect_KeyPress);
             // 
             // label5
             // 
@@ -308,6 +311,7 @@
             this.txt_H_开测延时.Size = new System.Drawing.Size(100, 26);
             this.txt_H_开测延时.TabIndex = 9;
             this.txt_H_开测延时.Text = "1";
+            this.txt_H_开测延时.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txt_connect_KeyPress);
             // 
             // comboBox3
             // 

@@ -3,13 +3,14 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using ZstdSharp.Unsafe;
 
 namespace Ew.Data.Models.GPIBs
 {
     public class GPIB_ConfigsInfo
     {
         public int TimeoutMilliseconds { get; set; }
-          
+
         public string GPIB_Address { get; set; }
 
         /// <summary>
@@ -21,7 +22,7 @@ namespace Ew.Data.Models.GPIBs
         /// 最大重试次数
         /// </summary>
         public int MaxRetries { get; set; }
-         
+
 
         public bool CheckType { get; set; }
 
@@ -35,5 +36,16 @@ namespace Ew.Data.Models.GPIBs
 
         public UInt16 AwaitTime { get; set; }
 
+    }
+
+    public class CleaerCounter
+    {
+        public bool H_报警计数 { get; set; }
+        public bool H_测试统计 { get; set; }
+        public bool H_上料计数 { get; set; }
+        public bool H_接触次数 { get; set; }
+
+        public bool H_下料计数 { get; set; }
+        public bool H_时间数据 { get; set; }
     }
 }

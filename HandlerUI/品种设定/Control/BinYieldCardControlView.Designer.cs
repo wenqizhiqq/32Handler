@@ -403,7 +403,6 @@
             this.textBox1.Size = new System.Drawing.Size(80, 26);
             this.textBox1.TabIndex = 29;
             this.textBox1.Tag = "_TestHeadThreshold_ConDefPro";
-            this.textBox1.Text = "0";
             this.textBox1.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             // 
             // textBox2
@@ -678,7 +677,6 @@
             this.textBox25.Size = new System.Drawing.Size(80, 26);
             this.textBox25.TabIndex = 55;
             this.textBox25.Tag = "_TestHeadThreshold_ConGoodPro_ReCheck";
-            this.textBox25.Text = "0";
             this.textBox25.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
             // 
             // textBox26
