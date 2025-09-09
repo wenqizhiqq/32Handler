@@ -72,6 +72,8 @@ namespace NsDemo.WorkModule
             _procunit.BeforeWarnMessageEventHandler += _procunit_BeforeWarnMessageEventHandler;
             _procunit.AfterWarnMessageEventHandler += _procunit_AfterWarnMessageEventHandler;
             _procunit.BeforeMoveMarginEventHandler += _procunit_BeforeMoveMarginEventHandler;
+            NMessageBox.NMessageBox.setLanguageResourceAssembly(System.Reflection.Assembly.GetExecutingAssembly());
+
         }
         /// <summary>
         /// 获取流程报警信息
