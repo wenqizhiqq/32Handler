@@ -2878,7 +2878,7 @@
           <islp Type="UInt32" Value="30" />
           <instctType Type="NProcUnit.ActionTypeList, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="301" />
           <typeName Type="String" Value="延时" />
-          <name Type="String" Value="Case9:" />
+          <name Type="String" Value="Case9:分盘伸出-有无-分盘气缸以下初始位以上" />
           <index Type="Int16" Value="2" />
           <procID Type="Int32" Value="50" />
           <id Type="Int32" Value="984160855" />
