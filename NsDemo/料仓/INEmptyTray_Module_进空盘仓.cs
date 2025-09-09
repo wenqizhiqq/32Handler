@@ -1,33 +1,23 @@
 ﻿using HandlerData.TrayNozzleManager;
 using NMotionCtrl;
 using NProcUnit;
-using NVarConfig;
+ 
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using System.Web.SessionState;
 
 namespace NsDemo.料仓
 {
-    public class INEmptyTray_Module_进空盘仓
+    public class INEmptyTray_Module_进空盘仓: BaseTrayModule
     {
         private static readonly Lazy<INEmptyTray_Module_进空盘仓> _instance =
       new Lazy<INEmptyTray_Module_进空盘仓>(() => new INEmptyTray_Module_进空盘仓());
 
-        public static INEmptyTray_Module_进空盘仓 Instance => _instance.Value;
-        /// <summary>
-        /// 流程
-        /// </summary>
-        private Unit _procunit = Unit.GetInstance();
-        /// <summary>
-        /// 变量
-        /// </summary>
-        private VarInteface m_reg = VarInteface.GetInstance();
-        /// <summary>
-        /// 工站
-        /// </summary>
-        private MotionCtrl m_motion = MotionCtrl.GetInstance();
+        public static INEmptyTray_Module_进空盘仓 Instance => _instance.Value; 
+     
         public enum TrayStatus
         {
             Tray,          //有盘
@@ -36,19 +26,14 @@ namespace NsDemo.料仓
         }
         public TrayStatus CurTrayStatus { get; set; } = TrayStatus.UNKNOW;
 
-        /// <summary>
-        /// 是否复位
-        /// </summary>
-        private bool isAxisHome = false;
+
 
         //出空盘仓所有的  IO输入  
         private static IO_Input_Sensor IO_Input_Sensor_料盘检测4_触发 = new IO_Input_Sensor("进空盘仓料盘检测4", 2);
         private static IO_Input_Sensor IO_Input_Sensor_料盘检测3_触发 = new IO_Input_Sensor("进空盘仓料盘检测3", 2);
         private static IO_Input_Sensor IO_Input_Sensor_料盘检测2_触发 = new IO_Input_Sensor("进空盘仓料盘检测2", 2);
         private static IO_Input_Sensor IO_Input_Sensor_料盘检测1_触发 = new IO_Input_Sensor("进空盘仓料盘检测1", 2);
-
         private static IO_Input_Sensor IO_Input_Sensor_进空盘仓满料感应_触发 = new IO_Input_Sensor("进空盘仓满料感应", 2);
-
         private static IO_Input_Sensor IO_Input_Sensor_料盘感应2_触发 = new IO_Input_Sensor("进空盘料盘感应2", 2);
         private static IO_Input_Sensor IO_Input_Sensor_料盘感应1_触发 = new IO_Input_Sensor("进空盘料盘感应1", 2);
         private static IO_Input_Sensor IO_Input_Sensor_料盘有无检测_触发 = new IO_Input_Sensor("进空盘仓料盘有无感应", 2);
@@ -60,14 +45,6 @@ namespace NsDemo.料仓
         private static IO_Input_Sensor IO_Input_Sensor_分盘气缸2_正 = new IO_Input_Sensor("进空盘仓气缸2+", 2);
         private static IO_Input_Sensor IO_Input_Sensor_分盘气缸3_正 = new IO_Input_Sensor("进空盘仓气缸3+", 2);
         private static IO_Input_Sensor IO_Input_Sensor_分盘气缸4_正 = new IO_Input_Sensor("进空盘仓气缸4+", 2);
-
-        /// <summary>
-        /// 设置模组回原成功
-        /// </summary>
-        public void SetAxisHomeFinish()
-        {
-            isAxisHome = true;
-        }
 
         /// <summary>
         /// 上次预空仓报警时间
@@ -137,10 +114,7 @@ namespace NsDemo.料仓
             }
         }
 
-        public int ReadIO(string IOName)
-        {
-            return m_motion.ReadIO(IOName);
-        }
+
 
         private bool isFirstInit = false;
         public void initModule()
@@ -166,8 +140,6 @@ namespace NsDemo.料仓
             IO_Input_Sensor_分盘气缸3_正.Func_ReadIO += ReadIO;
             IO_Input_Sensor_分盘气缸4_正.Func_ReadIO += ReadIO;
         }
-
-        public Action<string> AddAlarmTip { get; set; }
 
         /// <summary>
         /// 消息处理

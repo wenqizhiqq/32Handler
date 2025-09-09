@@ -2627,6 +2627,10 @@ namespace NsDemo.WorkModule
             {
                 return OutEmptyTray_Module_出空盘仓.Instance.Runfun(info);
             };
+            _CodeFunctionMap["消息 进空盘仓料仓检测逻辑"] = (NotifyInfo info) =>
+            {
+                return INEmptyTray_Module_进空盘仓.Instance.Runfun(info);
+            };
             #endregion
         }
 
