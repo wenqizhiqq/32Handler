@@ -679,10 +679,10 @@
           <palletID Type="Int16" Value="0" />
           <palletIDAddr Type="Int32" Value="-1" />
           <palletIDAddrName Type="String" Value="" />
-          <posXOffset Type="Double" Value="0" />
+          <posXOffset Type="Int32" Value="0" />
           <posXOffsetAddr Type="Int32" Value="-1" />
           <posXOffsetAddrName Type="String" Value="" />
-          <posYOffset Type="Double" Value="0" />
+          <posYOffset Type="Int32" Value="0" />
           <posYOffsetAddr Type="Int32" Value="-1" />
           <posYOffsetAddrName Type="String" Value="" />
           <noWait Type="Boolean" Value="False" />
