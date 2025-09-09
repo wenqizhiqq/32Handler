@@ -1,4 +1,6 @@
-﻿using HandlerData.UIData;
+﻿using EW.Hanlder.Common.Commons;
+using EW.Hanlder.Common.Configs;
+using HandlerData.UIData;
 using System;
 
 
@@ -41,28 +43,35 @@ namespace HandlerData.FileOperation
             LoadDiagnosisInfo();
             LoadModeSettingInfo();
         }
+
         /// <summary>
         /// 保存配方
         /// </summary>
         public  void SaveVarietySettingInfo()
         {
-            Common.NJsonSerializer(VarietySettingInfo._VarietySettingInfoPath + VarietySettingInfo._CurVarietySettingInfoName + ".json", _VarietySettingInfo);
+            Common.NJsonSerializer(ConfigsManager._VarietySettingInfoPath + VarietySettingInfo._CurVarietySettingInfoName + ConfigsManager._FileType, _VarietySettingInfo);
+
+            TipShowInfoHelper.ShowTipInfo();
         }
+
         /// <summary>
         /// 加载配方
         /// </summary>
         public  void LoadVarietySettingInfo()
         {
-            _VarietySettingInfo = Common.NJsonUnserializer<VarietySettingInfo>(VarietySettingInfo._VarietySettingInfoPath + VarietySettingInfo._CurVarietySettingInfoName + ".json");
+            _VarietySettingInfo = Common.NJsonUnserializer<VarietySettingInfo>(ConfigsManager._VarietySettingInfoPath + VarietySettingInfo._CurVarietySettingInfoName + ConfigsManager._FileType);
             if (_VarietySettingInfo == null ) { _VarietySettingInfo = new VarietySettingInfo(); }
         }
+
         /// <summary>
         /// 保存单元设定 上下料臂参数
         /// </summary>
         public  void SaveUnitSetInfo()
         {
-            Common.NJsonSerializer(UnitSetInfo._FilePath, _UnitSetInfo);
+            Common.NJsonSerializer(UnitSetInfo._FilePath, _UnitSetInfo); 
+            TipShowInfoHelper.ShowTipInfo();
         }
+
         /// <summary>
         /// 加载 单元设定 上下料臂参数
         /// </summary>
@@ -79,6 +88,7 @@ namespace HandlerData.FileOperation
         {
             Common.NJsonSerializer(DiagnosisInfo._FilePath, _DiagnosisInfo);
         }
+
         /// <summary>
         /// 诊断参数
         /// </summary>
@@ -95,6 +105,7 @@ namespace HandlerData.FileOperation
         {
             Common.NJsonSerializer(ModeSettingInfo._FilePath, _ModeSettingInfo);
         }
+
         /// <summary>
         /// 诊断参数
         /// </summary>

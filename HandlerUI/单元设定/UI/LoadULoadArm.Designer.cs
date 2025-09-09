@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(LoadULoadArm));
             this.loadULoadArmView1 = new HandlerUI.单元设定.Control.LoadULoadArmView();
             this.SuspendLayout();
             // 
@@ -36,20 +37,21 @@
             this.loadULoadArmView1.Dock = System.Windows.Forms.DockStyle.Fill;
             this.loadULoadArmView1.Location = new System.Drawing.Point(0, 0);
             this.loadULoadArmView1.Name = "loadULoadArmView1";
-            this.loadULoadArmView1.Size = new System.Drawing.Size(304, 594);
+            this.loadULoadArmView1.Size = new System.Drawing.Size(624, 420);
             this.loadULoadArmView1.TabIndex = 0;
             // 
             // LoadULoadArm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 12F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(304, 594);
+            this.ClientSize = new System.Drawing.Size(624, 420);
             this.Controls.Add(this.loadULoadArmView1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.MaximizeBox = false;
             this.MinimizeBox = false;
             this.Name = "LoadULoadArm";
-            this.Text = "LoadULoadArm";
+            this.Text = "上下料臂设定";
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.LoadULoadArm_FormClosing);
             this.ResumeLayout(false);
 
