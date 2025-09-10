@@ -50,7 +50,10 @@ namespace HandlerData.FileOperation
         /// </summary>
         public  void SaveVarietySettingInfo()
         {
-            string path = Path.Combine(  ConfigsManager._VarietySettingInfoPath, VarietySettingInfo._CurVarietySettingInfoName, ConfigsManager._FileType);
+            string fileName = Path.ChangeExtension(VarietySettingInfo._CurVarietySettingInfoName, Path.GetExtension(ConfigsManager._FileType));
+            string path = Path.Combine(ConfigsManager._VarietySettingInfoPath, fileName);
+
+           // string path = Path.Combine(  ConfigsManager._VarietySettingInfoPath, VarietySettingInfo._CurVarietySettingInfoName, ConfigsManager._FileType);
             Common.NJsonSerializer(path, _VarietySettingInfo);
 
             TipShowInfoHelper.ShowTipInfo();
@@ -61,7 +64,10 @@ namespace HandlerData.FileOperation
         /// </summary>
         public  void LoadVarietySettingInfo()
         {
-            string path = Path.Combine( ConfigsManager._VarietySettingInfoPath, VarietySettingInfo._CurVarietySettingInfoName, ConfigsManager._FileType);
+            string fileName = Path.ChangeExtension(VarietySettingInfo._CurVarietySettingInfoName, Path.GetExtension(ConfigsManager._FileType));
+            string path = Path.Combine(ConfigsManager._VarietySettingInfoPath, fileName);
+
+            //string path = Path.Combine( ConfigsManager._VarietySettingInfoPath, VarietySettingInfo._CurVarietySettingInfoName, ConfigsManager._FileType);
             _VarietySettingInfo = Common.NJsonUnserializer<VarietySettingInfo>(path);
             if (_VarietySettingInfo == null ) { _VarietySettingInfo = new VarietySettingInfo(); }
         }

@@ -35,7 +35,7 @@
             // varietyMaintenanceView1
             // 
             this.varietyMaintenanceView1._CurSelVarietyName = "";
-            this.varietyMaintenanceView1._VarietyPath = null;
+            //this.varietyMaintenanceView1._VarietyPath = null;
             this.varietyMaintenanceView1.Dock = System.Windows.Forms.DockStyle.Fill;
             this.varietyMaintenanceView1.Location = new System.Drawing.Point(0, 0);
             this.varietyMaintenanceView1.Name = "varietyMaintenanceView1";
