@@ -14,170 +14,49 @@ namespace NsDemo.料仓
 {
     //单例类
     public class LoadingTray_Module_进料仓: BaseTrayModule
-    {//应用类  状态信息   IO名称   
+    {//应用类  状态信息   IO名称
+     //
 
-        public enum TrayStatus
+
+        #region===========对外参数============
+        /// <summary>
+        /// 通知搬运X过来搬盘
+        /// </summary>
+        private bool _isAskForMoveTray = false;
+        private readonly object _lockObj = new object();
+        public bool isAskForMoveTray
         {
-            Empty_Tray,    //空盘
-            No_Tray,       //无盘
-            Full_Tray,     //满盘
-            NO_Full_Tray,  //有盘但没满料
-            UNKNOW         //未知
+            get { return _isAskForMoveTray; }
         }
 
 
-        private static readonly Lazy<LoadingTray_Module_进料仓> _instance =
-        new Lazy<LoadingTray_Module_进料仓>(() => new LoadingTray_Module_进料仓());
+        /// <summary>
+        /// 设置强行下盘,通过这个参数实现强行让当前料盘下盘  进料仓在退料模式时使用
+        /// </summary>
+        public void SetLiquidationFlag(bool isTrue)
+        {
+            lock (_lockObj)
+            {
+                isSendTrayToMaterialBin = isTrue;
+            }
+        }
 
-        public static LoadingTray_Module_进料仓 Instance => _instance.Value;
 
-
-
-        public TrayStatus CurTrayStatus { get; set; } = TrayStatus.UNKNOW;
 
         /// <summary>
-        /// 进料仓Z轴是否在初始位
+        /// 返回当前下盘标记状态
         /// </summary>
         /// <returns></returns>
-        public bool isStation_在初始位()
+        public bool GetLiquidationFlag()
         {
-            NPoint point = new NPoint();
-            point.index = -1;
-            short id = m_motion.GetStationIDByName("进料盘仓");
-            m_motion.GetPoint(id, ref point);
-            double CurPos = point.pos[0];
-
-
-            NPoint Cur_initPos = new NPoint();
-            Cur_initPos.name = "初始位";
-            m_motion.GetPoint(id, ref Cur_initPos);
-            double initPos = Cur_initPos.pos[0];
-
-            double offset = CurPos - initPos;
-            if (offset < 0)
-            {//低于初始位都算初始位
-                return true;
-            }
-            else if (Math.Abs(offset) < 0.3)
+            lock (_lockObj)
             {
-                return true;
-            }
-            else
-            {
-                return false;
+                return isSendTrayToMaterialBin;
             }
         }
 
-        /// <summary>
-        /// 进料仓Z轴是否在初始位和分盘位之间
-        /// </summary>
-        /// <returns></returns>
-        public bool isStation_在初始位和分盘位之间()
-        {
-            if (isStation_在初始位())
-            {
-                return false;
-            }
-            NPoint point = new NPoint();
-            point.index = -1;
-            short id = m_motion.GetStationIDByName("进料盘仓");
-            m_motion.GetPoint(id, ref point);
-            double CurPos = point.pos[0];
 
 
-            NPoint Cur_initPos = new NPoint();
-            Cur_initPos.name = "初始位";
-            m_motion.GetPoint(id, ref Cur_initPos);
-            double initPos = Cur_initPos.pos[0];
-
-
-
-            NPoint Cur_DivicePos = new NPoint();
-            Cur_DivicePos.name = "Z轴上盘到料仓-接料仓盘位";
-            m_motion.GetPoint(id, ref Cur_DivicePos);
-            double DivPos = Cur_DivicePos.pos[0];
-
-
-            if (DivPos > CurPos && initPos < CurPos)
-            {
-                return true;
-            }
-            else
-            {
-                return false;
-            }
-        }
-
- 
-
-        /// <summary>
-        /// 上次预空仓报警时间
-        /// </summary>
-        private DateTime LastTip_preEmptyBinAlarm = DateTime.MinValue;
-
-        /// <summary>
-        /// 上次空仓报警时间
-        /// </summary>
-        private DateTime LastTip_EmptyBinAlarm = DateTime.MinValue;
-
-
-        //进料仓所有的  IO输入  
-        private static IO_Input_Sensor IO_Input_Sensor_料盘检测5_触发 = new IO_Input_Sensor("进料仓料盘检测5", 2);//设置触发2次高电平才有效
-        private static IO_Input_Sensor IO_Input_Sensor_料盘检测4_触发 = new IO_Input_Sensor("进料仓料盘检测4", 2);
-        private static IO_Input_Sensor IO_Input_Sensor_料盘检测3_触发 = new IO_Input_Sensor("进料仓料盘检测3", 2);
-        private static IO_Input_Sensor IO_Input_Sensor_料盘感应2_触发 = new IO_Input_Sensor("进料仓料盘感应2", 2);
-        private static IO_Input_Sensor IO_Input_Sensor_料盘感应1_触发 = new IO_Input_Sensor("进料仓料盘感应1", 2);
-        private static IO_Input_Sensor IO_Input_Sensor_料盘检测2_触发 = new IO_Input_Sensor("进料仓料盘检测2", 2);
-        private static IO_Input_Sensor IO_Input_Sensor_料盘检测1_触发 = new IO_Input_Sensor("进料仓料盘检测1", 2);
-        private static IO_Input_Sensor IO_Input_Sensor_料盘有无检测_触发 = new IO_Input_Sensor("进料仓料盘有无感应", 2);
-
-        private static IO_Input_Sensor IO_Input_Sensor_进料仓气缸1_负 = new IO_Input_Sensor("进料仓气缸1-", 2);
-        private static IO_Input_Sensor IO_Input_Sensor_进料仓气缸2_负 = new IO_Input_Sensor("进料仓气缸2-", 2);
-        private static IO_Input_Sensor IO_Input_Sensor_进料仓气缸3_负 = new IO_Input_Sensor("进料仓气缸3-", 2);
-        private static IO_Input_Sensor IO_Input_Sensor_进料仓气缸4_负 = new IO_Input_Sensor("进料仓气缸4-", 2);
-
-        private static IO_Input_Sensor IO_Input_Sensor_进料仓气缸1_正 = new IO_Input_Sensor("进料仓气缸1+", 2);
-        private static IO_Input_Sensor IO_Input_Sensor_进料仓气缸2_正 = new IO_Input_Sensor("进料仓气缸2+", 2);
-        private static IO_Input_Sensor IO_Input_Sensor_进料仓气缸3_正 = new IO_Input_Sensor("进料仓气缸3+", 2);
-        private static IO_Input_Sensor IO_Input_Sensor_进料仓气缸4_正 = new IO_Input_Sensor("进料仓气缸4+", 2);
-
-
-
-
-
-        private bool isFirstInit = false;
-      
-        public void initModule()
-        {
-            if(isFirstInit)
-            {
-                return;
-            }
-            isFirstInit = true;
-            //设置IO读取方法
-            IO_Input_Sensor_料盘检测5_触发.Func_ReadIO += ReadIO;
-            IO_Input_Sensor_料盘检测4_触发.Func_ReadIO += ReadIO;
-            IO_Input_Sensor_料盘检测3_触发.Func_ReadIO += ReadIO;
-            IO_Input_Sensor_料盘检测2_触发.Func_ReadIO += ReadIO;
-            IO_Input_Sensor_料盘检测1_触发.Func_ReadIO += ReadIO;
-            IO_Input_Sensor_料盘感应2_触发.Func_ReadIO += ReadIO;
-            IO_Input_Sensor_料盘感应1_触发.Func_ReadIO += ReadIO;
-            IO_Input_Sensor_料盘有无检测_触发.Func_ReadIO += ReadIO;
-            IO_Input_Sensor_进料仓气缸1_负.Func_ReadIO += ReadIO;
-            IO_Input_Sensor_进料仓气缸2_负.Func_ReadIO += ReadIO;
-            IO_Input_Sensor_进料仓气缸3_负.Func_ReadIO += ReadIO;
-            IO_Input_Sensor_进料仓气缸4_负.Func_ReadIO += ReadIO;
-            IO_Input_Sensor_进料仓气缸1_正.Func_ReadIO += ReadIO;
-            IO_Input_Sensor_进料仓气缸2_正.Func_ReadIO += ReadIO;
-            IO_Input_Sensor_进料仓气缸3_正.Func_ReadIO += ReadIO;
-            IO_Input_Sensor_进料仓气缸4_正.Func_ReadIO += ReadIO;
-        }
- 
-
-
-
-
-        #region==============处理消息==============
         /// <summary>
         /// 消息处理
         /// </summary>
@@ -223,30 +102,15 @@ namespace NsDemo.料仓
             }
             else if (sensor_检测2 == 0)
             {//预空仓报警
-                DateTime curTime =  DateTime.Now;
+                DateTime curTime = DateTime.Now;
                 TimeSpan span = curTime - LastTip_preEmptyBinAlarm;
-                if (span.TotalMilliseconds>5*60*1000)
+                if (span.TotalMilliseconds > 5 * 60 * 1000)
                 {
-                    AddAlarmTip?.BeginInvoke("进料料仓料盘 即将为空,请及时上料",null, null);
+                    AddAlarmTip?.BeginInvoke("进料料仓料盘 即将为空,请及时上料", null, null);
                     LastTip_preEmptyBinAlarm = DateTime.Now;
                 }
             }
-            if (sensor_检测5 == 0 || sensor_检测5 == (int)IO_Input_Sensor.Level.reading)
-            {
-                CurTrayStatus = TrayStatus.No_Tray;
-            }
-            else if (TrayManager.GetInstance().m_LoadTray.TrayIsFull())
-            {
-                CurTrayStatus = TrayStatus.Full_Tray;
-            }
-            else if (TrayManager.GetInstance().m_LoadTray.GetMaterialsCount() > 0)
-            {
-                CurTrayStatus = TrayStatus.NO_Full_Tray;
-            }
-            else
-            {
-                CurTrayStatus = TrayStatus.Empty_Tray;
-            }
+
             if (
                 sensor_检测3 == 0 &&
                 sensor_检测4 == 0 &&
@@ -256,6 +120,14 @@ namespace NsDemo.料仓
                 sensor_料盘有无 == 0
                 )
             {//流道无料盘
+                if(GetLiquidationFlag()==true)
+                {
+                    SetLiquidationFlag(false);
+                }
+                if(_isAskForMoveTray==true)
+                {
+                    _isAskForMoveTray = false;
+                }
                 _procunit.PJumpStep(info.ProcID, (short)2, (short)0);
                 return 0;
             }
@@ -445,7 +317,176 @@ namespace NsDemo.料仓
             }
             return 0;
         }
- 
+
         #endregion
+
+
+
+
+
+
+
+
+
+        #region  私有部分
+        private static readonly Lazy<LoadingTray_Module_进料仓> _instance =
+ new Lazy<LoadingTray_Module_进料仓>(() => new LoadingTray_Module_进料仓());
+
+        public static LoadingTray_Module_进料仓 Instance => _instance.Value;
+
+
+
+        private bool isSendTrayToMaterialBin = false;
+
+        /// <summary>
+        /// 进料仓Z轴是否在初始位
+        /// </summary>
+        /// <returns></returns>
+        private bool isStation_在初始位()
+        {
+            NPoint point = new NPoint();
+            point.index = -1;
+            short id = m_motion.GetStationIDByName("进料盘仓");
+            m_motion.GetPoint(id, ref point);
+            double CurPos = point.pos[0];
+
+
+            NPoint Cur_initPos = new NPoint();
+            Cur_initPos.name = "初始位";
+            m_motion.GetPoint(id, ref Cur_initPos);
+            double initPos = Cur_initPos.pos[0];
+
+            double offset = CurPos - initPos;
+            if (offset < 0)
+            {//低于初始位都算初始位
+                return true;
+            }
+            else if (Math.Abs(offset) < 0.3)
+            {
+                return true;
+            }
+            else
+            {
+                return false;
+            }
+        }
+
+        /// <summary>
+        /// 进料仓Z轴是否在初始位和分盘位之间
+        /// </summary>
+        /// <returns></returns>
+        private bool isStation_在初始位和分盘位之间()
+        {
+            if (isStation_在初始位())
+            {
+                return false;
+            }
+            NPoint point = new NPoint();
+            point.index = -1;
+            short id = m_motion.GetStationIDByName("进料盘仓");
+            m_motion.GetPoint(id, ref point);
+            double CurPos = point.pos[0];
+
+
+            NPoint Cur_initPos = new NPoint();
+            Cur_initPos.name = "初始位";
+            m_motion.GetPoint(id, ref Cur_initPos);
+            double initPos = Cur_initPos.pos[0];
+
+
+
+            NPoint Cur_DivicePos = new NPoint();
+            Cur_DivicePos.name = "Z轴上盘到料仓-接料仓盘位";
+            m_motion.GetPoint(id, ref Cur_DivicePos);
+            double DivPos = Cur_DivicePos.pos[0];
+
+
+            if (DivPos > CurPos && initPos < CurPos)
+            {
+                return true;
+            }
+            else
+            {
+                return false;
+            }
+        }
+
+
+
+        /// <summary>
+        /// 上次预空仓报警时间
+        /// </summary>
+        private DateTime LastTip_preEmptyBinAlarm = DateTime.MinValue;
+
+        /// <summary>
+        /// 上次空仓报警时间
+        /// </summary>
+        private DateTime LastTip_EmptyBinAlarm = DateTime.MinValue;
+
+
+        //进料仓所有的  IO输入  
+        private static IO_Input_Sensor IO_Input_Sensor_料盘检测5_触发 = new IO_Input_Sensor("进料仓料盘检测5", 2);//设置触发2次高电平才有效
+        private static IO_Input_Sensor IO_Input_Sensor_料盘检测4_触发 = new IO_Input_Sensor("进料仓料盘检测4", 2);
+        private static IO_Input_Sensor IO_Input_Sensor_料盘检测3_触发 = new IO_Input_Sensor("进料仓料盘检测3", 2);
+        private static IO_Input_Sensor IO_Input_Sensor_料盘感应2_触发 = new IO_Input_Sensor("进料仓料盘感应2", 2);
+        private static IO_Input_Sensor IO_Input_Sensor_料盘感应1_触发 = new IO_Input_Sensor("进料仓料盘感应1", 2);
+        private static IO_Input_Sensor IO_Input_Sensor_料盘检测2_触发 = new IO_Input_Sensor("进料仓料盘检测2", 2);
+        private static IO_Input_Sensor IO_Input_Sensor_料盘检测1_触发 = new IO_Input_Sensor("进料仓料盘检测1", 2);
+        private static IO_Input_Sensor IO_Input_Sensor_料盘有无检测_触发 = new IO_Input_Sensor("进料仓料盘有无感应", 2);
+
+        private static IO_Input_Sensor IO_Input_Sensor_进料仓气缸1_负 = new IO_Input_Sensor("进料仓气缸1-", 2);
+        private static IO_Input_Sensor IO_Input_Sensor_进料仓气缸2_负 = new IO_Input_Sensor("进料仓气缸2-", 2);
+        private static IO_Input_Sensor IO_Input_Sensor_进料仓气缸3_负 = new IO_Input_Sensor("进料仓气缸3-", 2);
+        private static IO_Input_Sensor IO_Input_Sensor_进料仓气缸4_负 = new IO_Input_Sensor("进料仓气缸4-", 2);
+
+        private static IO_Input_Sensor IO_Input_Sensor_进料仓气缸1_正 = new IO_Input_Sensor("进料仓气缸1+", 2);
+        private static IO_Input_Sensor IO_Input_Sensor_进料仓气缸2_正 = new IO_Input_Sensor("进料仓气缸2+", 2);
+        private static IO_Input_Sensor IO_Input_Sensor_进料仓气缸3_正 = new IO_Input_Sensor("进料仓气缸3+", 2);
+        private static IO_Input_Sensor IO_Input_Sensor_进料仓气缸4_正 = new IO_Input_Sensor("进料仓气缸4+", 2);
+
+
+
+
+
+        private bool isFirstInit = false;
+
+        private void initModule()
+        {
+            if (isFirstInit)
+            {
+                return;
+            }
+            isFirstInit = true;
+            //设置IO读取方法
+            IO_Input_Sensor_料盘检测5_触发.Func_ReadIO += ReadIO;
+            IO_Input_Sensor_料盘检测4_触发.Func_ReadIO += ReadIO;
+            IO_Input_Sensor_料盘检测3_触发.Func_ReadIO += ReadIO;
+            IO_Input_Sensor_料盘检测2_触发.Func_ReadIO += ReadIO;
+            IO_Input_Sensor_料盘检测1_触发.Func_ReadIO += ReadIO;
+            IO_Input_Sensor_料盘感应2_触发.Func_ReadIO += ReadIO;
+            IO_Input_Sensor_料盘感应1_触发.Func_ReadIO += ReadIO;
+            IO_Input_Sensor_料盘有无检测_触发.Func_ReadIO += ReadIO;
+            IO_Input_Sensor_进料仓气缸1_负.Func_ReadIO += ReadIO;
+            IO_Input_Sensor_进料仓气缸2_负.Func_ReadIO += ReadIO;
+            IO_Input_Sensor_进料仓气缸3_负.Func_ReadIO += ReadIO;
+            IO_Input_Sensor_进料仓气缸4_负.Func_ReadIO += ReadIO;
+            IO_Input_Sensor_进料仓气缸1_正.Func_ReadIO += ReadIO;
+            IO_Input_Sensor_进料仓气缸2_正.Func_ReadIO += ReadIO;
+            IO_Input_Sensor_进料仓气缸3_正.Func_ReadIO += ReadIO;
+            IO_Input_Sensor_进料仓气缸4_正.Func_ReadIO += ReadIO;
+        }
+
+        #endregion
+
+
+
+
+
+
+
+
+
+
+
     }
 }
