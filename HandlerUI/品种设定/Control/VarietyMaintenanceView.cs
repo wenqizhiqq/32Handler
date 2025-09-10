@@ -5,6 +5,7 @@ using HandlerLog;
 using NVarConfig;
 using System;
 using System.Collections.Generic;
+using System.IO;
 using System.Windows.Forms;
 
 namespace HandlerUI.品种设定.Control
@@ -19,7 +20,7 @@ namespace HandlerUI.品种设定.Control
         public List<string> VarietyNameList { get=> _VarietyNameList; 
             private set 
             { 
-                if (_VarietyNameList != value&& _VarietyNameList.Count>0) 
+                if (_VarietyNameList!=null&& _VarietyNameList != value&& _VarietyNameList.Count>0) 
                 {
                     _VarietyNameList = value;
                     OnVarietyNameChanged(value);
@@ -31,8 +32,14 @@ namespace HandlerUI.品种设定.Control
         public VarietyMaintenanceView()
         {
             InitializeComponent();
-            NLanguage.LanguageHelper.Instance.AddControl(this);
-            _VarietyPath = ConfigsManager._VarietySettingInfoPath;// VarietySettingInfo._VarietySettingInfoPath;
+            NLanguage.LanguageHelper.Instance.AddControl(this); 
+            _VarietyPath = ConfigsManager._VarietySettingInfoPath;
+            // 确保目录存在（不存在则创建）
+            if (!Directory.Exists(_VarietyPath))
+            {
+                Directory.CreateDirectory(_VarietyPath);
+            }
+            
             UpdateAllVarietyName();
         }
 
@@ -74,7 +81,7 @@ namespace HandlerUI.品种设定.Control
                 return;
             }
             if (VarietyNameIsExit(_CurSelVarietyName))
-                Common.DeleteFileByPath(_VarietyPath + _CurSelVarietyName + ConfigsManager._FileType);
+                Common.DeleteFileByPath(Path.Combine(_VarietyPath, _CurSelVarietyName , ConfigsManager._FileType));
         }
 
         /// <summary>
@@ -89,7 +96,7 @@ namespace HandlerUI.品种设定.Control
                 return;
             }
             if (!VarietyNameIsExit(NewVarietyName))
-                Common.CreateEmptyFile(_VarietyPath + NewVarietyName + ConfigsManager._FileType);
+                Common.CreateEmptyFile(Path.Combine(_VarietyPath, NewVarietyName , ConfigsManager._FileType));
             else
                 MessageBox.Show($"配方中已存在名为【{NewVarietyName}】 的配方");
         }
@@ -107,7 +114,7 @@ namespace HandlerUI.品种设定.Control
 
             }
             if (!VarietyNameIsExit(NewVarietyName))
-                Common.CopyFile(_VarietyPath+ _CurSelVarietyName + ConfigsManager._FileType, _VarietyPath + NewVarietyName + ConfigsManager._FileType, true);
+                Common.CopyFile(Path.Combine(_VarietyPath, _CurSelVarietyName , ConfigsManager._FileType), Path.Combine(_VarietyPath, NewVarietyName , ConfigsManager._FileType), true);
             else
                 MessageBox.Show($"配方中已存在名为【{NewVarietyName}】 的配方");
         }
@@ -124,7 +131,7 @@ namespace HandlerUI.品种设定.Control
                 return;
             }
             if (!VarietyNameIsExit(NewVarietyName))
-                Common.RenameFile(_VarietyPath + _CurSelVarietyName + ConfigsManager._FileType, _VarietyPath + NewVarietyName + ConfigsManager._FileType);
+                Common.RenameFile(Path.Combine(_VarietyPath, _CurSelVarietyName , ConfigsManager._FileType), Path.Combine(_VarietyPath, NewVarietyName ,ConfigsManager._FileType));
             else
                 MessageBox.Show($"配方中已存在名为【{NewVarietyName}】 的配方");
         }
