@@ -351,11 +351,14 @@
     <Compile Include="伺服飞拍\FryCCDInfo.cs" />
     <Compile Include="伺服飞拍\FryCCD_ByDriver.cs" />
     <Compile Include="料仓\AutoTray_Module_Auto1仓.cs" />
+    <Compile Include="料仓\AutoTray_Module_Auto2仓.cs" />
+    <Compile Include="料仓\AutoTray_Module_Auto3仓.cs" />
     <Compile Include="料仓\BaseTrayModule.cs" />
     <Compile Include="料仓\INEmptyTray_Module_进空盘仓.cs" />
     <Compile Include="料仓\IO_Input_Sensor.cs" />
     <Compile Include="料仓\LoadingTray_Module_进料仓.cs" />
     <Compile Include="料仓\OutEmptyTray_Module_出空盘仓.cs" />
+    <Compile Include="料仓\TransferTray_搬运料盘X.cs" />
     <Compile Include="料仓\多语言\LoadingTray.Designer.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>

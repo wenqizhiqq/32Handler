@@ -469,10 +469,10 @@
           <palletID Type="Int16" Value="0" />
           <palletIDAddr Type="Int32" Value="-1" />
           <palletIDAddrName Type="String" Value="" />
-          <posXOffset Type="Int32" Value="0" />
+          <posXOffset Type="Double" Value="0" />
           <posXOffsetAddr Type="Int32" Value="14" />
           <posXOffsetAddrName Type="String" Value="上料取料X方向补偿" />
-          <posYOffset Type="Int32" Value="0" />
+          <posYOffset Type="Double" Value="0" />
           <posYOffsetAddr Type="Int32" Value="15" />
           <posYOffsetAddrName Type="String" Value="上料取料Y方向补偿" />
           <noWait Type="Boolean" Value="False" />

@@ -8,3 +8,13 @@ G:\1.东创\3.项目\4.32Handler\32-handler\HandlerLog\obj\Debug\HandlerLog.cspr
 G:\1.东创\3.项目\4.32Handler\32-handler\HandlerLog\obj\Debug\HandlerLog.csproj.Up2Date
 G:\1.东创\3.项目\4.32Handler\32-handler\HandlerLog\obj\Debug\HandlerLog.dll
 G:\1.东创\3.项目\4.32Handler\32-handler\HandlerLog\obj\Debug\HandlerLog.pdb
+E:\code\三温\0907\32-handler\bin\AnyCPU\HandlerLog4net.config
+E:\code\三温\0907\32-handler\bin\AnyCPU\HandlerLog.dll
+E:\code\三温\0907\32-handler\bin\AnyCPU\HandlerLog.pdb
+E:\code\三温\0907\32-handler\HandlerLog\obj\Debug\HandlerLog.csproj.AssemblyReference.cache
+E:\code\三温\0907\32-handler\HandlerLog\obj\Debug\HandlerLog.Properties.Resources.resources
+E:\code\三温\0907\32-handler\HandlerLog\obj\Debug\HandlerLog.csproj.GenerateResource.cache
+E:\code\三温\0907\32-handler\HandlerLog\obj\Debug\HandlerLog.csproj.CoreCompileInputs.cache
+E:\code\三温\0907\32-handler\HandlerLog\obj\Debug\HandlerLog.csproj.CopyComplete
+E:\code\三温\0907\32-handler\HandlerLog\obj\Debug\HandlerLog.dll
+E:\code\三温\0907\32-handler\HandlerLog\obj\Debug\HandlerLog.pdb

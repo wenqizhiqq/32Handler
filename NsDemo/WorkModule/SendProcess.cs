@@ -99,7 +99,16 @@ namespace NsDemo.WorkModule
                 _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID));
                 return 0;
             };
-
+            _CodeFunctionMap["消息 搬运模组在上料区上锁"] = (NotifyInfo info) =>
+            {
+                if (0 == CoreWork.Instance.LoadAreaLock(0))
+                {
+                    _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 1)); //成功
+                    return 0;
+                }
+                _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID));
+                return 0;
+            };
 
             //使用者：
             _CodeFunctionMap["消息 前压头在干涉区上锁"] = (NotifyInfo info) =>
@@ -2672,6 +2681,13 @@ namespace NsDemo.WorkModule
                 }
                 return 0;
             };
+
+
+
+    
+
+
+
             _CodeFunctionMap["消息 进空盘仓料仓检测逻辑"] = (NotifyInfo info) =>
             {
                 return INEmptyTray_Module_进空盘仓.Instance.Runfun(info);
@@ -2726,7 +2742,94 @@ namespace NsDemo.WorkModule
                 return 0;
             };
 
+            _CodeFunctionMap["消息 Auto2盘仓料仓检测逻辑"] = (NotifyInfo info) =>
+            {
+                return AutoTray_Module_Auto2仓.Instance.Runfun(info);
+            };
+            _CodeFunctionMap["消息 设置Auto2盘仓初始化完成"] = (NotifyInfo info) =>
+            {
+                AutoTray_Module_Auto2仓.Instance.SetAxisHomeFinish();
+                return 0;
+            };
+            _CodeFunctionMap["消息 设置Auto2盘仓流水线速度-"] = (NotifyInfo info) =>
+            {
+                string[] array = info.Name.Split('-');
+                if (array[1] == "高速")
+                {
+                    AutoTray_Module_Auto2仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.High);
+                }
+                if (array[1] == "中速")
+                {
+                    AutoTray_Module_Auto2仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Medium);
+                }
+                if (array[1] == "低速")
+                {
+                    AutoTray_Module_Auto2仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Low);
+                }
+                return 0;
+            };
 
+            _CodeFunctionMap["消息 Auto3盘仓料仓检测逻辑"] = (NotifyInfo info) =>
+            {
+                return AutoTray_Module_Auto3仓.Instance.Runfun(info);
+            };
+            _CodeFunctionMap["消息 设置Auto3盘仓初始化完成"] = (NotifyInfo info) =>
+            {
+                AutoTray_Module_Auto3仓.Instance.SetAxisHomeFinish();
+                return 0;
+            };
+            _CodeFunctionMap["消息 设置Auto3盘仓流水线速度-"] = (NotifyInfo info) =>
+            {
+                string[] array = info.Name.Split('-');
+                if (array[1] == "高速")
+                {
+                    AutoTray_Module_Auto3仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.High);
+                }
+                if (array[1] == "中速")
+                {
+                    AutoTray_Module_Auto3仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Medium);
+                }
+                if (array[1] == "低速")
+                {
+                    AutoTray_Module_Auto3仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Low);
+                }
+                return 0;
+            };
+
+            _CodeFunctionMap["消息 搬运料盘X检测逻辑"] = (NotifyInfo info) =>
+            {
+                TransferTray_搬运料盘X.Instance.Runfun(info);
+                return 0;
+            };
+            _CodeFunctionMap["消息 设置搬运料盘X初始化完成"] = (NotifyInfo info) =>
+            {
+                TransferTray_搬运料盘X.Instance.SetAxisHomeFinish();
+                return 0;
+            };
+
+
+
+
+            //料盘搬运X 
+            _CodeFunctionMap["消息 搬运X设置料盘去向-"] = (NotifyInfo info) =>
+            {
+                string[] array = info.Name.Split('-');
+                TransferTray_搬运料盘X.Instance.SetTray_NextPosition(array[1]);
+                return 0;
+            };
+            _CodeFunctionMap["消息 搬运X等待模组回复取盘完成-"] = (NotifyInfo info) =>
+            {
+                string[] array = info.Name.Split('-');
+                TransferTray_搬运料盘X.Instance.WaitForPickUp_Response_FromTrayModule(array[1]);
+                return 0;
+            };
+           
+            _CodeFunctionMap["消息 搬运X等待模组回复放盘完成-"] = (NotifyInfo info) =>
+            {
+                string[] array = info.Name.Split('-');
+                TransferTray_搬运料盘X.Instance.WaitForPickDown_Response_FromTrayModule(array[1]);
+                return 0;
+            };
             #endregion
         }
 
