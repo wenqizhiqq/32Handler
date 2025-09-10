@@ -15,7 +15,10 @@ namespace EW.Hanlder.Common.Configs
         public static ConfigsManager Instance => _instance.Value;
 
         public ConfigsManager()
-        {
+        {   
+
+
+
             //var _FilePath = IniConfigHelper.Instance.ReadValue(ConfigsManager._LogSavePath, ConfigsManager._Parameter_Section, ConfigsManager._Parameter_Key);
             //if (string.IsNullOrWhiteSpace(_FilePath))
             //{
