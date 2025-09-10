@@ -17,6 +17,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EW.Hanlder.Common", "EW.Han
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ew.Data", "Ew.Data\Ew.Data.csproj", "{EF346ECA-600F-412F-8C21-468CD3ADD704}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ew.Communication", "Ew.Communication\Ew.Communication.csproj", "{D3D1051F-C7D0-4A36-B1CC-2503B5AD604C}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -111,6 +113,18 @@ Global
 		{EF346ECA-600F-412F-8C21-468CD3ADD704}.Release|x64.Build.0 = Release|Any CPU
 		{EF346ECA-600F-412F-8C21-468CD3ADD704}.Release|x86.ActiveCfg = Release|Any CPU
 		{EF346ECA-600F-412F-8C21-468CD3ADD704}.Release|x86.Build.0 = Release|Any CPU
+		{D3D1051F-C7D0-4A36-B1CC-2503B5AD604C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D3D1051F-C7D0-4A36-B1CC-2503B5AD604C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D3D1051F-C7D0-4A36-B1CC-2503B5AD604C}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{D3D1051F-C7D0-4A36-B1CC-2503B5AD604C}.Debug|x64.Build.0 = Debug|Any CPU
+		{D3D1051F-C7D0-4A36-B1CC-2503B5AD604C}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{D3D1051F-C7D0-4A36-B1CC-2503B5AD604C}.Debug|x86.Build.0 = Debug|Any CPU
+		{D3D1051F-C7D0-4A36-B1CC-2503B5AD604C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D3D1051F-C7D0-4A36-B1CC-2503B5AD604C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D3D1051F-C7D0-4A36-B1CC-2503B5AD604C}.Release|x64.ActiveCfg = Release|Any CPU
+		{D3D1051F-C7D0-4A36-B1CC-2503B5AD604C}.Release|x64.Build.0 = Release|Any CPU
+		{D3D1051F-C7D0-4A36-B1CC-2503B5AD604C}.Release|x86.ActiveCfg = Release|Any CPU
+		{D3D1051F-C7D0-4A36-B1CC-2503B5AD604C}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
