@@ -5,21 +5,25 @@ using HandlerLog;
 using NVarConfig;
 using System;
 using System.Collections.Generic;
+using System.IO;
 using System.Windows.Forms;
+using System.Windows.Forms.VisualStyles;
 
 namespace HandlerUI.品种设定.Control
 {
     public partial class VarietyMaintenanceView : UserControl, NLanguage.ILangChanged
     {
         public event Action<List<string>> VarietyNameChanged;
-        public string _VarietyPath { get; set; }//= AppDomain.CurrentDomain.BaseDirectory + "UIInfo\\Variety\\";// "C:\\Users\\Administrator\\Desktop\\新建文件夹\\";
+        //public string _VarietyPath { get; set; }//= AppDomain.CurrentDomain.BaseDirectory + "UIInfo\\Variety\\";// "C:\\Users\\Administrator\\Desktop\\新建文件夹\\";
         public string _CurSelVarietyName { get; set; } = "";
-       
+
         public List<string> _VarietyNameList;
-        public List<string> VarietyNameList { get=> _VarietyNameList; 
-            private set 
-            { 
-                if (_VarietyNameList != value&& _VarietyNameList.Count>0) 
+        public List<string> VarietyNameList
+        {
+            get => _VarietyNameList;
+            private set
+            {
+                if ( _VarietyNameList != value && value != null)
                 {
                     _VarietyNameList = value;
                     OnVarietyNameChanged(value);
@@ -32,7 +36,13 @@ namespace HandlerUI.品种设定.Control
         {
             InitializeComponent();
             NLanguage.LanguageHelper.Instance.AddControl(this);
-            _VarietyPath = ConfigsManager._VarietySettingInfoPath;// VarietySettingInfo._VarietySettingInfoPath;
+            //_VarietyPath = ConfigsManager._VarietySettingInfoPath;
+            // 确保目录存在（不存在则创建）
+            if (!Directory.Exists(ConfigsManager._VarietySettingInfoPath))
+            {
+                Directory.CreateDirectory(ConfigsManager._VarietySettingInfoPath);
+            }
+
             UpdateAllVarietyName();
         }
 
@@ -42,17 +52,17 @@ namespace HandlerUI.品种设定.Control
         }
 
         private void OnVarietyNameChanged(List<string> NameList)
-        { 
+        {
             VarietyNameChanged?.Invoke(VarietyNameList);
         }
 
-       /// <summary>
-       /// 更新所有配方名字
-       /// </summary>
+        /// <summary>
+        /// 更新所有配方名字
+        /// </summary>
         public void UpdateAllVarietyName()
         {
             listBox_VarietyNameList.Items.Clear();
-            VarietyNameList = Common.GetAllFileNamesByPath(_VarietyPath);
+            VarietyNameList = Common.GetAllFileNamesByPath(ConfigsManager._VarietySettingInfoPath);
             if (VarietyNameList != null)
             {
                 foreach (string VarietyName in VarietyNameList)
@@ -61,6 +71,7 @@ namespace HandlerUI.品种设定.Control
                 }
             }
             listBox_VarietyNameList.Text = VarietySettingInfo._CurVarietySettingInfoName.Split('.')[0];
+            this.Refresh();
         }
 
         /// <summary>
@@ -68,13 +79,18 @@ namespace HandlerUI.品种设定.Control
         /// </summary>
         private void DeleteVariety()
         {
-            if ("" == _CurSelVarietyName )
+            if ("" == _CurSelVarietyName)
             {
                 MessageBox.Show("请选择配方");
                 return;
             }
             if (VarietyNameIsExit(_CurSelVarietyName))
-                Common.DeleteFileByPath(_VarietyPath + _CurSelVarietyName + ConfigsManager._FileType);
+            {
+                string fileName = Path.ChangeExtension(_CurSelVarietyName, Path.GetExtension(ConfigsManager._FileType));
+                string fullPath = Path.Combine(ConfigsManager._VarietySettingInfoPath, fileName);
+                Common.DeleteFileByPath(fullPath);
+            }
+            //Common.DeleteFileByPath(Path.Combine(ConfigsManager._VarietySettingInfoPath, _CurSelVarietyName, ConfigsManager._FileType));
         }
 
         /// <summary>
@@ -89,9 +105,16 @@ namespace HandlerUI.品种设定.Control
                 return;
             }
             if (!VarietyNameIsExit(NewVarietyName))
-                Common.CreateEmptyFile(_VarietyPath + NewVarietyName + ConfigsManager._FileType);
+            {
+                string fileName = Path.ChangeExtension(NewVarietyName, Path.GetExtension(ConfigsManager._FileType));
+                string fullPath = Path.Combine(ConfigsManager._VarietySettingInfoPath, fileName);
+
+                Common.CreateEmptyFile(fullPath);
+            }
             else
+            {
                 MessageBox.Show($"配方中已存在名为【{NewVarietyName}】 的配方");
+            }
         }
 
         /// <summary>
@@ -107,9 +130,20 @@ namespace HandlerUI.品种设定.Control
 
             }
             if (!VarietyNameIsExit(NewVarietyName))
-                Common.CopyFile(_VarietyPath+ _CurSelVarietyName + ConfigsManager._FileType, _VarietyPath + NewVarietyName + ConfigsManager._FileType, true);
+            {
+                string fileName = Path.ChangeExtension(_CurSelVarietyName, Path.GetExtension(ConfigsManager._FileType));
+                string fullPath = Path.Combine(ConfigsManager._VarietySettingInfoPath, fileName);
+
+                string fileName1 = Path.ChangeExtension(NewVarietyName, Path.GetExtension(ConfigsManager._FileType));
+                string fullPath1 = Path.Combine(ConfigsManager._VarietySettingInfoPath, fileName);
+                //Common.DeleteFileByPath(fullPath);
+                Common.CopyFile(fullPath, fullPath1, true);
+            }
+            //Common.CopyFile(Path.Combine(ConfigsManager._VarietySettingInfoPath, _CurSelVarietyName, ConfigsManager._FileType), Path.Combine(ConfigsManager._VarietySettingInfoPath, NewVarietyName, ConfigsManager._FileType), true);
             else
+            {
                 MessageBox.Show($"配方中已存在名为【{NewVarietyName}】 的配方");
+            }
         }
 
         /// <summary>
@@ -124,9 +158,19 @@ namespace HandlerUI.品种设定.Control
                 return;
             }
             if (!VarietyNameIsExit(NewVarietyName))
-                Common.RenameFile(_VarietyPath + _CurSelVarietyName + ConfigsManager._FileType, _VarietyPath + NewVarietyName + ConfigsManager._FileType);
+            {
+                string fileName = Path.ChangeExtension(_CurSelVarietyName, Path.GetExtension(ConfigsManager._FileType));
+                string fullPath = Path.Combine(ConfigsManager._VarietySettingInfoPath, fileName);
+
+                string fileName1 = Path.ChangeExtension(NewVarietyName, Path.GetExtension(ConfigsManager._FileType));
+                string fullPath1 = Path.Combine(ConfigsManager._VarietySettingInfoPath, fileName);
+                Common.RenameFile(fullPath, fullPath1);
+            }
+            //Common.RenameFile(Path.Combine(ConfigsManager._VarietySettingInfoPath, _CurSelVarietyName, ConfigsManager._FileType), Path.Combine(ConfigsManager._VarietySettingInfoPath, NewVarietyName, ConfigsManager._FileType));
             else
+            {
                 MessageBox.Show($"配方中已存在名为【{NewVarietyName}】 的配方");
+            }
         }
 
         private void listBox_VarietyNameList_SelectedIndexChanged(object sender, EventArgs e)
@@ -145,7 +189,7 @@ namespace HandlerUI.品种设定.Control
         private bool VarietyNameIsExit(string name)
         {
             if ("" == name) return false;
-            VarietyNameList = Common.GetAllFileNamesByPath(_VarietyPath);
+            VarietyNameList = Common.GetAllFileNamesByPath(ConfigsManager._VarietySettingInfoPath);
             if (VarietyNameList != null)
             {
                 foreach (string Name in VarietyNameList)

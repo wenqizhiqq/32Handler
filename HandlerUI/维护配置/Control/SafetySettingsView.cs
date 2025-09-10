@@ -1,4 +1,6 @@
 ﻿using EW.Hanlder.Common.Commons;
+using EW.Hanlder.Common.Configs;
+using EW.Hanlder.Common.EventHands;
 using HandlerData.FileOperation;
 using HandlerData.UIData;
 using HandlerLog;
@@ -15,8 +17,45 @@ namespace HandlerUI.维护配置.Control
         {
             InitializeComponent();
             NLanguage.LanguageHelper.Instance.AddControl(this);
-            //InitData();
+            InitData();
+            LoadInfo();
+            button_check_dir.Click += Button_check_dir_Click;
         }
+
+        private void Button_check_dir_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                System.Windows.Forms.FolderBrowserDialog folderBrowserDialog1 = new System.Windows.Forms.FolderBrowserDialog();
+
+                if (folderBrowserDialog1.ShowDialog() == DialogResult.OK)
+                {
+                    string str_path = folderBrowserDialog1.SelectedPath;
+                    this.txt_log_path.Text = str_path;
+                   // ConfigsManager._FilePath = str_path;
+                    //EventHandHelper.Instance.SetFilePath(str_path);
+                    IniConfigHelper.Instance.WriteValue(ConfigsManager._LogSavePath, ConfigsManager._Parameter_Section, ConfigsManager._Parameter_Key, str_path);
+                }
+            }
+            catch (Exception ex)
+            {
+
+            }
+        }
+
+        public void LoadInfo()
+        {
+            try
+            {
+                var logFile = IniConfigHelper.Instance.ReadValue(ConfigsManager._LogSavePath, ConfigsManager._Parameter_Section, ConfigsManager._Parameter_Key);
+                txt_log_path.Text = logFile;
+                //EventHandHelper.Instance.SetFilePath(logFile);
+            }
+            catch (Exception ex)
+            { }
+        }
+
+
         public void SetLanguage(string lang)
         {
             NLanguage.LanguageHelper.Instance.SetContainerControlLanguage(System.Reflection.Assembly.GetExecutingAssembly(), "Language.维护配置", this);

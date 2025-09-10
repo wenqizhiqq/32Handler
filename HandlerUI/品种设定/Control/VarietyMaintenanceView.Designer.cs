@@ -42,10 +42,9 @@
             // 
             this.listBox_VarietyNameList.BackColor = System.Drawing.SystemColors.Menu;
             this.listBox_VarietyNameList.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.listBox_VarietyNameList.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawFixed;
             this.listBox_VarietyNameList.Font = new System.Drawing.Font("宋体", 13F);
             this.listBox_VarietyNameList.FormattingEnabled = true;
-            this.listBox_VarietyNameList.ItemHeight = 20;
+            this.listBox_VarietyNameList.ItemHeight = 17;
             this.listBox_VarietyNameList.Items.AddRange(new object[] {
             "dnan jkn",
             "fkasfkm",
