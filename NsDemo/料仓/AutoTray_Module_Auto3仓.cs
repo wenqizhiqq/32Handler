@@ -5,6 +5,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
+using System.Threading;
 using System.Threading.Tasks;
 
 namespace NsDemo.料仓
@@ -13,6 +14,26 @@ namespace NsDemo.料仓
     {
 
         #region===========对外参数============
+        /// <summary>
+        /// 敲击料盘
+        /// </summary>
+        public void KnockTheTray()
+        {
+            if (isKnockTray)
+            {
+                return;
+            }
+            int num = PlateTapCount;
+            int msTime = PlateTapTime;
+            while (num > 0)
+            {
+                m_motion.WriteIO("Auto3料仓敲击", 1);
+                Thread.Sleep(msTime);
+                m_motion.WriteIO("Auto3料仓敲击", 0);
+                num--;
+            }
+            isKnockTray = true;
+        }
         /// <summary>
         /// 设置强行下盘,通过这个参数实现强行让当前料盘下盘
         /// </summary>
@@ -74,9 +95,27 @@ namespace NsDemo.料仓
             int sensor_分盘气缸4_负 = IO_Input_Sensor_分盘气缸4_负.ReadIO();
             int sensor_满仓感应 = IO_Input_Sensor_满料感应.ReadIO();
 
+            if (sensor_检测5 == 0)
+            {//下次满足sensor_检测5 == 1，需要敲盘
+                isKnockTray = false;
+            }
 
-
-            if (sensor_满仓感应 == 1)
+            if (sensor_检测3 == 0 &&
+                sensor_检测4 == 0 &&
+                sensor_检测5 == 0 )
+            {
+                isNewTrayNextCome = true;
+            }
+            if (
+                sensor_检测3 == 1 &&
+                sensor_检测4 == 1 &&
+                sensor_检测5 == 1 &&
+                isNewTrayNextCome)
+            {
+                isNewTrayNextCome = false;
+                _procunit.PJumpStep(info.ProcID, (short)13, (short)0);
+            }
+            else if (sensor_满仓感应 == 1)
             {//料盘仓满
                 DateTime curTime = DateTime.Now;
                 TimeSpan span = curTime - LastTip_FullBinAlarm;
@@ -349,6 +388,8 @@ namespace NsDemo.料仓
         private static readonly Lazy<AutoTray_Module_Auto3仓> _instance =
         new Lazy<AutoTray_Module_Auto3仓>(() => new AutoTray_Module_Auto3仓());
         public static AutoTray_Module_Auto3仓 Instance => _instance.Value;
+        private bool isKnockTray = false;
+        private bool isNewTrayNextCome = false;//是否是新料盘
         private IO_Input_Sensor IO_Input_Sensor_料盘检测5_触发 = new IO_Input_Sensor("Auto3仓料盘检测5", 2);//设置触发2次高电平才有效
         private IO_Input_Sensor IO_Input_Sensor_料盘检测4_触发 = new IO_Input_Sensor("Auto3仓料盘检测4", 2);
         private IO_Input_Sensor IO_Input_Sensor_料盘检测3_触发 = new IO_Input_Sensor("Auto3仓料盘检测3", 2);

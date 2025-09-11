@@ -667,7 +667,7 @@
         </Index3>
         <Index4 Type="NProcUnit.N4Offset, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <stationID Type="Int16" Value="23" />
-          <stationIDAddr Type="Int32" Value="2" />
+          <stationIDAddr Type="Int32" Value="0" />
           <stationName Type="String" Value="后检测工站" />
           <stationAddrName Type="String" Value="检测模组列数" />
           <pointIndex Type="Int32" Value="-1" />

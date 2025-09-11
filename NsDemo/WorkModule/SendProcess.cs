@@ -1721,19 +1721,19 @@ namespace NsDemo.WorkModule
             };
 
             //使用者：26-2
-            _CodeFunctionMap["消息  重置OK盘物料状态"] = (NotifyInfo info) =>
+            _CodeFunctionMap["消息  重置Auto1盘物料状态"] = (NotifyInfo info) =>
             {
                 TrayManager.GetInstance().m_Auto1ULoadTray.SetTryAllMaterialStatus(false);
                 return 0;
             };
             //使用者：26-3
-            _CodeFunctionMap["消息  重置NG1盘物料状态"] = (NotifyInfo info) =>
+            _CodeFunctionMap["消息  重置Auto2盘物料状态"] = (NotifyInfo info) =>
             {
                 TrayManager.GetInstance().m_Auto2ULoadTray.SetTryAllMaterialStatus(false);
                 return 0;
             };
             //使用者：26-4
-            _CodeFunctionMap["消息  重置NG2盘物料状态"] = (NotifyInfo info) =>
+            _CodeFunctionMap["消息  重置Auto3盘物料状态"] = (NotifyInfo info) =>
             {
                 TrayManager.GetInstance().m_Auto3ULoadTray.SetTryAllMaterialStatus(false);
                 return 0;
@@ -2626,7 +2626,7 @@ namespace NsDemo.WorkModule
 
 
 
-            #region =======料仓=======
+            #region =======料仓==搬运料盘X=====
 
             _CodeFunctionMap["消息 进料仓料仓检测逻辑"] = (NotifyInfo info) =>
             {
@@ -2654,6 +2654,13 @@ namespace NsDemo.WorkModule
                 }
                 return 0;
             };
+            _CodeFunctionMap["消息 进料仓敲击料盘"] = (NotifyInfo info) =>
+            {         
+                LoadingTray_Module_进料仓.Instance.KnockTheTray();              
+                return 0;
+            };
+
+
 
             _CodeFunctionMap["消息 出空盘仓料仓检测逻辑"] = (NotifyInfo info) =>
             {
@@ -2684,7 +2691,7 @@ namespace NsDemo.WorkModule
 
 
 
-    
+
 
 
 
@@ -2741,6 +2748,11 @@ namespace NsDemo.WorkModule
                 }
                 return 0;
             };
+            _CodeFunctionMap["消息 Auto1盘仓敲击料盘"] = (NotifyInfo info) =>
+            {
+                AutoTray_Module_Auto1仓.Instance.KnockTheTray();
+                return 0;
+            };
 
             _CodeFunctionMap["消息 Auto2盘仓料仓检测逻辑"] = (NotifyInfo info) =>
             {
@@ -2766,6 +2778,11 @@ namespace NsDemo.WorkModule
                 {
                     AutoTray_Module_Auto2仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Low);
                 }
+                return 0;
+            };
+            _CodeFunctionMap["消息 Auto2盘仓敲击料盘"] = (NotifyInfo info) =>
+            {
+                AutoTray_Module_Auto2仓.Instance.KnockTheTray();
                 return 0;
             };
 
@@ -2795,6 +2812,11 @@ namespace NsDemo.WorkModule
                 }
                 return 0;
             };
+            _CodeFunctionMap["消息 Auto3盘仓敲击料盘"] = (NotifyInfo info) =>
+            {
+                AutoTray_Module_Auto3仓.Instance.KnockTheTray();
+                return 0;
+            };
 
             _CodeFunctionMap["消息 搬运料盘X检测逻辑"] = (NotifyInfo info) =>
             {
@@ -2811,10 +2833,35 @@ namespace NsDemo.WorkModule
 
 
             //料盘搬运X 
+            _CodeFunctionMap["消息 搬运X-判断上料XY位置是否安全"] = (NotifyInfo info) =>
+            {
+                if(TransferTray_搬运料盘X.Instance.isStation_上料XY在上料区() == true )
+                {
+                    Thread.Sleep(50);
+                    _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID));
+                }
+                _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 1));
+                return 0;
+            };
+            _CodeFunctionMap["消息 搬运X-判断下料XY位置是否安全"] = (NotifyInfo info) =>
+            {
+                if (TransferTray_搬运料盘X.Instance.isStation_下料XY在下料区() == true)
+                {
+                    Thread.Sleep(50);
+                    _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID));
+                }
+                _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 1));
+                return 0;
+            };
             _CodeFunctionMap["消息 搬运X设置料盘去向-"] = (NotifyInfo info) =>
             {
                 string[] array = info.Name.Split('-');
                 TransferTray_搬运料盘X.Instance.SetTray_NextPosition(array[1]);
+                return 0;
+            };
+            _CodeFunctionMap["消息 搬运X取进空盘仓料盘后设置料盘去向"] = (NotifyInfo info) =>
+            {                 
+                TransferTray_搬运料盘X.Instance.SetTray_NextPosition_AfterTakenINEmptyTray();
                 return 0;
             };
             _CodeFunctionMap["消息 搬运X等待模组回复取盘完成-"] = (NotifyInfo info) =>
@@ -2823,13 +2870,23 @@ namespace NsDemo.WorkModule
                 TransferTray_搬运料盘X.Instance.WaitForPickUp_Response_FromTrayModule(array[1]);
                 return 0;
             };
-           
             _CodeFunctionMap["消息 搬运X等待模组回复放盘完成-"] = (NotifyInfo info) =>
             {
                 string[] array = info.Name.Split('-');
                 TransferTray_搬运料盘X.Instance.WaitForPickDown_Response_FromTrayModule(array[1]);
                 return 0;
             };
+            _CodeFunctionMap["消息 搬运X抓盘确认时间"] = (NotifyInfo info) =>
+            {       
+                TransferTray_搬运料盘X.Instance.VacuumCheckTime_Check();
+                return 0;
+            };
+            _CodeFunctionMap["消息 搬运X放盘确认时间"] = (NotifyInfo info) =>
+            {
+                TransferTray_搬运料盘X.Instance.VacuumReleaseTime_Check();
+                return 0;
+            };
+ 
             #endregion
         }
 

@@ -8,6 +8,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
+using System.Threading;
 using System.Threading.Tasks;
 
 namespace NsDemo.料仓
@@ -28,8 +29,6 @@ namespace NsDemo.料仓
         {
             get { return _isAskForMoveTray; }
         }
-
-
         /// <summary>
         /// 设置强行下盘,通过这个参数实现强行让当前料盘下盘  进料仓在退料模式时使用
         /// </summary>
@@ -40,8 +39,26 @@ namespace NsDemo.料仓
                 isSendTrayToMaterialBin = isTrue;
             }
         }
-
-
+        /// <summary>
+        /// 敲击料盘
+        /// </summary>
+        public void KnockTheTray()
+        {
+            if (isKnockTray)
+            {
+                return;
+            }
+            int num = PlateTapCount;
+            int msTime =  PlateTapTime;
+            while (num > 0)
+            {
+                m_motion.WriteIO("进料仓敲击", 1);
+                Thread.Sleep(msTime);
+                m_motion.WriteIO("进料仓敲击", 0);
+                num--;
+            }
+            isKnockTray = true;
+        }
 
         /// <summary>
         /// 返回当前下盘标记状态
@@ -70,16 +87,16 @@ namespace NsDemo.料仓
                 _procunit.PJumpStep(info.ProcID, (short)1, (short)0);//空
                 return 0;
             }
-            int sensor_检测5 = IO_Input_Sensor_料盘检测5_触发.ReadIO();
-            int sensor_检测4 = IO_Input_Sensor_料盘检测4_触发.ReadIO();
-            int sensor_检测3 = IO_Input_Sensor_料盘检测3_触发.ReadIO();
-            int sensor_检测2 = IO_Input_Sensor_料盘检测2_触发.ReadIO();
-            int sensor_检测1 = IO_Input_Sensor_料盘检测1_触发.ReadIO();
+            int sensor_检测5 = IO_Input_Sensor_料盘检测5_触发.ReadIO(TrayExistCheckTime);
+            int sensor_检测4 = IO_Input_Sensor_料盘检测4_触发.ReadIO(TrayExistCheckTime);
+            int sensor_检测3 = IO_Input_Sensor_料盘检测3_触发.ReadIO(TrayExistCheckTime);
+            int sensor_检测2 = IO_Input_Sensor_料盘检测2_触发.ReadIO(TrayExistCheckTime);
+            int sensor_检测1 = IO_Input_Sensor_料盘检测1_触发.ReadIO(TrayExistCheckTime);
 
-            int sensor_感应2 = IO_Input_Sensor_料盘感应2_触发.ReadIO();
-            int sensor_感应1 = IO_Input_Sensor_料盘感应1_触发.ReadIO();
+            int sensor_感应2 = IO_Input_Sensor_料盘感应2_触发.ReadIO(TrayExistCheckTime);
+            int sensor_感应1 = IO_Input_Sensor_料盘感应1_触发.ReadIO(TrayExistCheckTime);
 
-            int sensor_料盘有无 = IO_Input_Sensor_料盘有无检测_触发.ReadIO();
+            int sensor_料盘有无 = IO_Input_Sensor_料盘有无检测_触发.ReadIO(TrayExistCheckTime);
 
             int sensor_进料仓气缸1_正 = IO_Input_Sensor_进料仓气缸1_正.ReadIO();
             int sensor_进料仓气缸2_正 = IO_Input_Sensor_进料仓气缸2_正.ReadIO();
@@ -90,6 +107,7 @@ namespace NsDemo.料仓
             int sensor_进料仓气缸2_负 = IO_Input_Sensor_进料仓气缸2_负.ReadIO();
             int sensor_进料仓气缸3_负 = IO_Input_Sensor_进料仓气缸3_负.ReadIO();
             int sensor_进料仓气缸4_负 = IO_Input_Sensor_进料仓气缸4_负.ReadIO();
+
             if (sensor_检测1 == 0)
             {//空仓报警
                 DateTime curTime = DateTime.Now;
@@ -110,7 +128,10 @@ namespace NsDemo.料仓
                     LastTip_preEmptyBinAlarm = DateTime.Now;
                 }
             }
-
+            if (sensor_检测5 == 0)
+            {//下次满足sensor_检测5 == 1，需要敲盘
+                isKnockTray = false;
+            }
             if (
                 sensor_检测3 == 0 &&
                 sensor_检测4 == 0 &&
@@ -120,11 +141,11 @@ namespace NsDemo.料仓
                 sensor_料盘有无 == 0
                 )
             {//流道无料盘
-                if(GetLiquidationFlag()==true)
+                if (GetLiquidationFlag() == true)
                 {
                     SetLiquidationFlag(false);
                 }
-                if(_isAskForMoveTray==true)
+                if (_isAskForMoveTray == true)
                 {
                     _isAskForMoveTray = false;
                 }
@@ -141,7 +162,9 @@ namespace NsDemo.料仓
                 TrayManager.GetInstance().m_LoadTray.GetMaterialsCount() > 0
                 )
             {//检测3 4 5 触发   有料
+
                 _procunit.PJumpStep(info.ProcID, (short)3, (short)0);
+              
                 return 0;
             }
             else if (
@@ -337,7 +360,7 @@ namespace NsDemo.料仓
 
 
         private bool isSendTrayToMaterialBin = false;
-
+        private bool isKnockTray = false;
         /// <summary>
         /// 进料仓Z轴是否在初始位
         /// </summary>
