@@ -1,2 +1,2 @@
 [note]
-curPointFile=下料前排吸嘴工站
+curPointFile=ULoadNozzle_Front

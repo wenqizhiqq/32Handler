@@ -1,5 +1,4 @@
-﻿using EW.Hanlder.Common.Commons;
-using NMotionCtrl;
+﻿using NMotionCtrl;
 using System;
 using System.Collections.Generic;
 using System.Drawing;
@@ -108,7 +107,7 @@ namespace HandlerUI.诊断.Control
         private void InitTrayRadioBtn(string[] trayNames)
         {
             ushort count = 0;
-            foreach (var ctrl in groupBox_TrayCheck.Controls)
+            foreach (var ctrl in flowLayoutPanel_Tray.Controls)
             {
                 if (ctrl is RadioButton radioBtn && radioBtn.Tag.ToString() != "Empty") 
                 {
@@ -223,7 +222,7 @@ namespace HandlerUI.诊断.Control
         /// <returns></returns>
         private string GetTrayRadioBtnCheckedText()
         {
-            RadioButton radioButton = GetCheckRadioBtn(groupBox_TrayCheck);
+            RadioButton radioButton = GetCheckRadioBtn(flowLayoutPanel_Tray);
             return radioButton.Tag.ToString();
         }
         /// <summary>
@@ -241,11 +240,6 @@ namespace HandlerUI.诊断.Control
                 }
             }
             return null;
-        }
-
-        private void textBox2_KeyPress(object sender, KeyPressEventArgs e)
-        {
-            TextBoxKeyPressHelper.Instance.TextBox_NumberKeyPress(sender, e);
         }
     }
 

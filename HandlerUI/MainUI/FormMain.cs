@@ -36,16 +36,16 @@ namespace HandlerUI
 		{
 			FormStart formStart = new FormStart();
 			new Thread(()=> formStart.ShowDialog()) { IsBackground = true }.Start();
-			NMain = new NervousSystem.NSMain();
+            NMain = new NervousSystem.NSMain();
 			NMain.Init(formStart);
 			InitializeComponent();
 			InitEvent();
 			Init();
 			InitObject(formStart);
-			TrayManager.GetInstance().InitMaterials();
-			TopMost = true;
+            TrayManager.GetInstance().InitMaterials();
+            TopMost = true;
 			formStart.CloseWin();
-		}
+        }
 
 		private void MainView_Load(object sender, EventArgs e)
 		{
@@ -507,10 +507,7 @@ namespace HandlerUI
                 case "bin设定":  { BinSetting.Instance.Show(); } break;
 				case "bin良率卡控": { BinYieldCardControl.Instance.Show(); } break;
 				case "清洁盘":   { TestClean.Instance.Show(); } break;
-				case "速度":  { SpeedSettingsForm.Instance.Show(); }
-                    break;
-                //
-                //单元设定
+				//单元设定
                 case "上下料臂": { LoadULoadArm.Instance.Show(); } break;
                 case "小车":	 { CarryCar.Instance.Show(); } break;
                 case "单元设定_测试臂": { TestArmSet.Instance.Show(); } break;
@@ -518,22 +515,19 @@ namespace HandlerUI
                 case "进出盘":   { InOutTray.Instance.Show(); } break;
 				//维护配置
                 case "安全设定": { SafetySettings.Instance.Show(); } break;
-                case "温度偏移": { TempParam.Instance.Show();  } break;
+                case "温度偏移": {   } break;
                 case "接触力校准": { ContactForceCalib.Instance.Show();  } break;
 				//状态显示
-				case "时间统计":
-                    { HourStatisticsForm.Instance.Show(); }
-                    break;
                 case "进料区域": { LoadRegion.Instance.Show(); } break;
                 case "检测区域": { TestRegion.Instance.Show(); } break;
                 case "下料区域": { ULoadRegion.Instance.Show(); } break;
-                case "批次数据统计": { CounterForm.Instance.Show(); } break;
-                case "测试工位统计_Site": { TestingWorkstationStatistics.Instance.Show(); } break;
-                case "测试工位统计_Bin": { TestCategoryTotal.Instance.Show(); } break;
-                case "结果历史": { TesterDataForm.Instance.Show(); } break;
+                case "批次数据统计": {	} break;
+                case "测试工位统计_Site": {	} break;
+                case "测试工位统计_Bin": {	} break;
+                case "结果历史": {	} break;
                 case "温度检测": {	} break;
-                case "料盘分类": { TrayCategoryForm.Instance.Show(); } break;
-                case "报警统计": { NewJamData_Form.Instance.Show(); } break;
+                case "料盘分类": {	} break;
+                case "报警统计": {	} break;
             }
 			HLog.Instance.WriteLogUI($"  点击了主界面 {item.Name} 界面显示按钮");
         }

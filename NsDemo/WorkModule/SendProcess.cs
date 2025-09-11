@@ -16,12 +16,6 @@ using HandlerData.UIData;
 using HandlerData.Materials;
 using HandlerData.UPHData;
 using System.Linq;
-using NsDemo.料仓;
-using NInterface;
-using System.ComponentModel;
-using System.Resources;
-using System.Threading.Tasks;
-using System.IO;
 
 namespace NsDemo.WorkModule
 {
@@ -155,14 +149,15 @@ namespace NsDemo.WorkModule
                 TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._MaxTakeNum = 0;
                 bool front = CoreWork.Instance.IsNearPoint(m_motion.GetStationIDByName("前梭车工站"), "上料点", 1);
                 bool back = CoreWork.Instance.IsNearPoint(m_motion.GetStationIDByName("后梭车工站"), "上料点", 1);
-                bool isEnableF = m_reg.GetDValue("禁用前检测") == 1 && TrayManager.GetInstance().m_FrontCarryLoadTray.TrayIsEmpty(); // 禁用前已经上料了，那就上料，本轮做完
-                bool isEnableB = m_reg.GetDValue("禁用后检测") == 1 && TrayManager.GetInstance().m_BackCarryLoadTray.TrayIsEmpty();
+                bool isEnableF = HandlerInfo.Instance._VarietySettingInfo._TestMode._UseCarType == TestModeInfo_UseCarType.USEBack && TrayManager.GetInstance().m_FrontCarryLoadTray.TrayIsEmpty(); // 禁用前已经上料了，那就上料，本轮做完
+                bool isEnableB = HandlerInfo.Instance._VarietySettingInfo._TestMode._UseCarType == TestModeInfo_UseCarType.USEFront && TrayManager.GetInstance().m_BackCarryLoadTray.TrayIsEmpty();
              
                 num = TrayManager.GetInstance().m_FrontCarryLoadTray.GetEmptyCount();
                 if (front && num > 0 && isEnableF == false && TrayManager.GetInstance().m_FrontCarryLoadTray._TrayStatus == CarryCarStatus.ReadyLoad)
                 {
                     TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._MaxTakeNum = num; //必须卡住老铁，这里出问题，后面就放不完料，吸嘴就会带料不知道去向
                     MaterialCarryInfo._LoadMaterialDestination = LoadMaterialDestination.FrontLoadCart;
+                    TrayManager.GetInstance().m_LoadNozzle.EnableNozzlesByCol(0); //禁用一列，小车干涉
                     _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 1));
                     return 0;
                 }
@@ -171,6 +166,7 @@ namespace NsDemo.WorkModule
                 {
                     TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._MaxTakeNum = num;
                     MaterialCarryInfo._LoadMaterialDestination = LoadMaterialDestination.BackLoadCart;
+                    TrayManager.GetInstance().m_LoadNozzle.EnableNozzlesByCol(0); //禁用一列，小车干涉
                     _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 1));
                     return 0;
                 }
@@ -189,14 +185,14 @@ namespace NsDemo.WorkModule
                 TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._MaxTakeNum = 0;
                 bool front = CoreWork.Instance.IsNearPoint(m_motion.GetStationIDByName("前梭车工站"), "上料点", 1);
                 bool back = CoreWork.Instance.IsNearPoint(m_motion.GetStationIDByName("后梭车工站"), "上料点", 1);
-                bool isEnableF = m_reg.GetDValue("禁用前检测") == 1 && TrayManager.GetInstance().m_FrontCarryLoadTray.TrayIsEmpty(); // 禁用前已经上料了，那就上料，本轮做完
-                bool isEnableB = m_reg.GetDValue("禁用后检测") == 1 && TrayManager.GetInstance().m_BackCarryLoadTray.TrayIsEmpty();
-
+                bool isEnableF = HandlerInfo.Instance._VarietySettingInfo._TestMode._UseCarType == TestModeInfo_UseCarType.USEBack && TrayManager.GetInstance().m_FrontCarryLoadTray.TrayIsEmpty(); // 禁用前已经上料了，那就上料，本轮做完
+                bool isEnableB = HandlerInfo.Instance._VarietySettingInfo._TestMode._UseCarType == TestModeInfo_UseCarType.USEFront && TrayManager.GetInstance().m_BackCarryLoadTray.TrayIsEmpty();
                 num = TrayManager.GetInstance().m_FrontCarryLoadTray.GetEmptyCount();
                 if (front && num > 0 && isEnableF == false && TrayManager.GetInstance().m_FrontCarryLoadTray._TrayStatus == CarryCarStatus.ReadyLoad)
                 {
                     TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._MaxTakeNum = num; //必须卡住老铁，这里出问题，后面就放不完料，吸嘴就会带料不知道去向
                     MaterialCarryInfo._LoadMaterialDestination = LoadMaterialDestination.FrontLoadCart;
+                    TrayManager.GetInstance().m_LoadNozzle.EnableNozzlesByCol(0); //禁用一列，小车干涉
                     _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 1));
                     return 0;
                 }
@@ -205,6 +201,7 @@ namespace NsDemo.WorkModule
                 {
                     TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._MaxTakeNum = num;
                     MaterialCarryInfo._LoadMaterialDestination = LoadMaterialDestination.BackLoadCart;
+                    TrayManager.GetInstance().m_LoadNozzle.EnableNozzlesByCol(0); //禁用一列，小车干涉
                     _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 1));
                     return 0;
                 }
@@ -219,19 +216,27 @@ namespace NsDemo.WorkModule
                     _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 2));//不取
                     return 0;
                 }
-                short num = TrayManager.GetInstance().m_TempTray1.GetEmptyCount();
-                if (num > 0 && HandlerInfo.Instance._VarietySettingInfo._trayDefinitionInfo._HeatRefrigeraPanel._UsePanel[0] == true) 
+                if (HandlerInfo.Instance._VarietySettingInfo._TempParamInfo._TempType != HandlerData.UIData.TempType.RoomTemp)
                 {
-                    TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._MaxTakeNum = num;
-                    MaterialCarryInfo._LoadMaterialDestination = LoadMaterialDestination.TemperatureTray1;
-                    _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 1));
-                    return 0;
+                    short num = TrayManager.GetInstance().m_TempTray1.GetEmptyCount();
+                    if (num > 0 && HandlerInfo.Instance._VarietySettingInfo._trayDefinitionInfo._HeatRefrigeraPanel._UsePanel[0] == true)
+                    {
+                        TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._MaxTakeNum = num;
+                        MaterialCarryInfo._LoadMaterialDestination = LoadMaterialDestination.TemperatureTray1;
+                        _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 1));
+                        return 0;
+                    }
+                    num = TrayManager.GetInstance().m_TempTray2.GetEmptyCount();
+                    if (num > 0 && HandlerInfo.Instance._VarietySettingInfo._trayDefinitionInfo._HeatRefrigeraPanel._UsePanel[1] == true)
+                    {
+                        TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._MaxTakeNum = num;
+                        MaterialCarryInfo._LoadMaterialDestination = LoadMaterialDestination.TemperatureTray2;
+                        _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 1));
+                        return 0;
+                    }
                 }
-                num = TrayManager.GetInstance().m_TempTray2.GetEmptyCount();
-                if (num > 0 && HandlerInfo.Instance._VarietySettingInfo._trayDefinitionInfo._HeatRefrigeraPanel._UsePanel[1] == true) 
+                else if (FrontBackLoadCar_CanBePut())
                 {
-                    TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._MaxTakeNum = num;
-                    MaterialCarryInfo._LoadMaterialDestination = LoadMaterialDestination.TemperatureTray2;
                     _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 1));
                     return 0;
                 }
@@ -263,7 +268,8 @@ namespace NsDemo.WorkModule
 
                 #region 上料旋转能否下料
                 //2.上料旋转
-                if (HandlerInfo.Instance._VarietySettingInfo._trayDefinitionInfo._RotationInfo._LoadRotation != HandlerData.UIData.RotationType.Rot0) //启用旋转
+                if (HandlerInfo.Instance._VarietySettingInfo._trayDefinitionInfo._RotationInfo._LoadRotation != HandlerData.UIData.RotationType.Rot0 && //启用旋转
+                    TrayManager.GetInstance().m_LoadRotateTray.TrayIsEmpty() == true) //只有空才上料，因为不能单独旋转
                 {
                     num = TrayManager.GetInstance().m_LoadRotateTray.GetEmptyCount();
                     if (num > 0) 
@@ -297,7 +303,7 @@ namespace NsDemo.WorkModule
 
                 #region 常温 前后上料小车 能否下料
 
-                if (FrontBaclLoadCar_CanBePut())
+                if (FrontBackLoadCar_CanBePut())
                 {
                     _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 1));
                     return 0;
@@ -329,7 +335,7 @@ namespace NsDemo.WorkModule
                             //2.前后小车放料是判断物料取走到现在的时间，>卡料时间 小车就会设置一个加热时间  < 加热时间是默认值 （注意，取料可能多轮，只要有一个物料要加热，这一批所有的都要加热，不能初始化掉，在第4步初始化）
                             //3.小车去下料点（先去下料点，通过状态卡 CT快 ），到达小车前面设置的加热时间 再设置小车状态可取
                             //4.设置加热时间为默认时间
-
+                            TrayManager.GetInstance().m_LoadNozzle.RestoreNozzleDisabledStatus(); //恢复禁用一列，小车干涉
                             if (HandlerInfo.Instance._VarietySettingInfo._TempParamInfo._TempType != HandlerData.UIData.TempType.RoomTemp && //高低温
                                 TrayManager.GetInstance().m_FrontCarryLoadTray.MaterialIsStuck())//卡料了
                             {
@@ -349,7 +355,7 @@ namespace NsDemo.WorkModule
                                     _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 5)); return 0;
                                 }
                             }
-                            else if (CoreWork.Instance.IsNearPoint(5, "上料点", 1) &&
+                            else if (CoreWork.Instance.IsNearPoint(m_motion.GetStationIDByName("前梭车工站"), "上料点", 1) &&
                                      TrayManager.GetInstance().m_FrontCarryLoadTray.TrayIsFull() == false &&
                                      TrayManager.GetInstance().m_FrontCarryLoadTray._TrayStatus == CarryCarStatus.ReadyLoad) // 前上料小车
                             {
@@ -362,6 +368,7 @@ namespace NsDemo.WorkModule
 
                     case LoadMaterialDestination.BackLoadCart:
                         {
+                            TrayManager.GetInstance().m_LoadNozzle.RestoreNozzleDisabledStatus(); //恢复禁用一列，小车干涉
                             if (HandlerInfo.Instance._VarietySettingInfo._TempParamInfo._TempType != HandlerData.UIData.TempType.RoomTemp &&
                                 TrayManager.GetInstance().m_BackCarryLoadTray.MaterialIsStuck())//高低温
                             {
@@ -382,7 +389,7 @@ namespace NsDemo.WorkModule
                                     _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 6)); return 0;
                                 }
                             }
-                            else if (CoreWork.Instance.IsNearPoint(5, "上料点", 1) && 
+                            else if (CoreWork.Instance.IsNearPoint(m_motion.GetStationIDByName("后梭车工站"), "上料点", 1) && 
                             TrayManager.GetInstance().m_BackCarryLoadTray.TrayIsFull() == false && 
                             TrayManager.GetInstance().m_BackCarryLoadTray._TrayStatus == CarryCarStatus.ReadyLoad)//常温 后上料小车
                             {
@@ -624,7 +631,7 @@ namespace NsDemo.WorkModule
             {
                 if (m_reg.GetCValue("工作模式") == "空跑模式")
                 {
-                    _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 2));
+                    _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 3));
                     return 0;
                 }
                 List<string> ngPoss = new List<string>();
@@ -839,10 +846,10 @@ namespace NsDemo.WorkModule
             //使用者：9-0，
             _CodeFunctionMap["消息 上料吸嘴 设置上料旋转吸嘴取料点位"] = (NotifyInfo info) =>
             {
-                CoreWork.Instance.SetNozzleWorkPoint(m_motion.GetStationIDByName("上料前排吸嘴"), 0, TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._OperationNozzleMark, "初始位", "上料旋转取放料基点", "上料旋转取放料点");
-                CoreWork.Instance.SetNozzleWorkPoint(m_motion.GetStationIDByName("上料后排吸嘴"), 1, TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._OperationNozzleMark, "初始位", "上料旋转取放料基点", "上料旋转取放料点");
+                CoreWork.Instance.SetNozzleWorkPoint(m_motion.GetStationIDByName("上料前排吸嘴工站"), 0, TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._OperationNozzleMark, "初始位", "上料旋转取放料基点", "上料旋转取放料点");
+                CoreWork.Instance.SetNozzleWorkPoint(m_motion.GetStationIDByName("上料后排吸嘴工站"), 1, TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._OperationNozzleMark, "初始位", "上料旋转取放料基点", "上料旋转取放料点");
                 return 0;
-            };
+            }; 
             //使用者：9-1，
             _CodeFunctionMap["消息 上料吸嘴 设置吸嘴和旋转模组状态"] = (NotifyInfo info) =>
             {
@@ -855,7 +862,7 @@ namespace NsDemo.WorkModule
                 //SetNozzleWorkPoint(3, 0, TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._OperationNozzleMark, "初始位", "上料旋转取放料基点", "上料旋转取放料点");
                 //SetNozzleWorkPoint(4, 1, TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._OperationNozzleMark, "初始位", "上料旋转取放料基点", "上料旋转取放料点");
                 return 0;
-            };
+            };    
             //使用者：9-3
             _CodeFunctionMap["消息 上料旋转 获取上料旋转取料数据"] = (NotifyInfo info) =>
             {
@@ -1245,7 +1252,7 @@ namespace NsDemo.WorkModule
             //使用者：20-0,
             _CodeFunctionMap["消息 前检测 当前能否取料"] = (NotifyInfo info) =>
             {
-                if (CoreWork.Instance.IsNearPoint(5, "下料点", 1))
+                if (CoreWork.Instance.IsNearPoint(m_motion.GetStationIDByName("前梭车工站"), "下料点", 1))
                 {
                     if (TrayManager.GetInstance().m_FrontCarryLoadTray._TrayStatus == CarryCarStatus.ReadyULoad && 
                         TrayManager.GetInstance().m_FrontCarryLoadTray.TrayIsEmpty() == false && 
@@ -1343,7 +1350,7 @@ namespace NsDemo.WorkModule
             //使用者：20-0,
             _CodeFunctionMap["消息 后检测 当前能否取料"] = (NotifyInfo info) =>
             {
-                if (CoreWork.Instance.IsNearPoint(5, "下料点", 1))
+                if (CoreWork.Instance.IsNearPoint(m_motion.GetStationIDByName("后梭车工站"), "下料点", 1))
                 {
                     if (TrayManager.GetInstance().m_BackCarryLoadTray._TrayStatus == CarryCarStatus.ReadyULoad &&
                         TrayManager.GetInstance().m_BackCarryLoadTray.TrayIsEmpty() == false &&
@@ -1591,7 +1598,7 @@ namespace NsDemo.WorkModule
             //使用者：23-0,
             _CodeFunctionMap["消息 前检测 当前能否放料"] = (NotifyInfo info) =>
             {
-                if (CoreWork.Instance.IsNearPoint(5, "下料点", 1) && 
+                if (CoreWork.Instance.IsNearPoint(m_motion.GetStationIDByName("前梭车工站"), "下料点", 1) && 
                 TrayManager.GetInstance().m_FrontCarryULoadTray._TrayStatus == CarryCarStatus.ReadyLoad && 
                 TrayManager.GetInstance().m_FrontCarryULoadTray.TrayIsEmpty() == true)
                 {
@@ -1624,7 +1631,7 @@ namespace NsDemo.WorkModule
             //使用者：24-0,
             _CodeFunctionMap["消息 后检测 当前能否放料"] = (NotifyInfo info) =>
             {
-                if (CoreWork.Instance.IsNearPoint(5, "下料点", 1) &&
+                if (CoreWork.Instance.IsNearPoint(m_motion.GetStationIDByName("后梭车工站"), "下料点", 1) &&
                 TrayManager.GetInstance().m_BackCarryULoadTray._TrayStatus == CarryCarStatus.ReadyLoad &&
                 TrayManager.GetInstance().m_BackCarryULoadTray.TrayIsEmpty() == true)
                 {
@@ -1771,7 +1778,6 @@ namespace NsDemo.WorkModule
 
             #endregion
 
-
             #region 下料区域发送处理消息
 
             #region 下吸嘴共用
@@ -1899,7 +1905,7 @@ namespace NsDemo.WorkModule
             //使用者：27-1
             _CodeFunctionMap["消息 前下料小车 能否取料"] = (NotifyInfo info) =>
             {
-                if (CoreWork.Instance.IsNearPoint(5, "下料点", 1) &&
+                if (CoreWork.Instance.IsNearPoint(m_motion.GetStationIDByName("前梭车工站"), "下料点", 1) &&
                     TrayManager.GetInstance().m_FrontCarryULoadTray._TrayStatus == CarryCarStatus.ReadyULoad &&
                     TrayManager.GetInstance().m_FrontCarryULoadTray.TrayIsEmpty() == false)
                 {
@@ -1923,7 +1929,7 @@ namespace NsDemo.WorkModule
             //使用者：27-1
             _CodeFunctionMap["消息 后下料小车 能否取料"] = (NotifyInfo info) =>
             {
-                if (CoreWork.Instance.IsNearPoint(5, "下料点", 1) &&
+                if (CoreWork.Instance.IsNearPoint(m_motion.GetStationIDByName("后梭车工站"), "下料点", 1) &&
                 TrayManager.GetInstance().m_BackCarryULoadTray._TrayStatus == CarryCarStatus.ReadyULoad &&
                 TrayManager.GetInstance().m_BackCarryULoadTray.TrayIsEmpty() == false)
                 {
@@ -2614,123 +2620,11 @@ namespace NsDemo.WorkModule
 
             #endregion
 
-
-
-
-            #region =======料仓=======
-
-            _CodeFunctionMap["消息 进料仓料仓检测逻辑"] = (NotifyInfo info) =>
-            {
-                return LoadingTray_Module_进料仓.Instance.Runfun(info);
-            };
-            _CodeFunctionMap["消息 设置进料仓初始化完成"] = (NotifyInfo info) =>
-            {
-                LoadingTray_Module_进料仓.Instance.SetAxisHomeFinish();
-                return 0; 
-            };
-            _CodeFunctionMap["消息 设置进料仓流水线速度-"] = (NotifyInfo info) =>
-            {
-                string[] array = info.Name.Split('-');
-                if (array[1] == "高速")
-                {
-                    LoadingTray_Module_进料仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.High);
-                }
-                if (array[1] == "中速")
-                {
-                    LoadingTray_Module_进料仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Medium);
-                }
-                if (array[1] == "低速")
-                {
-                    LoadingTray_Module_进料仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Low);
-                }
-                return 0;
-            };
-
-            _CodeFunctionMap["消息 出空盘仓料仓检测逻辑"] = (NotifyInfo info) =>
-            {
-                return OutEmptyTray_Module_出空盘仓.Instance.Runfun(info);
-            };
-            _CodeFunctionMap["消息 设置出空盘仓初始化完成"] = (NotifyInfo info) =>
-            {
-                OutEmptyTray_Module_出空盘仓.Instance.SetAxisHomeFinish();
-                return 0;
-            };
-            _CodeFunctionMap["消息 设置出空盘仓流水线速度-"] = (NotifyInfo info) =>
-            {
-                string[] array = info.Name.Split('-');
-                if (array[1] == "高速")
-                {
-                    OutEmptyTray_Module_出空盘仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.High);
-                }
-                if (array[1] == "中速")
-                {
-                    OutEmptyTray_Module_出空盘仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Medium);
-                }
-                if (array[1] == "低速")
-                {
-                    OutEmptyTray_Module_出空盘仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Low);
-                }
-                return 0;
-            };
-            _CodeFunctionMap["消息 进空盘仓料仓检测逻辑"] = (NotifyInfo info) =>
-            {
-                return INEmptyTray_Module_进空盘仓.Instance.Runfun(info);
-            };
-            _CodeFunctionMap["消息 设置进空盘仓初始化完成"] = (NotifyInfo info) =>
-            {
-                INEmptyTray_Module_进空盘仓.Instance.SetAxisHomeFinish();
-                return 0;
-            };
-            _CodeFunctionMap["消息 设置进空盘仓流水线速度-"] = (NotifyInfo info) =>
-            {
-                string[] array = info.Name.Split('-');
-                if (array[1] == "高速")
-                {
-                    INEmptyTray_Module_进空盘仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.High);
-                }
-                if (array[1] == "中速")
-                {
-                    INEmptyTray_Module_进空盘仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Medium);
-                }
-                if (array[1] == "低速")
-                {
-                    INEmptyTray_Module_进空盘仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Low);
-                }
-                return 0;
-            };
-
-            _CodeFunctionMap["消息 Auto1盘仓料仓检测逻辑"] = (NotifyInfo info) =>
-            {
-                return AutoTray_Module_Auto1仓.Instance.Runfun(info);
-            };
-            _CodeFunctionMap["消息 设置Auto1盘仓初始化完成"] = (NotifyInfo info) =>
-            {
-                AutoTray_Module_Auto1仓.Instance.SetAxisHomeFinish();
-                return 0;
-            };
-            _CodeFunctionMap["消息 设置Auto1盘仓流水线速度-"] = (NotifyInfo info) =>
-            {
-                string[] array = info.Name.Split('-');
-                if (array[1] == "高速")
-                {
-                    AutoTray_Module_Auto1仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.High);
-                }
-                if (array[1] == "中速")
-                {
-                    AutoTray_Module_Auto1仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Medium);
-                }
-                if (array[1] == "低速")
-                {
-                    AutoTray_Module_Auto1仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Low);
-                }
-                return 0;
-            };
-
-
-            #endregion
+ 
         }
 
-  
+
+
 
 
         /// <summary>
@@ -2766,11 +2660,11 @@ namespace NsDemo.WorkModule
         /// 前后上料小车能否放料
         /// </summary>
         /// <returns></returns>
-        public bool FrontBaclLoadCar_CanBePut()
+        public bool FrontBackLoadCar_CanBePut()
         {
             short num;
-            bool isEnableF = m_reg.GetDValue("禁用前检测") == 1 && TrayManager.GetInstance().m_FrontCarryLoadTray.TrayIsEmpty();
-            bool isEnableB = m_reg.GetDValue("禁用后检测") == 1 && TrayManager.GetInstance().m_BackCarryLoadTray.TrayIsEmpty();
+            bool isEnableF = HandlerInfo.Instance._VarietySettingInfo._TestMode._UseCarType == TestModeInfo_UseCarType .USEBack&& TrayManager.GetInstance().m_FrontCarryLoadTray.TrayIsEmpty();
+            bool isEnableB = HandlerInfo.Instance._VarietySettingInfo._TestMode._UseCarType == TestModeInfo_UseCarType.USEFront && TrayManager.GetInstance().m_BackCarryLoadTray.TrayIsEmpty();
             if (isEnableB) LoadFrontOrBack = true; if (isEnableF) LoadFrontOrBack = false;
             if (isEnableF == false && TrayManager.GetInstance().m_FrontCarryLoadTray.TrayIsFull() == false && LoadFrontOrBack == true)
             {//正常上料
@@ -2778,6 +2672,7 @@ namespace NsDemo.WorkModule
                 num = num > 8 ? (short)8 : num;//下面要计算这一轮放下去小车是否能放满，下次给另外一个小车放
                 TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._MaxTakeNum = num;
                 MaterialCarryInfo._LoadMaterialDestination = LoadMaterialDestination.FrontLoadCart;
+                TrayManager.GetInstance().m_LoadNozzle.EnableNozzlesByCol(0); //禁用一列，小车干涉
                 // 如果（料的个数+这次要去放的个数 == 一共可放的个数）就满了 那下次就去放另外一个小车了
                 LoadFrontOrBack = !(TrayManager.GetInstance().m_FrontCarryLoadTray.GetMaterialsCount() + num == TrayManager.GetInstance().m_FrontCarryLoadTray.GetCanBeLoadCount());
                 return true;
@@ -2786,6 +2681,7 @@ namespace NsDemo.WorkModule
             {
                 num = TrayManager.GetInstance().m_FrontCarryLoadTray.GetCanBeLoadCount();
                 TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._MaxTakeNum = num;
+                TrayManager.GetInstance().m_LoadNozzle.EnableNozzlesByCol(0); //禁用一列，小车干涉
                 MaterialCarryInfo._LoadMaterialDestination = LoadMaterialDestination.FrontLoadCart;
                 return true;
             }
@@ -2796,6 +2692,7 @@ namespace NsDemo.WorkModule
                 num = num > 8 ? (short)8 : num;
                 TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._MaxTakeNum = num;
                 MaterialCarryInfo._LoadMaterialDestination = LoadMaterialDestination.BackLoadCart;
+                TrayManager.GetInstance().m_LoadNozzle.EnableNozzlesByCol(0); //禁用一列，小车干涉
                 LoadFrontOrBack = (TrayManager.GetInstance().m_BackCarryLoadTray.GetMaterialsCount() + num == TrayManager.GetInstance().m_BackCarryLoadTray.GetCanBeLoadCount());
                 return true;
             }
@@ -2804,6 +2701,7 @@ namespace NsDemo.WorkModule
                 num = TrayManager.GetInstance().m_FrontCarryLoadTray.GetCanBeLoadCount();
                 TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._MaxTakeNum = num;
                 MaterialCarryInfo._LoadMaterialDestination = LoadMaterialDestination.FrontLoadCart;
+                TrayManager.GetInstance().m_LoadNozzle.EnableNozzlesByCol(0); //禁用一列，小车干涉
                 return true;
             }
             return false;

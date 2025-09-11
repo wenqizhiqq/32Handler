@@ -3,10 +3,12 @@ using HandlerData.Materials;
 using HandlerData.Nozzles;
 using HandlerData.UIData;
 using HandlerDB;
+using HandlerLog;
 using NMotionCtrl;
 
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using System.Windows.Forms;
 
 namespace HandlerData.Trays
@@ -54,8 +56,32 @@ namespace HandlerData.Trays
         }
         public override bool PutMaterial(NozzleArray nozzleArray)
         {
-           return AutoSwitchPutMaterials(TakeMaterialsType.Optimal, nozzleArray);
+          
+           return AutoSwitchPutMaterials(TakeMaterialsType.Row, nozzleArray);
         }
+
+        protected override bool AutoSwitchPutMaterials(TakeMaterialsType type, NozzleArray nozzleArray)
+        {
+            TakeMaterialsType initialType = type;
+            _CurTakePutMaterialType = type;
+            if (TryPutMaterial(type, nozzleArray))
+            {
+                return true;
+            }
+            HLog.Instance.WriteLog_MaterialInfo("原有放料方法失败，自动切换取料方法");
+            List<TakeMaterialsType> alternativeTypes = Enum.GetValues(typeof(TakeMaterialsType)).Cast<TakeMaterialsType>().ToList();
+            foreach (var item in alternativeTypes)
+            {
+                if (item == initialType || item == TakeMaterialsType.Optimal) continue;
+                if (TryPutMaterial(item, nozzleArray))
+                {
+                    _CurTakePutMaterialType = item;
+                    return true;
+                }
+            }
+            return false;
+        }
+
         public override bool TakeMaterial(NozzleArray nozzleArray)
         {
             return AutoSwitchTakeMaterials(TakeMaterialsType.Optimal, nozzleArray);
@@ -142,12 +168,12 @@ namespace HandlerData.Trays
         {
             double startRowOffset = m_reg.GetDValue("小车起始行距离");
             double startColOffset = m_reg.GetDValue("小车起始列距离");
-            _ColOffset = HandlerInfo.Instance._VarietySettingInfo._trayDefinitionInfo._CarInfo._YOffset;
-            _RowOffset = HandlerInfo.Instance._VarietySettingInfo._trayDefinitionInfo._CarInfo._XOffset;
+            _ColOffset = _Col == 1 ? 40 : HandlerInfo.Instance._VarietySettingInfo._trayDefinitionInfo._CarInfo._YOffset;
+            _RowOffset = _Row == 1 ? 40 : HandlerInfo.Instance._VarietySettingInfo._trayDefinitionInfo._CarInfo._XOffset;
 
             //计算变行列间隔值
-            _TrayNozzleColOffset = (short)((16 / _RowOffset) + 1);
-            _TrayNozzleRowOffset = (short)((28 / _ColOffset) + 1);
+            _TrayNozzleColOffset =  _Row == 1 ? (short)1 : (short)((16 / _RowOffset) + 1);
+            _TrayNozzleRowOffset = _Col == 1 ? (short)1 : (short)((28 / _ColOffset) + 1);
 
             short stationID_上料XY工站 = _Motion.GetStationIDByName("上料XY工站");
             short stationID_上料变距XY工站 = _Motion.GetStationIDByName("上料变距XY工站");
@@ -203,8 +229,8 @@ namespace HandlerData.Trays
             NPoint nPoint8 = new NPoint();
             nPoint8.name = "上料小车变距点";
             _Motion.GetPoint(stationID_上料变距XY工站, ref nPoint8);
-            nPoint8.pos[0] = m_reg.GetDValue("小车变距校准块列间距") - _RowOffset * _TrayNozzleColOffset + nPoint7.pos[0];
-            nPoint8.pos[1] = m_reg.GetDValue("小车变距校准块行间距") - _ColOffset * _TrayNozzleRowOffset + nPoint7.pos[1];
+            nPoint8.pos[0] = m_reg.GetDValue("小车变距校准块列间距") - _ColOffset * _TrayNozzleColOffset + nPoint7.pos[0];
+            nPoint8.pos[1] = m_reg.GetDValue("小车变距校准块行间距") - _RowOffset * _TrayNozzleRowOffset + nPoint7.pos[1];
             _Motion.SetPoint(stationID_上料变距XY工站, nPoint8);
 
         }

@@ -1,21 +1,20 @@
-﻿using HandlerData.FileOperation;
-using HandlerData.TrayNozzleManager;
-using HandlerData.UIData;
-using HandlerLog;
-using HandlerUI.品种设定.UI;
-using Newtonsoft.Json; // 需要添加Newtonsoft.Json NuGet包
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
 using System.Drawing;
 using System.Drawing.Drawing2D;
-using System.IO;
 using System.Linq;
-using System.Reflection;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.IO;
+using Newtonsoft.Json; // 需要添加Newtonsoft.Json NuGet包
+using HandlerData.UIData;
+using HandlerData.FileOperation;
+using HandlerLog;
+using System.Reflection;
+using HandlerData.TrayNozzleManager;
 
 namespace HandlerUI.品种设定.Control
 {
@@ -34,7 +33,6 @@ namespace HandlerUI.品种设定.Control
         {
             subscribe(Init);
         }
-
         private void Init()
         {
             for (int i = 0; i < 17; i++)
@@ -68,7 +66,6 @@ namespace HandlerUI.品种设定.Control
                 HLog.Instance.WriteLogUI_Error("初始化Bin设定界面数据失败", ex);
             }
         }
-
         private void button_OK_Click(object sender, EventArgs e)
         {
             HandlerInfo.Instance._VarietySettingInfo._BinSettingInfo._OpenBinNo = (short)comboBox_OpenBin.SelectedIndex;
@@ -90,11 +87,6 @@ namespace HandlerUI.品种设定.Control
                 //回滚
                 Init();
             }
-        }
-
-        private void btn_binYield_Ctrl_Click(object sender, EventArgs e)
-        {
-            BinYieldCardControl.Instance.Show();
         }
     }
 }

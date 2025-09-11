@@ -1,5 +1,4 @@
-﻿using EW.Hanlder.Common.Commons;
-using HandlerData.UIData;
+﻿using HandlerData.UIData;
 using HandlerLog;
 using System;
 using System.Collections.Generic;
@@ -32,22 +31,18 @@ namespace HandlerUI.品种设定.Control
             IsShowUsePanelCheckBox(false);
             LoadImageFromResourcePath(pictureBox_imageSize,HandlerUI.Properties.Resources.TrayType_TraySize);
         }
-
         public void SetLanguage(string lang)
         {
             NLanguage.LanguageHelper.Instance.SetContainerControlLanguage(System.Reflection.Assembly.GetExecutingAssembly(), "Language.品种设定", this);
         }
-
         private string GetResxString(string key)
         {
             return NLanguage.LanguageHelper.Instance.GetString(System.Reflection.Assembly.GetExecutingAssembly(), "Language.品种设定", GetType().Name, key);
         }
-
         public void setCopyTrayCallBack(Action<string> copyTrayTypeCallBack)
         {
             _OnCopyTrayType += copyTrayTypeCallBack;
         }
-
         public void CopyTray(TrayType trayType)
         {
             this.textBox_TrayName1.Text = trayType.textBox_TrayName1.Text;
@@ -59,8 +54,6 @@ namespace HandlerUI.品种设定.Control
             this.textBox4.Text = trayType.textBox4.Text;
             this.textBox6.Text = trayType.textBox6.Text;
             this.textBox8.Text = trayType.textBox8.Text;
-            this.txt_assimilate.Text = trayType.txt_assimilate.Text;
-            this.txt_thickness.Text = trayType.txt_thickness.Text;
         }
         /// <summary>
         /// 根据资源的完整路径在PictureBox中显示图片
@@ -239,14 +232,5 @@ namespace HandlerUI.品种设定.Control
 
         }
 
-        private void textBox7_KeyPress(object sender, KeyPressEventArgs e)
-        {
-            TextBoxKeyPressHelper.Instance.TextBox_Decimal_KeyPress(sender, e);
-        }
-
-        private void textBox6_KeyPress(object sender, KeyPressEventArgs e)
-        {
-            TextBoxKeyPressHelper.Instance.TextBox_NumberKeyPress(sender, e);
-        }
     }
 }

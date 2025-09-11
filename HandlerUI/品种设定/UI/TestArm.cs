@@ -20,7 +20,5 @@ namespace HandlerUI.品种设定.UI
             e.Cancel = true;
             Hide();
         }
-
-     
     }
 }

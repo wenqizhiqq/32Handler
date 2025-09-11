@@ -55,7 +55,7 @@
             this.tableLayoutPanel1.RowCount = 2;
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 71.8F));
             this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 28.2F));
-            this.tableLayoutPanel1.Size = new System.Drawing.Size(926, 465);
+            this.tableLayoutPanel1.Size = new System.Drawing.Size(906, 458);
             this.tableLayoutPanel1.TabIndex = 2;
             // 
             // label1
@@ -68,7 +68,7 @@
             this.label1.Location = new System.Drawing.Point(0, 0);
             this.label1.Margin = new System.Windows.Forms.Padding(0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(55, 333);
+            this.label1.Size = new System.Drawing.Size(54, 328);
             this.label1.TabIndex = 2;
             this.label1.Text = "属性";
             this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -79,10 +79,10 @@
             this.label2.BackColor = System.Drawing.Color.Teal;
             this.label2.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
             this.label2.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.label2.Location = new System.Drawing.Point(0, 333);
+            this.label2.Location = new System.Drawing.Point(0, 328);
             this.label2.Margin = new System.Windows.Forms.Padding(0);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(55, 132);
+            this.label2.Size = new System.Drawing.Size(54, 130);
             this.label2.TabIndex = 3;
             this.label2.Text = "出料";
             this.label2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -92,12 +92,12 @@
             this.dataGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             this.tableLayoutPanel1.SetColumnSpan(this.dataGridView, 6);
             this.dataGridView.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.dataGridView.Location = new System.Drawing.Point(55, 0);
+            this.dataGridView.Location = new System.Drawing.Point(54, 0);
             this.dataGridView.Margin = new System.Windows.Forms.Padding(0);
             this.dataGridView.Name = "dataGridView";
             this.dataGridView.RowHeadersVisible = false;
             this.tableLayoutPanel1.SetRowSpan(this.dataGridView, 2);
-            this.dataGridView.Size = new System.Drawing.Size(871, 465);
+            this.dataGridView.Size = new System.Drawing.Size(852, 458);
             this.dataGridView.TabIndex = 0;
             // 
             // BinSetingGrid
@@ -106,7 +106,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.Controls.Add(this.tableLayoutPanel1);
             this.Name = "BinSetingGrid";
-            this.Size = new System.Drawing.Size(926, 465);
+            this.Size = new System.Drawing.Size(906, 458);
             this.tableLayoutPanel1.ResumeLayout(false);
             this.tableLayoutPanel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView)).EndInit();

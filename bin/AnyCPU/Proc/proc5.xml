@@ -377,7 +377,7 @@
           <_noPause Type="Boolean" Value="False" />
         </Index2>
         <Index3 Type="NProcUnit.N10GoPalletPos, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <stationID Type="Int16" Value="2" />
+          <stationID Type="Int16" Value="0" />
           <stationName Type="String" Value="上料XY工站" />
           <posID Type="Int32" Value="0" />
           <posIDAddr Type="Int32" Value="53" />
@@ -385,14 +385,14 @@
           <palletID Type="Int16" Value="0" />
           <palletIDAddr Type="Int32" Value="-1" />
           <palletIDAddrName Type="String" Value="" />
-          <posXOffset Type="Int32" Value="0" />
+          <posXOffset Type="Double" Value="0" />
           <posXOffsetAddr Type="Int32" Value="14" />
           <posXOffsetAddrName Type="String" Value="上料取料X方向补偿" />
-          <posYOffset Type="Int32" Value="0" />
+          <posYOffset Type="Double" Value="0" />
           <posYOffsetAddr Type="Int32" Value="15" />
           <posYOffsetAddrName Type="String" Value="上料取料Y方向补偿" />
-          <noWait Type="Boolean" Value="False" />
-          <dir Type="Boolean" Value="False" />
+          <noWait Type="Boolean" Value="True" />
+          <dir Type="Boolean" Value="True" />
           <instctType Type="NProcUnit.ActionTypeList, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="9" />
           <typeName Type="String" Value="走料盘点" />
           <name Type="String" Value="走到放料点" />
@@ -469,11 +469,11 @@
           <stationName Type="String" Value="上料变距XY工站" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="-1" />
+            <Index1 Type="Int32" Value="4" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="String" Value="前上料小车变距点" />
+            <Index1 Type="String" Value="上料小车变距点" />
             <Index2 Type="String" Value="" />
           </ptName>
           <pointAddrr Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">

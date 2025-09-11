@@ -3,6 +3,7 @@ using HandlerData.Materials;
 using HandlerData.Nozzles;
 using HandlerData.UIData;
 using HandlerDB;
+using HandlerLog;
 using NMotionCtrl;
 
 using System;
@@ -20,6 +21,23 @@ namespace HandlerData.Trays
         public TempTray(bool IsTempTray1)
         {
             _IsTempTray1 = IsTempTray1;
+        }
+        protected override void InitTrayDisabledStatus()
+        {
+           for (int row = 0; row < _Row; row++)
+            {
+                for(int col = 0; col < _Col; col++)
+                {
+                    if (col < 2)//温度盘存在干涉 禁用三列先
+                    {
+                        _TrayDisabledStatus[row, col] = true;
+                    }
+                    else 
+                    {
+                        _TrayDisabledStatus[row, col] = false;
+                    }
+                }
+            }
         }
         /// <summary>
         /// 设置物料携带信息，
@@ -58,6 +76,9 @@ namespace HandlerData.Trays
             //_CurTakePutMaterialType = (TakeMaterialsType)m_reg.GetDValue("温度盘取放料方式");
             //return AutoSwitchPutMaterials(_CurTakePutMaterialType, nozzleArray);
         }
+
+
+
         /// <summary>
         /// 取料
         /// </summary>
@@ -140,6 +161,75 @@ namespace HandlerData.Trays
                 return count;
             }
         }
+
+        protected override bool TakeMaterials_Optimal(NozzleArray nozzleArray)
+        {
+            try
+            {
+                short count = 0;
+                bool[,] nozzleTakeStatus = (bool[,])nozzleArray._TakePutMaterialsInfo._OperationNozzleMark.Clone();
+
+                for (short row = 0; row < _Row; row++)
+                {
+                    for (short col = 0; col < _Col; col++)
+                    {
+                        short num;
+                        num = FindMaxMaterialsTake(row, col, nozzleArray, ref nozzleTakeStatus);
+                        if (num > count && col != 0) //&& col != 0 为了不让第一列吸嘴去温度盘的第一列，干涩
+                        {
+                            count = num;
+                            nozzleArray._TakePutMaterialsInfo._Row = row;
+                            nozzleArray._TakePutMaterialsInfo._Col = col;
+                            nozzleArray._TakePutMaterialsInfo._OperationCount = num;
+                            nozzleArray._TakePutMaterialsInfo._OperationNozzleMark = (bool[,])nozzleTakeStatus.Clone();
+                        }
+                    }
+                }
+                CheckTakeCount(nozzleArray);
+                return count != 0;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("取放料算法出错,请联系开发人员");
+                HLog.Instance.WriteLog_MaterialInfoError("tray  TakeMaterials_Optimal 异常", ex);
+                return false;
+            }
+        }
+
+
+
+        protected override bool PutMaterials_Optimal(NozzleArray nozzleArray)
+        {
+            try
+            {
+                short count = 0;
+                bool[,] nozzleTakeStatus = (bool[,])nozzleArray._TakePutMaterialsInfo._OperationNozzleMark.Clone();
+                for (short row = 0; row < _Row; row++)
+                {
+                    for (short col = 0; col < _Col; col++)
+                    {
+                        short num = FindMaxMaterialsPut(row, col, nozzleArray, ref nozzleTakeStatus);
+                        if (num > count && col != 0)//&& col != 0 为了不让第一列吸嘴去温度盘的第一列，干涩
+                        {
+                            count = num;
+                            nozzleArray._TakePutMaterialsInfo._Row = row;
+                            nozzleArray._TakePutMaterialsInfo._Col = col;
+                            nozzleArray._TakePutMaterialsInfo._OperationCount = num;
+                            nozzleArray._TakePutMaterialsInfo._OperationNozzleMark = (bool[,])nozzleTakeStatus.Clone();
+                        }
+                    }
+                }
+                return count != 0;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("取放料算法出错,请联系开发人员");
+                HLog.Instance.WriteLog_MaterialInfoError("tray  PutMaterials_Optimal 异常", ex);
+                return false;
+            }
+        }
+
+
         protected override bool TakeMaterials_Row(NozzleArray nozzleArray)
         {
             double heatingTime = GetMaterialHeatingTime();
@@ -205,8 +295,8 @@ namespace HandlerData.Trays
             _RowOffset = trayInfo._XYOffset[1];
 
             //计算变行列间隔值
-            _TrayNozzleColOffset = (short)((16 / _RowOffset) + 1);
-            _TrayNozzleRowOffset = (short)((28 / _ColOffset) + 1);
+            _TrayNozzleColOffset =  (short)((16 / _RowOffset) + 1);
+            _TrayNozzleRowOffset =  (short)((28 / _ColOffset) + 1);
 
 
             short stationID_上料XY工站 = _Motion.GetStationIDByName("上料XY工站");
@@ -222,6 +312,13 @@ namespace HandlerData.Trays
             double Yoffset = m_reg.GetDValue("温度盘校准块Y距离");
             nPoint1.pos[0] -= Xoffset;
             nPoint1.pos[1] += Yoffset;
+
+            NPoint nPoint2 = new NPoint();
+            nPoint2.name = _IsTempTray1 == true ? "温度盘1基准点" : "温度盘2基准点";
+            _Motion.GetPoint(stationID_上料XY工站, ref nPoint2);
+            nPoint2.pos[0] = nPoint1.pos[0];
+            nPoint2.pos[1] = nPoint1.pos[1];
+            _Motion.SetPoint(stationID_上料XY工站, nPoint2);
 
             //左上点
             NPoint nPoint3 = new NPoint();

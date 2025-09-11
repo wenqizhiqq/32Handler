@@ -54,20 +54,18 @@
             this.groupBox1.Controls.Add(this.textBox1);
             this.groupBox1.Controls.Add(this.label1);
             this.groupBox1.Controls.Add(this.checkBox1);
-            this.groupBox1.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.groupBox1.Location = new System.Drawing.Point(0, 0);
+            this.groupBox1.Location = new System.Drawing.Point(3, 3);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Size = new System.Drawing.Size(406, 130);
+            this.groupBox1.Size = new System.Drawing.Size(351, 104);
             this.groupBox1.TabIndex = 0;
             this.groupBox1.TabStop = false;
             // 
             // checkBox5
             // 
             this.checkBox5.AutoSize = true;
-            this.checkBox5.Font = new System.Drawing.Font("宋体", 11F);
-            this.checkBox5.Location = new System.Drawing.Point(253, 89);
+            this.checkBox5.Location = new System.Drawing.Point(220, 72);
             this.checkBox5.Name = "checkBox5";
-            this.checkBox5.Size = new System.Drawing.Size(131, 19);
+            this.checkBox5.Size = new System.Drawing.Size(108, 16);
             this.checkBox5.TabIndex = 15;
             this.checkBox5.Tag = "_VerticalDirCheck";
             this.checkBox5.Text = "小车垂直向检查";
@@ -76,10 +74,9 @@
             // checkBox2
             // 
             this.checkBox2.AutoSize = true;
-            this.checkBox2.Font = new System.Drawing.Font("宋体", 11F);
-            this.checkBox2.Location = new System.Drawing.Point(108, 14);
+            this.checkBox2.Location = new System.Drawing.Point(83, 0);
             this.checkBox2.Name = "checkBox2";
-            this.checkBox2.Size = new System.Drawing.Size(56, 19);
+            this.checkBox2.Size = new System.Drawing.Size(48, 16);
             this.checkBox2.TabIndex = 1;
             this.checkBox2.Tag = "_AlwaysShake";
             this.checkBox2.Text = "强制";
@@ -88,10 +85,9 @@
             // checkBox4
             // 
             this.checkBox4.AutoSize = true;
-            this.checkBox4.Font = new System.Drawing.Font("宋体", 11F);
-            this.checkBox4.Location = new System.Drawing.Point(134, 89);
+            this.checkBox4.Location = new System.Drawing.Point(115, 72);
             this.checkBox4.Name = "checkBox4";
-            this.checkBox4.Size = new System.Drawing.Size(109, 19);
+            this.checkBox4.Size = new System.Drawing.Size(90, 16);
             this.checkBox4.TabIndex = 14;
             this.checkBox4.Tag = "_YDirCheck";
             this.checkBox4.Text = "小车Y向检查";
@@ -100,20 +96,18 @@
             // label6
             // 
             this.label6.AutoSize = true;
-            this.label6.Font = new System.Drawing.Font("宋体", 10F);
-            this.label6.Location = new System.Drawing.Point(339, 51);
+            this.label6.Location = new System.Drawing.Point(286, 26);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(21, 14);
+            this.label6.Size = new System.Drawing.Size(17, 12);
             this.label6.TabIndex = 11;
             this.label6.Text = "ms";
             // 
             // checkBox3
             // 
             this.checkBox3.AutoSize = true;
-            this.checkBox3.Font = new System.Drawing.Font("宋体", 11F);
-            this.checkBox3.Location = new System.Drawing.Point(16, 89);
+            this.checkBox3.Location = new System.Drawing.Point(7, 72);
             this.checkBox3.Name = "checkBox3";
-            this.checkBox3.Size = new System.Drawing.Size(109, 19);
+            this.checkBox3.Size = new System.Drawing.Size(90, 16);
             this.checkBox3.TabIndex = 12;
             this.checkBox3.Tag = "_XDirCheck";
             this.checkBox3.Text = "小车X向检查";
@@ -121,51 +115,44 @@
             // 
             // textBox2
             // 
-            this.textBox2.Font = new System.Drawing.Font("宋体", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.textBox2.Location = new System.Drawing.Point(243, 44);
+            this.textBox2.Location = new System.Drawing.Point(180, 20);
             this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(90, 26);
+            this.textBox2.Size = new System.Drawing.Size(100, 21);
             this.textBox2.TabIndex = 10;
             this.textBox2.Tag = "_AftShakeWaitTime";
-            this.textBox2.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.textBox1_KeyPress);
             // 
             // label7
             // 
             this.label7.AutoSize = true;
-            this.label7.Font = new System.Drawing.Font("宋体", 11F);
-            this.label7.Location = new System.Drawing.Point(156, 50);
+            this.label7.Location = new System.Drawing.Point(113, 26);
             this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(82, 15);
+            this.label7.Size = new System.Drawing.Size(65, 12);
             this.label7.TabIndex = 9;
             this.label7.Text = "震动后等待";
             // 
             // textBox1
             // 
-            this.textBox1.Font = new System.Drawing.Font("宋体", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.textBox1.Location = new System.Drawing.Point(51, 44);
+            this.textBox1.Location = new System.Drawing.Point(38, 21);
             this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(90, 26);
+            this.textBox1.Size = new System.Drawing.Size(58, 21);
             this.textBox1.TabIndex = 2;
             this.textBox1.Tag = "_ShakeNum";
-            this.textBox1.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.textBox1_KeyPress);
             // 
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("宋体", 11F);
-            this.label1.Location = new System.Drawing.Point(10, 49);
+            this.label1.Location = new System.Drawing.Point(6, 26);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(37, 15);
+            this.label1.Size = new System.Drawing.Size(29, 12);
             this.label1.TabIndex = 1;
             this.label1.Text = "次数";
             // 
             // checkBox1
             // 
             this.checkBox1.AutoSize = true;
-            this.checkBox1.Font = new System.Drawing.Font("宋体", 11F);
-            this.checkBox1.Location = new System.Drawing.Point(11, 14);
+            this.checkBox1.Location = new System.Drawing.Point(5, 0);
             this.checkBox1.Name = "checkBox1";
-            this.checkBox1.Size = new System.Drawing.Size(86, 19);
+            this.checkBox1.Size = new System.Drawing.Size(72, 16);
             this.checkBox1.TabIndex = 0;
             this.checkBox1.Tag = "_ShakeCar";
             this.checkBox1.Text = "震动小车";
@@ -177,7 +164,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.Controls.Add(this.groupBox1);
             this.Name = "CarryCarSingleView";
-            this.Size = new System.Drawing.Size(406, 130);
+            this.Size = new System.Drawing.Size(357, 109);
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();
             this.ResumeLayout(false);

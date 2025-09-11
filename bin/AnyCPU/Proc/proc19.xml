@@ -493,6 +493,7 @@
         <Index2 Type="NProcUnit.N24JumpPoint, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <stationID Type="Int16" Value="23" />
           <stationIDAddr Type="Int32" Value="-1" />
+          <stationName Type="String" Value="后检测工站" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
             <Index1 Type="Int32" Value="3" />
@@ -608,7 +609,6 @@
           <comm1 Type="Double" Value="23" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
-          <stationName Type="String" Value="后检测工站" />
         </Index2>
         <Index3 Type="NProcUnit.N73SendProcess, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <nowait Type="Boolean" Value="False" />
@@ -1093,6 +1093,7 @@
         <Index9 Type="NProcUnit.N24JumpPoint, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <stationID Type="Int16" Value="23" />
           <stationIDAddr Type="Int32" Value="-1" />
+          <stationName Type="String" Value="后检测工站" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
             <Index1 Type="Int32" Value="1" />
@@ -1208,7 +1209,6 @@
           <comm1 Type="Double" Value="23" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
-          <stationName Type="String" Value="后检测工站" />
         </Index9>
         <Index10 Type="NProcUnit.N73SendProcess, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <nowait Type="Boolean" Value="False" />

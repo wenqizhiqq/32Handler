@@ -1,8 +1,5 @@
-﻿using EW.Hanlder.Common.Commons;
-using EW.Hanlder.Common.Configs;
-using HandlerData.UIData;
+﻿using HandlerData.UIData;
 using System;
-using System.IO;
 
 
 namespace HandlerData.FileOperation
@@ -44,43 +41,28 @@ namespace HandlerData.FileOperation
             LoadDiagnosisInfo();
             LoadModeSettingInfo();
         }
-
         /// <summary>
         /// 保存配方
         /// </summary>
         public  void SaveVarietySettingInfo()
         {
-            string fileName = Path.ChangeExtension(VarietySettingInfo._CurVarietySettingInfoName, Path.GetExtension(ConfigsManager._FileType));
-            string path = Path.Combine(ConfigsManager._VarietySettingInfoPath, fileName);
-
-           // string path = Path.Combine(  ConfigsManager._VarietySettingInfoPath, VarietySettingInfo._CurVarietySettingInfoName, ConfigsManager._FileType);
-            Common.NJsonSerializer(path, _VarietySettingInfo);
-
-            TipShowInfoHelper.ShowTipInfo();
+            Common.NJsonSerializer(VarietySettingInfo._VarietySettingInfoPath + VarietySettingInfo._CurVarietySettingInfoName + ".json", _VarietySettingInfo);
         }
-
         /// <summary>
         /// 加载配方
         /// </summary>
         public  void LoadVarietySettingInfo()
         {
-            string fileName = Path.ChangeExtension(VarietySettingInfo._CurVarietySettingInfoName, Path.GetExtension(ConfigsManager._FileType));
-            string path = Path.Combine(ConfigsManager._VarietySettingInfoPath, fileName);
-
-            //string path = Path.Combine( ConfigsManager._VarietySettingInfoPath, VarietySettingInfo._CurVarietySettingInfoName, ConfigsManager._FileType);
-            _VarietySettingInfo = Common.NJsonUnserializer<VarietySettingInfo>(path);
+            _VarietySettingInfo = Common.NJsonUnserializer<VarietySettingInfo>(VarietySettingInfo._VarietySettingInfoPath + VarietySettingInfo._CurVarietySettingInfoName + ".json");
             if (_VarietySettingInfo == null ) { _VarietySettingInfo = new VarietySettingInfo(); }
         }
-
         /// <summary>
         /// 保存单元设定 上下料臂参数
         /// </summary>
         public  void SaveUnitSetInfo()
         {
-            Common.NJsonSerializer(UnitSetInfo._FilePath, _UnitSetInfo); 
-            TipShowInfoHelper.ShowTipInfo();
+            Common.NJsonSerializer(UnitSetInfo._FilePath, _UnitSetInfo);
         }
-
         /// <summary>
         /// 加载 单元设定 上下料臂参数
         /// </summary>
@@ -97,7 +79,6 @@ namespace HandlerData.FileOperation
         {
             Common.NJsonSerializer(DiagnosisInfo._FilePath, _DiagnosisInfo);
         }
-
         /// <summary>
         /// 诊断参数
         /// </summary>
@@ -114,7 +95,6 @@ namespace HandlerData.FileOperation
         {
             Common.NJsonSerializer(ModeSettingInfo._FilePath, _ModeSettingInfo);
         }
-
         /// <summary>
         /// 诊断参数
         /// </summary>

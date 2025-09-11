@@ -1,7 +1,4 @@
-﻿using EW.Hanlder.Common.Commons;
-using HandlerData.FileOperation;
-using HandlerData.TrayNozzleManager;
-using HandlerData.UIData;
+﻿using HandlerData.TrayNozzleManager;
 using HandlerLog;
 using NVarConfig;
 using System;
@@ -9,6 +6,8 @@ using System.Collections.Generic;
 using System.Drawing;
 using System.Linq;
 using System.Windows.Forms;
+using HandlerData.FileOperation;
+using HandlerData.UIData;
 namespace HandlerUI.品种设定.Control
 {
     public partial class TestModeView : UserControl, NLanguage.ILangChanged
@@ -37,18 +36,17 @@ namespace HandlerUI.品种设定.Control
         /// 检测模组列数
         /// </summary>
         private short _TestCol;
-
+        
         public TestModeView()
         {
             InitializeComponent();
             NLanguage.LanguageHelper.Instance.AddControl(this);
-              InitData();
+            InitData();
         }
-
         private void TestModeView_Load(object sender, EventArgs e)
         {
-
-
+            
+            
         }
         /// <summary>
         /// 绑定通道映射改变
@@ -75,10 +73,6 @@ namespace HandlerUI.品种设定.Control
             try
             {
                 TestModeInfo _testModeInfo = HandlerInfo.Instance._VarietySettingInfo._TestMode;
-                if (_testModeInfo==null)
-                {
-                    return;
-                }
                 _TestRow = _testModeInfo._TestRow;
                 _TestCol = _testModeInfo._TestCol;
                 textBox_Yoffset.Text = _testModeInfo._ColOffset.ToString();
@@ -138,7 +132,7 @@ namespace HandlerUI.品种设定.Control
             //panel_Image.MouseWheel += Panel_Image_MouseWheel;
             mainPictureBox.Text = "没有图片可显示";
             LoadImages();
-
+            
             if (_ImagePaths.Count > 0)
             {
                 ShowImage(_CurrentImageIndex);
@@ -154,13 +148,13 @@ namespace HandlerUI.品种设定.Control
             img1X2.Tag = "1X2";
             _ImagePaths.Add(img1X2);
             Image img2X4 = HandlerUI.Properties.Resources._2X4;
-            img2X4.Tag = "2X4";
-            _ImagePaths.Add(img2X4);
+            img2X4.Tag = "2X4"; 
+            _ImagePaths.Add(img2X4); 
 
             Image img2X6 = HandlerUI.Properties.Resources._2X6;
             img2X6.Tag = "2X6";
             _ImagePaths.Add(img2X6);
-
+              
             Image img2X8 = HandlerUI.Properties.Resources._2X8;
             img2X8.Tag = "2X8";
             _ImagePaths.Add(img2X8);
@@ -287,7 +281,7 @@ namespace HandlerUI.品种设定.Control
                 string[] rowTitles = { "ArmA - A", "ArmA - B", "ArmB - A", "ArmB - B" };
                 foreach (string title in rowTitles)
                 {
-                    if (_TestRow == 1 && (title == rowTitles[1] || title == rowTitles[3]))
+                    if (_TestRow == 1&& (title == rowTitles[1] || title == rowTitles[3]))
                     {
                         continue;
                     }
@@ -312,7 +306,7 @@ namespace HandlerUI.品种设定.Control
                 HLog.Instance.WriteLogUI_Error($"品种设定  测试模式  初始化通道映射表格失败", ex);
             }
         }
-
+      
         /// <summary>
         /// 初始化DataGridView样式
         /// </summary>
@@ -421,10 +415,10 @@ namespace HandlerUI.品种设定.Control
                 e.DrawFocusRectangle();
             }
             catch (Exception ex)
-            {
-                HLog.Instance.WriteLogUI_Error($"品种设定  测试模式  通道映射表格 自定义下拉项绘制 失败", ex);
+            { 
+                HLog.Instance.WriteLogUI_Error($"品种设定  测试模式  通道映射表格 自定义下拉项绘制 失败", ex); 
             }
-
+           
         }
         /// <summary>
         /// dataGridView 选择值改变事件
@@ -461,11 +455,11 @@ namespace HandlerUI.品种设定.Control
                     }
                 }
             }
-            catch (Exception ex)
+            catch (Exception ex) 
             {
-                HLog.Instance.WriteLogUI_Error($"品种设定  测试模式  通道映射表格 dataGridView 选择值改变事件 失败", ex);
+                HLog.Instance.WriteLogUI_Error($"品种设定  测试模式  通道映射表格 dataGridView 选择值改变事件 失败", ex); 
             }
-
+           
         }
         private string _OldValue = "";
         /// <summary>
@@ -501,7 +495,7 @@ namespace HandlerUI.品种设定.Control
                 }
                 return data;
             }
-            catch (Exception ex)
+            catch (Exception ex )
             {
                 HLog.Instance.WriteLogUI_Error($"品种设定  测试模式 获取 通道映射表格 数据 失败", ex);
                 return null;
@@ -596,7 +590,7 @@ namespace HandlerUI.品种设定.Control
                 }
                 if (testModeInfo._TestCol != _TestCol || testModeInfo._TestRow != _TestRow)
                 {
-                    InitData();
+                    InitData(); 
                     TrayManager.GetInstance().InitTestAndCar();//这里可以初始化小车 测试通道行列改变，但是机构硬件改变了，肯定会重启软件的
                 }
                 SaveParameter(testModeInfo);
@@ -646,10 +640,10 @@ namespace HandlerUI.品种设定.Control
 
             if (Info._UseCarType == TestModeInfo_UseCarType.USETWO)
             {
-                VarInteface.GetInstance().SetDValue("禁用前检测", 0);
-                VarInteface.GetInstance().SetDValue("禁用后检测", 0);
+                VarInteface.GetInstance().SetDValue("禁用前检测",0);
+                VarInteface.GetInstance().SetDValue("禁用后检测",0);
             }
-            else if (Info._UseCarType == TestModeInfo_UseCarType.USEFront)
+            else if(Info._UseCarType == TestModeInfo_UseCarType.USEFront)
             {
                 VarInteface.GetInstance().SetDValue("禁用前检测", 0);
                 VarInteface.GetInstance().SetDValue("禁用后检测", 1);
@@ -658,19 +652,9 @@ namespace HandlerUI.品种设定.Control
             {
                 VarInteface.GetInstance().SetDValue("禁用前检测", 1);
                 VarInteface.GetInstance().SetDValue("禁用后检测", 0);
-            } 
+            }
+
         }
 
-        private void textBox_Xoffset_KeyPress(object sender, KeyPressEventArgs e)
-        {
-            try
-            {
-                TextBoxKeyPressHelper.Instance.TextBox_Decimal_KeyPress(sender, e); 
-            }
-            catch (System.Exception ex)
-            {
-                HLog.Instance.WriteLogUI_Error($"textBox_Xoffset_KeyPress异常", ex);
-            }
-        }
     }
 }

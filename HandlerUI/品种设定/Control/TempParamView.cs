@@ -1,5 +1,4 @@
-﻿using EW.Hanlder.Common.Commons;
-using HandlerData.FileOperation;
+﻿using HandlerData.FileOperation;
 using HandlerData.UIData;
 using HandlerLog;
 using HandlerUI.UIOperation;
@@ -17,9 +16,7 @@ namespace HandlerUI.品种设定.Control
             InitializeComponent();
             NLanguage.LanguageHelper.Instance.AddControl(this);
             Init();
-            TextBoxKeyPressHelper.Instance.ProcessControlsRecursive(this);
         }
-
         private void Init() 
         {
             comboBox1.Items.Clear();

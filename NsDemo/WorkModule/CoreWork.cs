@@ -72,8 +72,6 @@ namespace NsDemo.WorkModule
             _procunit.BeforeWarnMessageEventHandler += _procunit_BeforeWarnMessageEventHandler;
             _procunit.AfterWarnMessageEventHandler += _procunit_AfterWarnMessageEventHandler;
             _procunit.BeforeMoveMarginEventHandler += _procunit_BeforeMoveMarginEventHandler;
-            NMessageBox.NMessageBox.setLanguageResourceAssembly(System.Reflection.Assembly.GetExecutingAssembly());
-
         }
         /// <summary>
         /// 获取流程报警信息
@@ -867,7 +865,7 @@ namespace NsDemo.WorkModule
 
             NPoint point1 = new NPoint();
             point1.name = pointName;
-
+            m_motion.GetPoint(stationId, ref point1);
             for (int axis = 0; axis < AxisNumber; axis++)
             {
                 if (Math.Abs(point.pos[axis] - point1.pos[axis]) > Distance) 

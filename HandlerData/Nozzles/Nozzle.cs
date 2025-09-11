@@ -42,7 +42,6 @@ namespace HandlerData.Nozzles
 
         public bool _IsLoad { get; private set; }
 
-
         #region 功能参数
         /// <summary>
         /// 失败跳过次数
@@ -53,7 +52,7 @@ namespace HandlerData.Nozzles
         /// </summary>
         public short _TakeTrayNum { get; set; }
         #endregion
-
+       
 
         public NozzleArray(bool isLoad) 
         {
@@ -69,6 +68,7 @@ namespace HandlerData.Nozzles
             _Col = col;
             _Name = name;
             _Nozzles = new Nozzle[row, col];
+            _LoadCarUse_EnableNozzle = new bool[row, col];
             _TakePutMaterialsInfo = new TakePutMaterialsInfo(row, col);
             InitNozzle();
         }
@@ -85,6 +85,7 @@ namespace HandlerData.Nozzles
                 }
             }
         }
+
         public void ResetAll()
         {
             _TakeFailSkipNum = 0;
@@ -316,6 +317,44 @@ namespace HandlerData.Nozzles
             }
             return count;
         }
+
+        #region 小车放料专用
+
+        #region  用于记录吸嘴禁用前状态 小车放料专用，存在干涉
+        private bool[,] _LoadCarUse_EnableNozzle { get; set; }
+        #endregion
+        /// <summary>
+        /// 给小车放料时使用   小车放料专用，存在干涉
+        /// </summary>
+        /// <param name="colNum"></param>
+        public void EnableNozzlesByCol(short colNum)
+        {
+            for (int row = 0; row < _Row; row++)
+            {
+                for (int col = 0; col < _Col; col++)
+                {
+                    _LoadCarUse_EnableNozzle[row, col] = _Nozzles[row, col]._IsDisabled;
+                }
+            }
+
+            for (int row = 0; row < _Row; row++)
+            {
+                _Nozzles[row, colNum]._IsDisabled = true;
+            }
+        }
+
+        public void RestoreNozzleDisabledStatus()
+        {
+            for (int row = 0; row < _Row; row++)
+            {
+                for (int col = 0; col < _Col; col++)
+                {
+                    _Nozzles[row, col]._IsDisabled = _LoadCarUse_EnableNozzle[row, col];
+                }
+            }
+        }
+
+        #endregion
     }
     /// <summary>
     /// 吸嘴类
@@ -341,7 +380,7 @@ namespace HandlerData.Nozzles
         /// <summary>
         /// true 禁用
         /// </summary>
-        public bool _IsDisabled { get; private set; } = false;
+        public bool _IsDisabled { get; set; } = false;
 
         public Nozzle(string name,short row,short col) 
         {
