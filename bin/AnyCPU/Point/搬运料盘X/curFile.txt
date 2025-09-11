@@ -1,0 +1,5 @@
+﻿[note]
+curPointFile=TrayMoveX
+
+[note]
+curPointFile=TrayMoveX
