@@ -16,6 +16,7 @@ using HandlerData.UIData;
 using HandlerData.Materials;
 using HandlerData.UPHData;
 using System.Linq;
+using NsDemo.料仓;
 
 namespace NsDemo.WorkModule
 {
@@ -2633,7 +2634,11 @@ namespace NsDemo.WorkModule
 
 
             #region =======料仓=======
-
+            _CodeFunctionMap["消息 重置上料料盘为空"] = (NotifyInfo info) =>
+            {
+                TrayManager.GetInstance().m_LoadTray.SetTryAllMaterialStatus(false);
+                return 0;
+            };
             _CodeFunctionMap["消息 进料仓料仓检测逻辑"] = (NotifyInfo info) =>
             {
                 return LoadingTray_Module_进料仓.Instance.Runfun(info);
@@ -2643,24 +2648,34 @@ namespace NsDemo.WorkModule
                 LoadingTray_Module_进料仓.Instance.SetAxisHomeFinish();
                 return 0; 
             };
-            _CodeFunctionMap["消息 设置进料仓流水线速度-"] = (NotifyInfo info) =>
+            _CodeFunctionMap["消息 设置进料仓流水线速度-高速"] = (NotifyInfo info) =>
             {
-                string[] array = info.Name.Split('-');
-                if (array[1] == "高速")
-                {
+          
                     LoadingTray_Module_进料仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.High);
-                }
-                if (array[1] == "中速")
-                {
-                    LoadingTray_Module_进料仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Medium);
-                }
-                if (array[1] == "低速")
-                {
-                    LoadingTray_Module_进料仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Low);
-                }
+                 
                 return 0;
             };
+            _CodeFunctionMap["消息 设置进料仓流水线速度-中速"] = (NotifyInfo info) =>
+            {
+                
+                    LoadingTray_Module_进料仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Medium);
+                
+                return 0;
+            };
+            _CodeFunctionMap["消息 设置进料仓流水线速度-低速"] = (NotifyInfo info) =>
+            {
+           
+                    LoadingTray_Module_进料仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Low);
+                
+                return 0;
+            };
+            _CodeFunctionMap["消息 进料仓敲击料盘"] = (NotifyInfo info) =>
+            {
 
+                LoadingTray_Module_进料仓.Instance.KnockTheTray();
+
+                return 0;
+            };
             _CodeFunctionMap["消息 出空盘仓料仓检测逻辑"] = (NotifyInfo info) =>
             {
                 return OutEmptyTray_Module_出空盘仓.Instance.Runfun(info);
@@ -2670,23 +2685,28 @@ namespace NsDemo.WorkModule
                 OutEmptyTray_Module_出空盘仓.Instance.SetAxisHomeFinish();
                 return 0;
             };
-            _CodeFunctionMap["消息 设置出空盘仓流水线速度-"] = (NotifyInfo info) =>
+            _CodeFunctionMap["消息 设置出空盘仓流水线速度-高速"] = (NotifyInfo info) =>
             {
-                string[] array = info.Name.Split('-');
-                if (array[1] == "高速")
-                {
+ 
                     OutEmptyTray_Module_出空盘仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.High);
-                }
-                if (array[1] == "中速")
-                {
-                    OutEmptyTray_Module_出空盘仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Medium);
-                }
-                if (array[1] == "低速")
-                {
-                    OutEmptyTray_Module_出空盘仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Low);
-                }
+                 
                 return 0;
             };
+            _CodeFunctionMap["消息 设置出空盘仓流水线速度-中速"] = (NotifyInfo info) =>
+            {
+ 
+                    OutEmptyTray_Module_出空盘仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Medium);
+                
+                return 0;
+            };
+            _CodeFunctionMap["消息 设置出空盘仓流水线速度-低速"] = (NotifyInfo info) =>
+            {
+ 
+                    OutEmptyTray_Module_出空盘仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Low);
+               
+                return 0;
+            };
+
             _CodeFunctionMap["消息 进空盘仓料仓检测逻辑"] = (NotifyInfo info) =>
             {
                 return INEmptyTray_Module_进空盘仓.Instance.Runfun(info);
@@ -2696,24 +2716,23 @@ namespace NsDemo.WorkModule
                 INEmptyTray_Module_进空盘仓.Instance.SetAxisHomeFinish();
                 return 0;
             };
-            _CodeFunctionMap["消息 设置进空盘仓流水线速度-"] = (NotifyInfo info) =>
+            _CodeFunctionMap["消息 设置进空盘仓流水线速度-高速"] = (NotifyInfo info) =>
             {
-                string[] array = info.Name.Split('-');
-                if (array[1] == "高速")
-                {
+ 
                     INEmptyTray_Module_进空盘仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.High);
-                }
-                if (array[1] == "中速")
-                {
-                    INEmptyTray_Module_进空盘仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Medium);
-                }
-                if (array[1] == "低速")
-                {
-                    INEmptyTray_Module_进空盘仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Low);
-                }
+                
                 return 0;
             };
-
+            _CodeFunctionMap["消息 设置进空盘仓流水线速度-中速"] = (NotifyInfo info) =>
+            {
+                    INEmptyTray_Module_进空盘仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Medium);               
+                return 0;
+            };
+            _CodeFunctionMap["消息 设置进空盘仓流水线速度-低速"] = (NotifyInfo info) =>
+            {                             
+                    INEmptyTray_Module_进空盘仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Low);              
+                return 0;
+            };
             _CodeFunctionMap["消息 Auto1盘仓料仓检测逻辑"] = (NotifyInfo info) =>
             {
                 return AutoTray_Module_Auto1仓.Instance.Runfun(info);
@@ -2723,23 +2742,93 @@ namespace NsDemo.WorkModule
                 AutoTray_Module_Auto1仓.Instance.SetAxisHomeFinish();
                 return 0;
             };
-            _CodeFunctionMap["消息 设置Auto1盘仓流水线速度-"] = (NotifyInfo info) =>
+            _CodeFunctionMap["消息 设置Auto1盘仓流水线速度-高速"] = (NotifyInfo info) =>
             {
-                string[] array = info.Name.Split('-');
-                if (array[1] == "高速")
-                {
-                    AutoTray_Module_Auto1仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.High);
-                }
-                if (array[1] == "中速")
-                {
-                    AutoTray_Module_Auto1仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Medium);
-                }
-                if (array[1] == "低速")
-                {
-                    AutoTray_Module_Auto1仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Low);
-                }
+                    AutoTray_Module_Auto1仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.High);               
                 return 0;
             };
+            _CodeFunctionMap["消息 设置Auto1盘仓流水线速度-中速"] = (NotifyInfo info) =>
+            {
+                    AutoTray_Module_Auto1仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Medium);              
+                return 0;
+            };
+            _CodeFunctionMap["消息 设置Auto1盘仓流水线速度-低速"] = (NotifyInfo info) =>
+            {
+                    AutoTray_Module_Auto1仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Low);             
+                return 0;
+            };
+            _CodeFunctionMap["消息 Auto1盘仓敲击料盘"] = (NotifyInfo info) =>
+            {
+
+                AutoTray_Module_Auto1仓.Instance.KnockTheTray();
+
+                return 0;
+            };
+            _CodeFunctionMap["消息 Auto2盘仓料仓检测逻辑"] = (NotifyInfo info) =>
+            {
+                return AutoTray_Module_Auto2仓.Instance.Runfun(info);
+            };
+            _CodeFunctionMap["消息 设置Auto2盘仓初始化完成"] = (NotifyInfo info) =>
+            {
+                AutoTray_Module_Auto2仓.Instance.SetAxisHomeFinish();
+                return 0;
+            };
+            _CodeFunctionMap["消息 设置Auto2盘仓流水线速度-高速"] = (NotifyInfo info) =>
+            {
+                AutoTray_Module_Auto2仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.High);
+                return 0;
+            };
+            _CodeFunctionMap["消息 设置Auto2盘仓流水线速度-中速"] = (NotifyInfo info) =>
+            {
+                AutoTray_Module_Auto2仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Medium);
+                return 0;
+            };
+            _CodeFunctionMap["消息 设置Auto2盘仓流水线速度-低速"] = (NotifyInfo info) =>
+            {
+                AutoTray_Module_Auto2仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Low);
+                return 0;
+            };
+            _CodeFunctionMap["消息 Auto2盘仓敲击料盘"] = (NotifyInfo info) =>
+            {
+
+                AutoTray_Module_Auto2仓.Instance.KnockTheTray();
+
+                return 0;
+            };
+            _CodeFunctionMap["消息 Auto3盘仓料仓检测逻辑"] = (NotifyInfo info) =>
+            {
+                return AutoTray_Module_Auto3仓.Instance.Runfun(info);
+            };
+            _CodeFunctionMap["消息 设置Auto3盘仓初始化完成"] = (NotifyInfo info) =>
+            {
+                AutoTray_Module_Auto3仓.Instance.SetAxisHomeFinish();
+                return 0;
+            };
+            _CodeFunctionMap["消息 设置Auto3盘仓流水线速度-高速"] = (NotifyInfo info) =>
+            {
+                AutoTray_Module_Auto3仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.High);
+                return 0;
+            };
+            _CodeFunctionMap["消息 设置Auto3盘仓流水线速度-中速"] = (NotifyInfo info) =>
+            {
+                AutoTray_Module_Auto3仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Medium);
+                return 0;
+            };
+            _CodeFunctionMap["消息 设置Auto3盘仓流水线速度-低速"] = (NotifyInfo info) =>
+            {
+                AutoTray_Module_Auto3仓.Instance.SetSpeed(BaseTrayModule.SpeedMode.Low);
+                return 0;
+            };
+            _CodeFunctionMap["消息 Auto3盘仓敲击料盘"] = (NotifyInfo info) =>
+            {
+
+                AutoTray_Module_Auto3仓.Instance.KnockTheTray();
+
+                return 0;
+            };
+
+
+
 
 
             #endregion

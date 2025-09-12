@@ -154,44 +154,44 @@ namespace NsDemo.料仓
         /// <summary>
         /// 流水线高速 时的速度
         /// </summary>
-        public int HighSpeed { get; set; }
+        public int HighSpeed { get; set; } = 50;
         /// <summary>
         /// 流水线高速 时的加速度
         /// </summary>
-        public int HighAcc { get; set; }
+        public int HighAcc { get; set; } = 50;
         /// <summary>
         ///  流水线高速 时的减速度
         /// </summary>
         /// 
-        public int HighDec { get; set; }
+        public int HighDec { get; set; } = 50;
 
         /// <summary>
         /// 流水线中速 时的速度
         /// </summary>
-        public int MediumSpeed { get; set; }
+        public int MediumSpeed { get; set; } = 25;
         /// <summary>
         /// 流水线中速 时的加速度
         /// </summary>
-        public int MediumAcc { get; set; }
+        public int MediumAcc { get; set; } = 25;
         /// <summary>
         ///  流水线中速 时的减速度
         /// </summary>
         /// 
-        public int MediumDec { get; set; }
+        public int MediumDec { get; set; } = 25;
 
         /// <summary>
         /// 流水线低速 时的速度
         /// </summary>
-        public int LowSpeed { get; set; }
+        public int LowSpeed { get; set; } = 5;
         /// <summary>
         /// 流水线低速 时的加速度
         /// </summary>
-        public int LowAcc { get; set; }
+        public int LowAcc { get; set; } = 5;
         /// <summary>
         ///  流水线低速 时的减速度
         /// </summary>
         /// 
-        public int LowDec { get; set; }
+        public int LowDec { get; set; } = 5;
 
         public enum SpeedMode
         {
@@ -209,7 +209,7 @@ namespace NsDemo.料仓
         /// <param name="mode"></param>
         public void SetSpeed(SpeedMode mode)
         {
-            short id = m_motion.GetStationIDByName("进空盘仓流水线");
+            short id = m_motion.GetStationIDByName(LineName);
             if (mode == SpeedMode.High)
             {
                 m_motion.SetSpeed(id, HighSpeed, HighAcc, HighDec);
