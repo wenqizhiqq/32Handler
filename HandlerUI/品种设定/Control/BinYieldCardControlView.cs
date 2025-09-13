@@ -1,5 +1,4 @@
-﻿using EW.Hanlder.Common.Commons;
-using HandlerData.FileOperation;
+﻿using HandlerData.FileOperation;
 using HandlerLog;
 using HandlerUI.UIOperation;
 using System;
@@ -14,7 +13,6 @@ namespace HandlerUI.品种设定.Control
             InitializeComponent();
             NLanguage.LanguageHelper.Instance.AddControl(this);
             InitData();
-            TextBoxKeyPressHelper.Instance.ProcessControlsRecursive(this);
         }
         private void InitData()
         {
@@ -30,6 +28,6 @@ namespace HandlerUI.品种设定.Control
             HandlerInfo.Instance.SaveVarietySettingInfo();
             HLog.Instance.WriteLogUI($" 点击了 Bin良率卡控 应用 按钮");
         }
-
+       
     }
 }

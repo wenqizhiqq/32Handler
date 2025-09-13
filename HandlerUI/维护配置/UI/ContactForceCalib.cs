@@ -1,5 +1,4 @@
-﻿using EW.Hanlder.Common.Commons;
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -24,16 +23,6 @@ namespace HandlerUI.维护配置.UI
         {
             Hide();
             e.Cancel = true;
-        }
-
-        private void textBox1_KeyPress(object sender, KeyPressEventArgs e)
-        {
-            TextBoxKeyPressHelper.Instance.TextBox_NumberKeyPress(sender, e);
-        }
-
-        private void textBox3_KeyPress(object sender, KeyPressEventArgs e)
-        {
-            TextBoxKeyPressHelper.Instance.TextBox_DecimalKeyPress(sender, e);
         }
     }
 }

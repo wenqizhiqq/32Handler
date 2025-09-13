@@ -28,7 +28,6 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(TrayDefinition));
             this.trayDefinitionView1 = new HandlerUI.品种设定.Control.TrayDefinitionView();
             this.SuspendLayout();
             // 
@@ -49,20 +48,20 @@
             this.trayDefinitionView1.Dock = System.Windows.Forms.DockStyle.Fill;
             this.trayDefinitionView1.Location = new System.Drawing.Point(0, 0);
             this.trayDefinitionView1.Name = "trayDefinitionView1";
-            this.trayDefinitionView1.Size = new System.Drawing.Size(709, 471);
+            this.trayDefinitionView1.Size = new System.Drawing.Size(740, 478);
             this.trayDefinitionView1.TabIndex = 0;
             // 
             // TrayDefinition
             // 
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
-            this.ClientSize = new System.Drawing.Size(709, 471);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 12F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(740, 478);
             this.Controls.Add(this.trayDefinitionView1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.MaximizeBox = false;
             this.MinimizeBox = false;
             this.Name = "TrayDefinition";
-            this.Text = "料盘设定";
+            this.Text = "TrayDefinition";
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.TrayDefinition_FormClosing);
             this.ResumeLayout(false);
 

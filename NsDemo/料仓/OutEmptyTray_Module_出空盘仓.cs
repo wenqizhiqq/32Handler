@@ -80,8 +80,6 @@ namespace NsDemo.料仓
                 _isWaitForTray = false;
             }
 
-
-
             if (
                 (sensor_检测3 == 1 || sensor_检测4 == 1) &&
                  sensor_感应2 == 0 &&
@@ -344,7 +342,8 @@ namespace NsDemo.料仓
         }
         private bool isFirstInit = false;
         private void initModule()
-        {
+        {    
+            LineName = "出空盘仓流水线";
             if (isFirstInit)
             {
                 return;

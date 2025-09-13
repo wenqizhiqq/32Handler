@@ -1426,7 +1426,7 @@
           <axisCount Type="Int16" Value="0" />
           <timeOut Type="Int32" Value="120000" />
           <bCheckArrive Type="Boolean" Value="True" />
-          <velAddr Type="Int32" Value="126" />
+          <velAddr Type="Int32" Value="128" />
           <velAddrName Type="String" Value="前后检测-软接触速度" />
           <accAddr Type="Int32" Value="-1" />
           <accAddrName Type="String" Value="90" />
@@ -1569,7 +1569,7 @@
           <axisCount Type="Int16" Value="0" />
           <timeOut Type="Int32" Value="120000" />
           <bCheckArrive Type="Boolean" Value="True" />
-          <velAddr Type="Int32" Value="126" />
+          <velAddr Type="Int32" Value="128" />
           <velAddrName Type="String" Value="前后检测-软接触速度" />
           <accAddr Type="Int32" Value="-1" />
           <accAddrName Type="String" Value="90" />
@@ -2291,7 +2291,7 @@
           <axisCount Type="Int16" Value="0" />
           <timeOut Type="Int32" Value="120000" />
           <bCheckArrive Type="Boolean" Value="True" />
-          <velAddr Type="Int32" Value="126" />
+          <velAddr Type="Int32" Value="128" />
           <velAddrName Type="String" Value="前后检测-软接触速度" />
           <accAddr Type="Int32" Value="-1" />
           <accAddrName Type="String" Value="" />
@@ -3013,7 +3013,7 @@
           <axisCount Type="Int16" Value="0" />
           <timeOut Type="Int32" Value="120000" />
           <bCheckArrive Type="Boolean" Value="True" />
-          <velAddr Type="Int32" Value="126" />
+          <velAddr Type="Int32" Value="128" />
           <velAddrName Type="String" Value="前后检测-软接触速度" />
           <accAddr Type="Int32" Value="-1" />
           <accAddrName Type="String" Value="90" />
@@ -3156,7 +3156,7 @@
           <axisCount Type="Int16" Value="0" />
           <timeOut Type="Int32" Value="120000" />
           <bCheckArrive Type="Boolean" Value="True" />
-          <velAddr Type="Int32" Value="126" />
+          <velAddr Type="Int32" Value="128" />
           <velAddrName Type="String" Value="前后检测-软接触速度" />
           <accAddr Type="Int32" Value="-1" />
           <accAddrName Type="String" Value="" />

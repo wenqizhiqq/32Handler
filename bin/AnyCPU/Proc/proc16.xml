@@ -84,7 +84,7 @@
         </Index1>
         <Index2 Type="NProcUnit.N74IfJump, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <jumpAddr Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
-            <Index1 Type="Int32" Value="109" />
+            <Index1 Type="Int32" Value="111" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -100,7 +100,7 @@
             <Index6 Type="Int32" Value="0" />
           </characA>
           <plimitA Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
-            <Index1 Type="Int32" Value="108" />
+            <Index1 Type="Int32" Value="110" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -425,7 +425,7 @@
             <Index6 Type="String" Value="" />
           </offsetAddrrList>
           <offsetListAddr Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
-            <Index1 Type="Int32" Value="103" />
+            <Index1 Type="Int32" Value="105" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -434,11 +434,11 @@
           </offsetListAddr>
           <axisCount Type="Int16" Value="1" />
           <bCheckArrive Type="Boolean" Value="False" />
-          <velAddr Type="Int32" Value="104" />
+          <velAddr Type="Int32" Value="106" />
           <velAddrName Type="String" Value="震动速度" />
-          <accAddr Type="Int32" Value="105" />
+          <accAddr Type="Int32" Value="107" />
           <accAddrName Type="String" Value="震动加减速度" />
-          <decAddr Type="Int32" Value="105" />
+          <decAddr Type="Int32" Value="107" />
           <decAddrName Type="String" Value="震动加减速度" />
           <instctType Type="NProcUnit.ActionTypeList, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="3" />
           <typeName Type="String" Value="偏移量" />
@@ -539,11 +539,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index3>
         <Index4 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="103" />
+          <orcAddr Type="Int32" Value="105" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="103" />
+          <objAddr Type="Int32" Value="105" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="后震动距离" />
           <_setAddrName Type="String" Value="" />
@@ -649,7 +649,7 @@
             <Index6 Type="String" Value="" />
           </offsetAddrrList>
           <offsetListAddr Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
-            <Index1 Type="Int32" Value="103" />
+            <Index1 Type="Int32" Value="105" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -658,11 +658,11 @@
           </offsetListAddr>
           <axisCount Type="Int16" Value="1" />
           <bCheckArrive Type="Boolean" Value="False" />
-          <velAddr Type="Int32" Value="104" />
+          <velAddr Type="Int32" Value="106" />
           <velAddrName Type="String" Value="震动速度" />
-          <accAddr Type="Int32" Value="105" />
+          <accAddr Type="Int32" Value="107" />
           <accAddrName Type="String" Value="震动加减速度" />
-          <decAddr Type="Int32" Value="105" />
+          <decAddr Type="Int32" Value="107" />
           <decAddrName Type="String" Value="震动加减速度" />
           <instctType Type="NProcUnit.ActionTypeList, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="3" />
           <typeName Type="String" Value="偏移量" />
@@ -763,11 +763,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index5>
         <Index6 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="103" />
+          <orcAddr Type="Int32" Value="105" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="103" />
+          <objAddr Type="Int32" Value="105" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="后震动距离" />
           <_setAddrName Type="String" Value="" />
@@ -842,11 +842,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index6>
         <Index7 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="109" />
+          <orcAddr Type="Int32" Value="111" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="109" />
+          <objAddr Type="Int32" Value="111" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="后单次当前震动次数" />
           <_setAddrName Type="String" Value="" />
@@ -1134,11 +1134,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index1>
         <Index2 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="109" />
+          <orcAddr Type="Int32" Value="111" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="109" />
+          <objAddr Type="Int32" Value="111" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="后单次当前震动次数" />
           <_setAddrName Type="String" Value="" />

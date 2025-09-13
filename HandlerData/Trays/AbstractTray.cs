@@ -176,7 +176,7 @@ namespace HandlerData.Trays
         /// <param name="type"></param>
         /// <param name="nozzleArray"></param>
         /// <returns></returns>
-        protected bool AutoSwitchPutMaterials(TakeMaterialsType type, NozzleArray nozzleArray)
+        protected virtual bool AutoSwitchPutMaterials(TakeMaterialsType type, NozzleArray nozzleArray)
         {
             TakeMaterialsType initialType = type;
             _CurTakePutMaterialType = type;
@@ -203,7 +203,7 @@ namespace HandlerData.Trays
         /// <param name="type"></param>
         /// <param name="nozzleArray"></param>
         /// <returns></returns>
-        private bool TryPutMaterial(TakeMaterialsType type, NozzleArray nozzleArray)
+        protected bool TryPutMaterial(TakeMaterialsType type, NozzleArray nozzleArray)
         {
             nozzleArray.ResetAll();
             switch (type)
@@ -708,9 +708,9 @@ namespace HandlerData.Trays
                                                                 $"Sn:{_Materials[trayStartRow, TrayStartCol]._MaterialInfo._Sn} " +
                                                                 $"被吸嘴 {nozzleArray._Nozzles[NozzleStartRow, nozzleCol]._Name} " +
                                                                 $"放在 第{trayStartRow} 行 第{TrayStartCol}列 ");
-                            return true;
                         }
                     }
+                    return true;
                 }
                 return false;
             }
@@ -966,7 +966,6 @@ namespace HandlerData.Trays
             short count = 0;
             try
             {
-
                 for (int trayRow = trayStartRow, nozzleRow = 0; nozzleRow < nozzleArray._Row && trayRow < _Row; trayRow += _TrayNozzleRowOffset, nozzleRow++) 
                 {
                     if (trayRow >= _Row) return count;
@@ -1130,13 +1129,13 @@ namespace HandlerData.Trays
         {
             if (isLoadNozzleArray)
             {
-                m_reg.SetDValue("上料取料Y方向补偿", -NozzleStartRow * _ColOffset * _TrayNozzleRowOffset); //方向根据实际情况调整
-                m_reg.SetDValue("上料取料X方向补偿", -NozzleStartCol * _RowOffset);//方向根据实际情况调整
+                m_reg.SetDValue("上料取料Y方向补偿", -NozzleStartRow * _RowOffset * _TrayNozzleRowOffset); //方向根据实际情况调整
+                m_reg.SetDValue("上料取料X方向补偿", -NozzleStartCol * _ColOffset);//方向根据实际情况调整
             }
             else 
             {
-                m_reg.SetDValue("下料取料Y方向补偿", -NozzleStartRow * _ColOffset * _TrayNozzleRowOffset); //方向根据实际情况调整
-                m_reg.SetDValue("下料取料X方向补偿", -NozzleStartCol * _RowOffset);//方向根据实际情况调整
+                m_reg.SetDValue("下料取料Y方向补偿", -NozzleStartRow *  _RowOffset * _TrayNozzleRowOffset); //方向根据实际情况调整
+                m_reg.SetDValue("下料取料X方向补偿", -NozzleStartCol * _ColOffset);//方向根据实际情况调整
             }
         }
         /// <summary>
@@ -1203,6 +1202,8 @@ namespace HandlerData.Trays
         protected void CheckTakeCount(NozzleArray nozzleArray)
         {
             int curTakeNum = nozzleArray.GetNozzleMaterialCount() + nozzleArray._TakePutMaterialsInfo._OperationCount;
+
+
             if (curTakeNum <= nozzleArray._TakePutMaterialsInfo._MaxTakeNum || nozzleArray._TakePutMaterialsInfo._MaxTakeNum == -1)  return;
             for (int row = nozzleArray._TakePutMaterialsInfo._OperationNozzleMark.GetLength(0) - 1; row >= 0; row--) 
             {

@@ -1,2 +1,2 @@
 [note]
-curPointFile=下料
+curPointFile=ULoadVDXYPt

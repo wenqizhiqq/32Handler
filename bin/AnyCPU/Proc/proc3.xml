@@ -377,8 +377,8 @@
             <Index3 Type="Int32" Value="6" />
             <Index4 Type="Int32" Value="7" />
           </ptIndex>
-          <addrRow Type="Int32" Value="25" />
-          <addrColm Type="Int32" Value="24" />
+          <addrRow Type="Int32" Value="27" />
+          <addrColm Type="Int32" Value="26" />
           <strRow Type="String" Value="上料料盘列数" />
           <strColm Type="String" Value="上料料盘行数" />
           <planetid Type="Int16" Value="0" />
@@ -605,7 +605,7 @@
           <stationID Type="Int16" Value="0" />
           <stationName Type="String" Value="上料XY工站" />
           <posID Type="Int32" Value="0" />
-          <posIDAddr Type="Int32" Value="53" />
+          <posIDAddr Type="Int32" Value="55" />
           <posIDAddrName Type="String" Value="上料模组走料盘点位置" />
           <palletID Type="Int16" Value="0" />
           <palletIDAddr Type="Int32" Value="-1" />
@@ -616,7 +616,7 @@
           <posYOffset Type="Double" Value="0" />
           <posYOffsetAddr Type="Int32" Value="15" />
           <posYOffsetAddrName Type="String" Value="上料取料Y方向补偿" />
-          <noWait Type="Boolean" Value="False" />
+          <noWait Type="Boolean" Value="True" />
           <dir Type="Boolean" Value="True" />
           <instctType Type="NProcUnit.ActionTypeList, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="9" />
           <typeName Type="String" Value="走料盘点" />
@@ -2618,11 +2618,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index4>
         <Index5 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="95" />
+          <orcAddr Type="Int32" Value="97" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="95" />
+          <objAddr Type="Int32" Value="97" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="结盘" />
           <_setAddrName Type="String" Value="" />

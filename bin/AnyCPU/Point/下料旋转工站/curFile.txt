@@ -1,2 +1,2 @@
 [note]
-curPointFile=下料旋转工站
+curPointFile=ULoadRotate

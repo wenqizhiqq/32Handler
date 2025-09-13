@@ -2540,11 +2540,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index8>
         <Index9 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="48" />
+          <orcAddr Type="Int32" Value="50" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="48" />
+          <objAddr Type="Int32" Value="50" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="上料料盘状态" />
           <_setAddrName Type="String" Value="" />

@@ -11,6 +11,7 @@ namespace HandlerData.Trays
     {
         public RotateTray()
         {
+            _TrayNozzleColOffset = 1;
         }
 
         public override bool PutMaterial(NozzleArray nozzleArray)

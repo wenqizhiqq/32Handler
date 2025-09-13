@@ -252,6 +252,7 @@ namespace NsDemo.料仓
         private bool isFirstInit = false;
         private void initModule()
         {
+            LineName = "进空盘仓流水线";
             if (isFirstInit)
             {
                 return;

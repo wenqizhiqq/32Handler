@@ -23,13 +23,11 @@ namespace HandlerUI.品种设定.Control
             Init();
             languageChanged();
         }
-
         public void SetLanguage(string lang)
         {
             NLanguage.LanguageHelper.Instance.SetContainerControlLanguage(System.Reflection.Assembly.GetExecutingAssembly(), "Language.品种设定", this);
             languageChanged();
         }
-
         private string GetResxString(string key)
         {
             return NLanguage.LanguageHelper.Instance.GetString(System.Reflection.Assembly.GetExecutingAssembly(), "Language.品种设定", GetType().Name, key);
@@ -66,7 +64,8 @@ namespace HandlerUI.品种设定.Control
             ///更新取料类型
            
         }
-         
+
+
         private void Init()
         {
             try
@@ -104,7 +103,6 @@ namespace HandlerUI.品种设定.Control
             }
 
         }
-
         private void OnCopyTray(string type)
         {
             try
@@ -121,7 +119,6 @@ namespace HandlerUI.品种设定.Control
             }
           
         }
-
         private TrayType GetCurrentTabTrayType()
         {
             switch (tabControl1.SelectedIndex)
@@ -132,7 +129,6 @@ namespace HandlerUI.品种设定.Control
                 default: return null;
             }
         }
-
         private TrayType GetTargetTrayType(string type)
         {
             switch (type)
@@ -143,7 +139,6 @@ namespace HandlerUI.品种设定.Control
                 default: return null;
             }
         }
-
         private void InitDataGridViewStyle()
         {
             try
@@ -171,7 +166,6 @@ namespace HandlerUI.品种设定.Control
             }
 
         }
-
         private void InitDataGridViewData(TraySetting[] traySetting)
         {
             try
@@ -188,7 +182,6 @@ namespace HandlerUI.品种设定.Control
                 HLog.Instance.WriteLogUI_Error($"品种设定  料盘 料盘定义  初始化数据表格数据失败", ex);
             }
         }
-
         private void dataGridView_TrayDef_CellClick(object sender, DataGridViewCellEventArgs e)
         {
             try
@@ -238,7 +231,6 @@ namespace HandlerUI.品种设定.Control
             }
 
         }
-
         /// <summary>
         /// 绑定配方改变
         /// </summary>
@@ -247,7 +239,6 @@ namespace HandlerUI.品种设定.Control
         {
             subscribe(InitData);
         }
-
         private void InitData()
         {
             try
@@ -395,14 +386,14 @@ namespace HandlerUI.品种设定.Control
             m_reg.SetDValue("温度盘行数", info._HeatRefrigeraPanel._TrayRow);
             m_reg.SetDValue("温度盘列数", info._HeatRefrigeraPanel._TrayCol);
 
-            m_reg.SetDValue("OK下料盘行数", info._Auto1Tray._TrayTypeInfo._TrayRow);
-            m_reg.SetDValue("OK下料盘列数", info._Auto1Tray._TrayTypeInfo._TrayCol);
+            m_reg.SetDValue("Auto1下料盘行数", info._Auto1Tray._TrayTypeInfo._TrayRow);
+            m_reg.SetDValue("Auto1下料盘列数", info._Auto1Tray._TrayTypeInfo._TrayCol);
 
-            m_reg.SetDValue("NG1下料盘行数", info._Auto2Tray._TrayTypeInfo._TrayRow);
-            m_reg.SetDValue("NG1下料盘列数", info._Auto2Tray._TrayTypeInfo._TrayCol);
+            m_reg.SetDValue("Auto2下料盘行数", info._Auto2Tray._TrayTypeInfo._TrayRow);
+            m_reg.SetDValue("Auto2下料盘列数", info._Auto2Tray._TrayTypeInfo._TrayCol);
 
-            m_reg.SetDValue("NG2下料盘行数", info._Auto3Tray._TrayTypeInfo._TrayRow);
-            m_reg.SetDValue("NG2下料盘列数", info._Auto3Tray._TrayTypeInfo._TrayCol);
+            m_reg.SetDValue("Auto3下料盘行数", info._Auto3Tray._TrayTypeInfo._TrayRow);
+            m_reg.SetDValue("Auto2下料盘列数", info._Auto3Tray._TrayTypeInfo._TrayCol);
 
             m_reg.SetDValue("FIX1下料盘行数", info._Fix1Tray._TrayTypeInfo._TrayRow);
             m_reg.SetDValue("FIX1下料盘列数", info._Fix1Tray._TrayTypeInfo._TrayCol);

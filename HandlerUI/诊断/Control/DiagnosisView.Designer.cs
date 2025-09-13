@@ -50,7 +50,7 @@
             this.tabControl1.Location = new System.Drawing.Point(0, 0);
             this.tabControl1.Name = "tabControl1";
             this.tabControl1.SelectedIndex = 0;
-            this.tabControl1.Size = new System.Drawing.Size(1106, 623);
+            this.tabControl1.Size = new System.Drawing.Size(929, 520);
             this.tabControl1.TabIndex = 0;
             // 
             // tabPage2
@@ -59,7 +59,7 @@
             this.tabPage2.Location = new System.Drawing.Point(4, 22);
             this.tabPage2.Name = "tabPage2";
             this.tabPage2.Padding = new System.Windows.Forms.Padding(3);
-            this.tabPage2.Size = new System.Drawing.Size(1098, 597);
+            this.tabPage2.Size = new System.Drawing.Size(921, 494);
             this.tabPage2.TabIndex = 1;
             this.tabPage2.Text = "上料臂";
             this.tabPage2.UseVisualStyleBackColor = true;
@@ -86,7 +86,7 @@
             this.diag_LoadULoadArm_LoadArm.Dock = System.Windows.Forms.DockStyle.Fill;
             this.diag_LoadULoadArm_LoadArm.Location = new System.Drawing.Point(3, 3);
             this.diag_LoadULoadArm_LoadArm.Name = "diag_LoadULoadArm_LoadArm";
-            this.diag_LoadULoadArm_LoadArm.Size = new System.Drawing.Size(1092, 591);
+            this.diag_LoadULoadArm_LoadArm.Size = new System.Drawing.Size(915, 488);
             this.diag_LoadULoadArm_LoadArm.TabIndex = 0;
             // 
             // tabPage3
@@ -95,7 +95,7 @@
             this.tabPage3.Location = new System.Drawing.Point(4, 22);
             this.tabPage3.Name = "tabPage3";
             this.tabPage3.Padding = new System.Windows.Forms.Padding(3);
-            this.tabPage3.Size = new System.Drawing.Size(1098, 597);
+            this.tabPage3.Size = new System.Drawing.Size(921, 494);
             this.tabPage3.TabIndex = 2;
             this.tabPage3.Text = "下料臂";
             this.tabPage3.UseVisualStyleBackColor = true;
@@ -122,7 +122,7 @@
             this.diag_LoadULoadArm_ULoadArm.Dock = System.Windows.Forms.DockStyle.Fill;
             this.diag_LoadULoadArm_ULoadArm.Location = new System.Drawing.Point(3, 3);
             this.diag_LoadULoadArm_ULoadArm.Name = "diag_LoadULoadArm_ULoadArm";
-            this.diag_LoadULoadArm_ULoadArm.Size = new System.Drawing.Size(1092, 591);
+            this.diag_LoadULoadArm_ULoadArm.Size = new System.Drawing.Size(915, 488);
             this.diag_LoadULoadArm_ULoadArm.TabIndex = 0;
             // 
             // tabPage4
@@ -130,7 +130,7 @@
             this.tabPage4.Controls.Add(this.testArea1);
             this.tabPage4.Location = new System.Drawing.Point(4, 22);
             this.tabPage4.Name = "tabPage4";
-            this.tabPage4.Size = new System.Drawing.Size(1098, 597);
+            this.tabPage4.Size = new System.Drawing.Size(921, 494);
             this.tabPage4.TabIndex = 3;
             this.tabPage4.Text = "测试区域";
             this.tabPage4.UseVisualStyleBackColor = true;
@@ -140,7 +140,7 @@
             this.testArea1.Dock = System.Windows.Forms.DockStyle.Fill;
             this.testArea1.Location = new System.Drawing.Point(0, 0);
             this.testArea1.Name = "testArea1";
-            this.testArea1.Size = new System.Drawing.Size(1098, 597);
+            this.testArea1.Size = new System.Drawing.Size(921, 494);
             this.testArea1.TabIndex = 0;
             // 
             // DiagnosisView
@@ -149,7 +149,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.Controls.Add(this.tabControl1);
             this.Name = "DiagnosisView";
-            this.Size = new System.Drawing.Size(1106, 623);
+            this.Size = new System.Drawing.Size(929, 520);
             this.tabControl1.ResumeLayout(false);
             this.tabPage2.ResumeLayout(false);
             this.tabPage3.ResumeLayout(false);

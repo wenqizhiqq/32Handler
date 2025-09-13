@@ -4,6 +4,7 @@ using NProcUnit;
 using NVarConfig;
 using System;
 using System.Collections.Generic;
+using System.Diagnostics;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -12,7 +13,64 @@ namespace NsDemo.料仓
 {
     public class TransferTray_搬运料盘X
     {
+
         #region   对外参数
+        #region  ===================UI参数======================
+        /// <summary>
+        /// 对应于金海通的参数
+        /// </summary>
+        // 1. 真空检查时间 / 抓盘确认时间 料盘搬运臂机构抓盘完成的确认时间
+        public int VacuumCheckTime { get; set; } = 50;
+        // 2. 真空释放时间 / 放盘确认时间 料盘搬运臂机构放盘完成的确认时间
+        public int VacuumReleaseTime { get; set; }
+        // 3. 空吸取超时 / 抓盘失败超时 抓盘失败超时检测的时间设定
+        private int _EmptySuctionTimeout;
+        public int EmptySuctionTimeout
+        {
+            get { return _EmptySuctionTimeout; }
+            set { _EmptySuctionTimeout = value; m_reg.SetDValue("空吸取超时/抓盘失败超时", value); }
+        }
+        #endregion
+
+
+
+
+        /// <summary>
+        ///  料盘搬运臂机构   放盘完成的确认时间
+        /// </summary>
+        public void VacuumReleaseTime_Check()
+        {
+            bool isOK = IO_Input_Sensor.CheckSignalStableForDuration(
+                new List<string> { "料盘搬运夹爪-" },
+                new List<int> { 1 },
+                (P) => { return m_motion.ReadIO(P); },
+                VacuumCheckTime
+                );
+            if (!isOK)
+            {
+                AddAlarmTip?.Invoke("料盘搬运夹爪松开料盘失败");
+            }
+        }
+
+
+        /// <summary>
+        /// 料盘搬运臂机构    抓盘完成的确认时间
+        /// </summary>
+        public void VacuumCheckTime_Check()
+        {
+            bool isOK = IO_Input_Sensor.CheckSignalStableForDuration(
+                new List<string> { "料盘搬运夹爪有无感应", "料盘搬运夹爪+" },
+                new List<int> { 1, 1 },
+                (P) => { return m_motion.ReadIO(P); },
+                VacuumCheckTime
+                );
+            if (!isOK)
+            {
+                AddAlarmTip?.Invoke("料盘搬运夹爪夹紧料盘失败");
+            }
+        }
+
+
         private int WaitMsTime = 5000;
         /// <summary>
         /// 搬运X等待模组回复  是否取盘完成信息
@@ -60,6 +118,8 @@ namespace NsDemo.料仓
                 default: {  break; }
             }
         }
+
+
         /// <summary>
         /// 搬运X等待模组回复  是否放盘完成信息
         /// </summary>
@@ -128,6 +188,8 @@ namespace NsDemo.料仓
                 default: { break; }
             }
         }
+
+
         /// <summary>
         /// 设置料盘去向
         /// </summary>
@@ -145,6 +207,82 @@ namespace NsDemo.料仓
                 default:         { CurTray_NextPos = Tray_NextPosition.UnKnow; break; }
             }          
         }
+
+
+        /// <summary>
+        /// 上料XY模组是否在左工作区
+        /// </summary>
+        /// <returns></returns>
+        public bool isStation_上料XY在上料区()
+        {
+            NPoint point = new NPoint();
+            point.index = -1;
+            short id = m_motion.GetStationIDByName("上料XY工站");
+            m_motion.GetPoint(id, ref point);
+            double CurPos = point.pos[0];
+
+            NPoint Cur_RightPos = new NPoint();
+            Cur_RightPos.name = "搬运X避让安全点";
+            m_motion.GetPoint(id, ref Cur_RightPos);
+            double pos1 = Cur_RightPos.pos[0];
+
+            if (CurPos > pos1)
+            {
+                return false;
+            }
+            return true;
+
+        }
+
+
+        /// <summary>
+        /// 下料XY模组是否在右工作区
+        /// </summary>
+        /// <returns></returns>
+        public bool isStation_下料XY在下料区()
+        {
+            NPoint point = new NPoint();
+            point.index = -1;
+            short id = m_motion.GetStationIDByName("下料XY工站");
+            m_motion.GetPoint(id, ref point);
+            double CurPos = point.pos[0];
+
+            NPoint Cur_RightPos = new NPoint();
+            Cur_RightPos.name = "搬运X避让安全点";
+            m_motion.GetPoint(id, ref Cur_RightPos);
+            double pos1 = Cur_RightPos.pos[0];
+
+            if (CurPos > pos1)
+            {
+                return false;
+            }
+            return true;
+
+        }
+
+
+        public void SetTray_NextPosition_AfterTakenINEmptyTray()
+        {
+            if (AutoTray_Module_Auto1仓.Instance.isAskForNewTray == true)
+            {//如果Auto1要盘  到Auto1放盘
+                SetTray_NextPosition("Auto1仓");
+            }
+            else if (AutoTray_Module_Auto2仓.Instance.isAskForNewTray == true)
+            {//如果Auto2要盘  到Auto2放盘
+                SetTray_NextPosition("Auto2仓");
+            }
+            else if (AutoTray_Module_Auto3仓.Instance.isAskForNewTray == true)
+            {//如果Auto3要盘  到Auto3放盘
+                SetTray_NextPosition("Auto3仓");
+            }
+            else
+            {
+                SetTray_NextPosition("出空盘仓");
+            }
+        }
+
+
+
         /// <summary>
         /// 设置模组回原成功
         /// </summary>
@@ -152,6 +290,8 @@ namespace NsDemo.料仓
         {
             isAxisHome = true;
         }
+
+
 
         /// <summary>
         /// 搬运X在左工作区？
@@ -175,6 +315,8 @@ namespace NsDemo.料仓
             }
             return false;
         }
+
+
         /// <summary>
         /// 搬运X在右工作区？
         /// </summary>
@@ -198,6 +340,9 @@ namespace NsDemo.料仓
             }
             return false;
         }
+
+
+
         /// <summary>
         /// 搬运X在中继工作区？
         /// </summary>
@@ -213,6 +358,7 @@ namespace NsDemo.料仓
                 return false;
             }
         }
+
 
         public int Runfun(NotifyInfo info)
         {
@@ -406,13 +552,19 @@ namespace NsDemo.料仓
 
         #region 私有部分
 
+ 
+
+
         private static readonly Lazy<TransferTray_搬运料盘X> _instance =
-       new Lazy<TransferTray_搬运料盘X>(() => new TransferTray_搬运料盘X());
+        new Lazy<TransferTray_搬运料盘X>(() => new TransferTray_搬运料盘X());
 
         public static TransferTray_搬运料盘X Instance => _instance.Value;
         private IO_Input_Sensor IO_Input_Sensor_夹爪有无感应 = new IO_Input_Sensor("料盘搬运夹爪有无感应", 2);
         private IO_Input_Sensor IO_Input_Sensor_夹爪夹紧_正 = new IO_Input_Sensor("料盘搬运夹爪+", 2);
         private IO_Input_Sensor IO_Input_Sensor_夹爪夹紧_负 = new IO_Input_Sensor("料盘搬运夹爪-", 2);
+        private static IO_Input_Sensor IO_Input_Sensor_料盘搬运夹爪_正 = new IO_Input_Sensor("料盘搬运夹爪+", 1);
+        private static IO_Input_Sensor IO_Input_Sensor_料盘搬运夹爪_负 = new IO_Input_Sensor("料盘搬运夹爪-", 1);
+
 
         public Action<string> AddAlarmTip { get; set; }
         public enum Tray_NextPosition
@@ -447,55 +599,7 @@ namespace NsDemo.料仓
 
 
 
-        /// <summary>
-        /// 上料XY模组是否在左工作区
-        /// </summary>
-        /// <returns></returns>
-        private bool isStation_上料XY在上料区()
-        {
-            NPoint point = new NPoint();
-            point.index = -1;
-            short id = m_motion.GetStationIDByName("上料XY工站");
-            m_motion.GetPoint(id, ref point);
-            double CurPos = point.pos[0];
-
-            NPoint Cur_RightPos = new NPoint();
-            Cur_RightPos.name = "搬运X避让安全点";
-            m_motion.GetPoint(id, ref Cur_RightPos);
-            double pos1 = Cur_RightPos.pos[0];
-
-            if (CurPos > pos1)
-            {
-                return false;
-            }
-            return true;
-
-        }
-
-        /// <summary>
-        /// 下料XY模组是否在右工作区
-        /// </summary>
-        /// <returns></returns>
-        private bool isStation_下料XY在下料区()
-        {
-            NPoint point = new NPoint();
-            point.index = -1;
-            short id = m_motion.GetStationIDByName("下料XY工站");
-            m_motion.GetPoint(id, ref point);
-            double CurPos = point.pos[0];
-
-            NPoint Cur_RightPos = new NPoint();
-            Cur_RightPos.name = "搬运X避让安全点";
-            m_motion.GetPoint(id, ref Cur_RightPos);
-            double pos1 = Cur_RightPos.pos[0];
-
-            if (CurPos > pos1)
-            {
-                return false;
-            }
-            return true;
-
-        }
+  
 
         private bool isFirstInit = false;
         private int ReadIO(string IOName)

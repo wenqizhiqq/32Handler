@@ -316,8 +316,8 @@
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
           </ptIndex>
-          <addrRow Type="Int32" Value="41" />
-          <addrColm Type="Int32" Value="40" />
+          <addrRow Type="Int32" Value="43" />
+          <addrColm Type="Int32" Value="42" />
           <strRow Type="String" Value="温度盘列数" />
           <strColm Type="String" Value="温度盘行数" />
           <planetid Type="Int16" Value="0" />
@@ -404,7 +404,7 @@
           <stationID Type="Int16" Value="2" />
           <stationName Type="String" Value="上料XY工站" />
           <posID Type="Int32" Value="0" />
-          <posIDAddr Type="Int32" Value="53" />
+          <posIDAddr Type="Int32" Value="55" />
           <posIDAddrName Type="String" Value="上料模组走料盘点位置" />
           <palletID Type="Int16" Value="0" />
           <palletIDAddr Type="Int32" Value="-1" />

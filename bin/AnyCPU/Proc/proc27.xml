@@ -150,7 +150,7 @@
           <strCount Type="String" Value="0" />
           <instctType Type="NProcUnit.ActionTypeList, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="102" />
           <typeName Type="String" Value="跳转" />
-          <name Type="String" Value="    没料-去检测取" />
+          <name Type="String" Value="    没料-去取" />
           <index Type="Int16" Value="0" />
           <procID Type="Int32" Value="27" />
           <id Type="Int32" Value="522622283" />
@@ -235,7 +235,7 @@
           <strCount Type="String" Value="0" />
           <instctType Type="NProcUnit.ActionTypeList, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="102" />
           <typeName Type="String" Value="跳转" />
-          <name Type="String" Value="    没料-去检测放" />
+          <name Type="String" Value="    有料-去放" />
           <index Type="Int16" Value="0" />
           <procID Type="Int32" Value="27" />
           <id Type="Int32" Value="1320933537" />
@@ -1053,7 +1053,7 @@
             <Index1 Type="Int32" Value="0" />
             <Index2 Type="Int32" Value="0" />
           </warnTime>
-          <disable Type="Boolean" Value="False" />
+          <disable Type="Boolean" Value="True" />
           <breakP Type="Boolean" Value="False" />
           <warnLightself Type="Boolean" Value="False" />
           <visabList Type="System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]">
@@ -1115,11 +1115,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index10>
         <Index11 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="84" />
+          <orcAddr Type="Int32" Value="86" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="84" />
+          <objAddr Type="Int32" Value="86" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="下料模组在下料区" />
           <_setAddrName Type="String" Value="" />
@@ -1162,7 +1162,7 @@
             <Index1 Type="Int32" Value="0" />
             <Index2 Type="Int32" Value="0" />
           </warnTime>
-          <disable Type="Boolean" Value="False" />
+          <disable Type="Boolean" Value="True" />
           <breakP Type="Boolean" Value="False" />
           <warnLightself Type="Boolean" Value="False" />
           <visabList Type="System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]">
@@ -1434,7 +1434,7 @@
             <Index4 IsNULL="True" />
           </sData>
           <idAddrrName Type="String" Value="" />
-          <procIndex Type="Int32" Value="27" />
+          <procIndex Type="Int32" Value="31" />
           <procIDAddr Type="Int32" Value="-1" />
           <startAddr Type="Int32" Value="0" />
           <pcType Type="NProcUnit.ProcCtrType, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="0" />
@@ -1526,7 +1526,7 @@
           <_noPause Type="Boolean" Value="False" />
         </Index3>
         <Index4 Type="NProcUnit.N71ProcStatusCtr, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <procIndex Type="Int32" Value="27" />
+          <procIndex Type="Int32" Value="31" />
           <procIDAddr Type="Int32" Value="-1" />
           <idAddrrName Type="String" Value="" />
           <saveAddr Type="Int32" Value="-1" />
@@ -1770,7 +1770,7 @@
             <Index4 IsNULL="True" />
           </sData>
           <idAddrrName Type="String" Value="" />
-          <procIndex Type="Int32" Value="24" />
+          <procIndex Type="Int32" Value="28" />
           <procIDAddr Type="Int32" Value="-1" />
           <startAddr Type="Int32" Value="0" />
           <pcType Type="NProcUnit.ProcCtrType, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="0" />
@@ -1862,7 +1862,7 @@
           <_noPause Type="Boolean" Value="False" />
         </Index7>
         <Index8 Type="NProcUnit.N71ProcStatusCtr, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <procIndex Type="Int32" Value="24" />
+          <procIndex Type="Int32" Value="28" />
           <procIDAddr Type="Int32" Value="-1" />
           <idAddrrName Type="String" Value="" />
           <saveAddr Type="Int32" Value="-1" />
@@ -2106,7 +2106,7 @@
             <Index4 IsNULL="True" />
           </sData>
           <idAddrrName Type="String" Value="" />
-          <procIndex Type="Int32" Value="25" />
+          <procIndex Type="Int32" Value="29" />
           <procIDAddr Type="Int32" Value="-1" />
           <startAddr Type="Int32" Value="0" />
           <pcType Type="NProcUnit.ProcCtrType, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="0" />
@@ -2198,7 +2198,7 @@
           <_noPause Type="Boolean" Value="False" />
         </Index11>
         <Index12 Type="NProcUnit.N71ProcStatusCtr, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <procIndex Type="Int32" Value="25" />
+          <procIndex Type="Int32" Value="29" />
           <procIDAddr Type="Int32" Value="-1" />
           <idAddrrName Type="String" Value="" />
           <saveAddr Type="Int32" Value="-1" />
@@ -3861,11 +3861,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index20>
         <Index21 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="84" />
+          <orcAddr Type="Int32" Value="86" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="84" />
+          <objAddr Type="Int32" Value="86" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="下料模组在下料区" />
           <_setAddrName Type="String" Value="" />
@@ -4180,7 +4180,7 @@
             <Index4 IsNULL="True" />
           </sData>
           <idAddrrName Type="String" Value="" />
-          <procIndex Type="Int32" Value="26" />
+          <procIndex Type="Int32" Value="30" />
           <procIDAddr Type="Int32" Value="-1" />
           <startAddr Type="Int32" Value="0" />
           <pcType Type="NProcUnit.ProcCtrType, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="0" />
@@ -4272,7 +4272,7 @@
           <_noPause Type="Boolean" Value="False" />
         </Index3>
         <Index4 Type="NProcUnit.N71ProcStatusCtr, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <procIndex Type="Int32" Value="26" />
+          <procIndex Type="Int32" Value="30" />
           <procIDAddr Type="Int32" Value="-1" />
           <idAddrrName Type="String" Value="" />
           <saveAddr Type="Int32" Value="-1" />
@@ -4516,7 +4516,7 @@
             <Index4 IsNULL="True" />
           </sData>
           <idAddrrName Type="String" Value="" />
-          <procIndex Type="Int32" Value="28" />
+          <procIndex Type="Int32" Value="32" />
           <procIDAddr Type="Int32" Value="-1" />
           <startAddr Type="Int32" Value="0" />
           <pcType Type="NProcUnit.ProcCtrType, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="0" />
@@ -4608,7 +4608,7 @@
           <_noPause Type="Boolean" Value="False" />
         </Index7>
         <Index8 Type="NProcUnit.N71ProcStatusCtr, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <procIndex Type="Int32" Value="28" />
+          <procIndex Type="Int32" Value="32" />
           <procIDAddr Type="Int32" Value="-1" />
           <idAddrrName Type="String" Value="" />
           <saveAddr Type="Int32" Value="-1" />
@@ -4852,7 +4852,7 @@
             <Index4 IsNULL="True" />
           </sData>
           <idAddrrName Type="String" Value="" />
-          <procIndex Type="Int32" Value="29" />
+          <procIndex Type="Int32" Value="33" />
           <procIDAddr Type="Int32" Value="-1" />
           <startAddr Type="Int32" Value="0" />
           <pcType Type="NProcUnit.ProcCtrType, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="0" />
@@ -4944,7 +4944,7 @@
           <_noPause Type="Boolean" Value="False" />
         </Index11>
         <Index12 Type="NProcUnit.N71ProcStatusCtr, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <procIndex Type="Int32" Value="29" />
+          <procIndex Type="Int32" Value="33" />
           <procIDAddr Type="Int32" Value="-1" />
           <idAddrrName Type="String" Value="" />
           <saveAddr Type="Int32" Value="-1" />
@@ -5188,7 +5188,7 @@
             <Index4 IsNULL="True" />
           </sData>
           <idAddrrName Type="String" Value="" />
-          <procIndex Type="Int32" Value="30" />
+          <procIndex Type="Int32" Value="34" />
           <procIDAddr Type="Int32" Value="-1" />
           <startAddr Type="Int32" Value="0" />
           <pcType Type="NProcUnit.ProcCtrType, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="0" />
@@ -5280,7 +5280,7 @@
           <_noPause Type="Boolean" Value="False" />
         </Index15>
         <Index16 Type="NProcUnit.N71ProcStatusCtr, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <procIndex Type="Int32" Value="30" />
+          <procIndex Type="Int32" Value="34" />
           <procIDAddr Type="Int32" Value="-1" />
           <idAddrrName Type="String" Value="" />
           <saveAddr Type="Int32" Value="-1" />
@@ -5524,7 +5524,7 @@
             <Index4 IsNULL="True" />
           </sData>
           <idAddrrName Type="String" Value="" />
-          <procIndex Type="Int32" Value="31" />
+          <procIndex Type="Int32" Value="35" />
           <procIDAddr Type="Int32" Value="-1" />
           <startAddr Type="Int32" Value="0" />
           <pcType Type="NProcUnit.ProcCtrType, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="0" />
@@ -5616,7 +5616,7 @@
           <_noPause Type="Boolean" Value="False" />
         </Index19>
         <Index20 Type="NProcUnit.N71ProcStatusCtr, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <procIndex Type="Int32" Value="31" />
+          <procIndex Type="Int32" Value="35" />
           <procIDAddr Type="Int32" Value="-1" />
           <idAddrrName Type="String" Value="" />
           <saveAddr Type="Int32" Value="-1" />
@@ -5860,7 +5860,7 @@
             <Index4 IsNULL="True" />
           </sData>
           <idAddrrName Type="String" Value="" />
-          <procIndex Type="Int32" Value="32" />
+          <procIndex Type="Int32" Value="36" />
           <procIDAddr Type="Int32" Value="-1" />
           <startAddr Type="Int32" Value="0" />
           <pcType Type="NProcUnit.ProcCtrType, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="0" />
@@ -5952,7 +5952,7 @@
           <_noPause Type="Boolean" Value="False" />
         </Index23>
         <Index24 Type="NProcUnit.N71ProcStatusCtr, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <procIndex Type="Int32" Value="32" />
+          <procIndex Type="Int32" Value="36" />
           <procIDAddr Type="Int32" Value="-1" />
           <idAddrrName Type="String" Value="" />
           <saveAddr Type="Int32" Value="-1" />
@@ -6196,7 +6196,7 @@
             <Index4 IsNULL="True" />
           </sData>
           <idAddrrName Type="String" Value="" />
-          <procIndex Type="Int32" Value="33" />
+          <procIndex Type="Int32" Value="37" />
           <procIDAddr Type="Int32" Value="-1" />
           <startAddr Type="Int32" Value="0" />
           <pcType Type="NProcUnit.ProcCtrType, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="0" />
@@ -6288,7 +6288,7 @@
           <_noPause Type="Boolean" Value="False" />
         </Index27>
         <Index28 Type="NProcUnit.N71ProcStatusCtr, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <procIndex Type="Int32" Value="33" />
+          <procIndex Type="Int32" Value="37" />
           <procIDAddr Type="Int32" Value="-1" />
           <idAddrrName Type="String" Value="" />
           <saveAddr Type="Int32" Value="-1" />

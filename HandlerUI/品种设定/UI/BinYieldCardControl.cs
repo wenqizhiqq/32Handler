@@ -8,7 +8,7 @@ namespace HandlerUI.品种设定.UI
         private static readonly BinYieldCardControl _instance = new BinYieldCardControl();
         private BinYieldCardControl()
         {
-            InitializeComponent();  
+            InitializeComponent();
         }
 
         private void BinYieldCardControl_FormClosing(object sender, FormClosingEventArgs e)

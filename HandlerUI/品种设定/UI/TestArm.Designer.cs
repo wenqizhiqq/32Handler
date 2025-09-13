@@ -31,7 +31,6 @@ namespace HandlerUI.品种设定.UI
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(TestArm));
             this.testArmView1 = new HandlerUI.品种设定.Control.TestArmView();
             this.SuspendLayout();
             // 
@@ -40,21 +39,20 @@ namespace HandlerUI.品种设定.UI
             this.testArmView1.Dock = System.Windows.Forms.DockStyle.Fill;
             this.testArmView1.Location = new System.Drawing.Point(0, 0);
             this.testArmView1.Name = "testArmView1";
-            this.testArmView1.Size = new System.Drawing.Size(729, 728);
+            this.testArmView1.Size = new System.Drawing.Size(749, 647);
             this.testArmView1.TabIndex = 0;
             // 
             // TestArm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 12F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(729, 728);
+            this.ClientSize = new System.Drawing.Size(749, 647);
             this.Controls.Add(this.testArmView1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.MaximizeBox = false;
             this.MinimizeBox = false;
             this.Name = "TestArm";
-            this.Text = "测试臂(取放设定)";
+            this.Text = "TestArm";
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.TestArm_FormClosing);
             this.ResumeLayout(false);
 

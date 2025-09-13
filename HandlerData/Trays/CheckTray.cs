@@ -68,5 +68,27 @@ namespace HandlerData.Trays
                 }
             }
         }
+
+
+
+        /// <summary>
+        /// 判断物料是否测试过
+        /// </summary>
+        /// <returns>false 未测试  true 已测试</returns>
+        public bool MaterialIsChecked()
+        {
+            for (int row = 0; row < _Row; row++)
+            {
+                for (int col = 0; col < _Col; col++)
+                {
+                    if (_Materials[row,col]._MaterialInfo._TestResult  == "Unknown")
+                    {
+                        return false;
+                    }
+                }
+
+            }
+            return true;
+        }
     }
 }

@@ -28,7 +28,6 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(TempSetting));
             this.tempSettingView1 = new HandlerUI.温度设定.Control.TempSettingView();
             this.SuspendLayout();
             // 
@@ -47,11 +46,10 @@
             this.ClientSize = new System.Drawing.Size(137, 121);
             this.Controls.Add(this.tempSettingView1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.MaximizeBox = false;
             this.MinimizeBox = false;
             this.Name = "TempSetting";
-            this.Text = "温控模式";
+            this.Text = "TempSetting";
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.TempSetting_FormClosing);
             this.ResumeLayout(false);
 
