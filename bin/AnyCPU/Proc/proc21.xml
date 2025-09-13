@@ -496,7 +496,7 @@
           <stationName Type="String" Value="前检测工站" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="-1" />
+            <Index1 Type="Int32" Value="5" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
@@ -512,14 +512,14 @@
             <Index2 Type="String" Value="" />
           </ptAddrrName>
           <zAxisIndex Type="Int32" Value="1" />
-          <zAxisValue Type="Double" Value="0" />
+          <zAxisValue Type="Double" Value="-5" />
           <zAxisValueVarName Type="String" Value="" />
           <zAxisValueVarIndex Type="Int32" Value="-1" />
           <noWait Type="Boolean" Value="False" />
-          <isChange Type="NProcUnit.ChangeSpeed, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="0" />
-          <vel Type="Double" Value="0" />
-          <acc Type="Double" Value="0" />
-          <dec Type="Double" Value="0" />
+          <isChange Type="NProcUnit.ChangeSpeed, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="1" />
+          <vel Type="Double" Value="90" />
+          <acc Type="Double" Value="90" />
+          <dec Type="Double" Value="90" />
           <axisCount Type="Int16" Value="2" />
           <timeOut Type="Int32" Value="120000" />
           <bCheckArrive Type="Boolean" Value="True" />
@@ -561,7 +561,7 @@
             <Index1 Type="Int32" Value="0" />
             <Index2 Type="Int32" Value="0" />
           </warnTime>
-          <disable Type="Boolean" Value="True" />
+          <disable Type="Boolean" Value="False" />
           <breakP Type="Boolean" Value="False" />
           <warnLightself Type="Boolean" Value="False" />
           <visabList Type="System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]">
@@ -584,15 +584,15 @@
             <Key9 Type="String" Value="VelAddr" />
             <Value9 Type="Boolean" Value="False" />
             <Key10 Type="String" Value="Vel" />
-            <Value10 Type="Boolean" Value="False" />
+            <Value10 Type="Boolean" Value="True" />
             <Key11 Type="String" Value="AccAddr" />
             <Value11 Type="Boolean" Value="False" />
             <Key12 Type="String" Value="Acc" />
-            <Value12 Type="Boolean" Value="False" />
+            <Value12 Type="Boolean" Value="True" />
             <Key13 Type="String" Value="DecAddr" />
             <Value13 Type="Boolean" Value="False" />
             <Key14 Type="String" Value="Dec" />
-            <Value14 Type="Boolean" Value="False" />
+            <Value14 Type="Boolean" Value="True" />
             <Key15 Type="String" Value="WarmMsgID" />
             <Value15 Type="Boolean" Value="False" />
             <Key16 Type="String" Value="YesJumpPos" />
@@ -1041,7 +1041,7 @@
           <stationName Type="String" Value="前检测工站" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="-1" />
+            <Index1 Type="Int32" Value="1" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
@@ -1057,14 +1057,14 @@
             <Index2 Type="String" Value="" />
           </ptAddrrName>
           <zAxisIndex Type="Int32" Value="1" />
-          <zAxisValue Type="Double" Value="0" />
+          <zAxisValue Type="Double" Value="-5" />
           <zAxisValueVarName Type="String" Value="" />
           <zAxisValueVarIndex Type="Int32" Value="-1" />
           <noWait Type="Boolean" Value="False" />
-          <isChange Type="NProcUnit.ChangeSpeed, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="0" />
-          <vel Type="Double" Value="0" />
-          <acc Type="Double" Value="0" />
-          <dec Type="Double" Value="0" />
+          <isChange Type="NProcUnit.ChangeSpeed, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="1" />
+          <vel Type="Double" Value="90" />
+          <acc Type="Double" Value="90" />
+          <dec Type="Double" Value="90" />
           <axisCount Type="Int16" Value="2" />
           <timeOut Type="Int32" Value="120000" />
           <bCheckArrive Type="Boolean" Value="True" />
@@ -1106,7 +1106,7 @@
             <Index1 Type="Int32" Value="0" />
             <Index2 Type="Int32" Value="0" />
           </warnTime>
-          <disable Type="Boolean" Value="True" />
+          <disable Type="Boolean" Value="False" />
           <breakP Type="Boolean" Value="False" />
           <warnLightself Type="Boolean" Value="False" />
           <visabList Type="System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]">
@@ -1129,15 +1129,15 @@
             <Key9 Type="String" Value="VelAddr" />
             <Value9 Type="Boolean" Value="False" />
             <Key10 Type="String" Value="Vel" />
-            <Value10 Type="Boolean" Value="False" />
+            <Value10 Type="Boolean" Value="True" />
             <Key11 Type="String" Value="AccAddr" />
             <Value11 Type="Boolean" Value="False" />
             <Key12 Type="String" Value="Acc" />
-            <Value12 Type="Boolean" Value="False" />
+            <Value12 Type="Boolean" Value="True" />
             <Key13 Type="String" Value="DecAddr" />
             <Value13 Type="Boolean" Value="False" />
             <Key14 Type="String" Value="Dec" />
-            <Value14 Type="Boolean" Value="False" />
+            <Value14 Type="Boolean" Value="True" />
             <Key15 Type="String" Value="WarmMsgID" />
             <Value15 Type="Boolean" Value="False" />
             <Key16 Type="String" Value="YesJumpPos" />

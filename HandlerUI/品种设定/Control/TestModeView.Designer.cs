@@ -98,6 +98,8 @@
             this.panel_Image.Name = "panel_Image";
             this.panel_Image.Size = new System.Drawing.Size(384, 144);
             this.panel_Image.TabIndex = 1;
+            this.panel_Image.MouseWheel += Panel_Image_MouseWheel;
+
             // 
             // mainPictureBox
             // 

@@ -68,7 +68,7 @@ namespace HandlerLog
         /// <param name="info"></param>
         public void WriteLog_MaterialInfo(string info)
         {
-            //ilogMaterial.Info(info);
+            ilogMaterial.Info(info);
         }
         /// <summary>
         /// 物料取放信息异常信息

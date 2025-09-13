@@ -56,7 +56,6 @@ namespace HandlerData.Trays
         }
         public override bool PutMaterial(NozzleArray nozzleArray)
         {
-          
            return AutoSwitchPutMaterials(TakeMaterialsType.Row, nozzleArray);
         }
 

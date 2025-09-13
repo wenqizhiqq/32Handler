@@ -606,14 +606,14 @@
             this.温度偏移,
             this.接触力校准});
             this.contextMenu_MaintainConfig.Name = "contextMenu_MaintainConfig";
-            this.contextMenu_MaintainConfig.Size = new System.Drawing.Size(181, 104);
+            this.contextMenu_MaintainConfig.Size = new System.Drawing.Size(159, 82);
             // 
             // 安全设定
             // 
             this.安全设定.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold);
             this.安全设定.Image = global::HandlerUI.Properties.Resources.维护配置_安全设定;
             this.安全设定.Name = "安全设定";
-            this.安全设定.Size = new System.Drawing.Size(180, 26);
+            this.安全设定.Size = new System.Drawing.Size(158, 26);
             this.安全设定.Tag = "安全设定";
             this.安全设定.Text = "安全设定";
             this.安全设定.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
@@ -623,7 +623,7 @@
             this.温度偏移.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold);
             this.温度偏移.Image = global::HandlerUI.Properties.Resources.维护配置_温度偏移;
             this.温度偏移.Name = "温度偏移";
-            this.温度偏移.Size = new System.Drawing.Size(180, 26);
+            this.温度偏移.Size = new System.Drawing.Size(158, 26);
             this.温度偏移.Tag = "温度偏移";
             this.温度偏移.Text = "温度偏移";
             this.温度偏移.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);
@@ -633,7 +633,7 @@
             this.接触力校准.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold);
             this.接触力校准.Image = global::HandlerUI.Properties.Resources.维护配置_接触力校准;
             this.接触力校准.Name = "接触力校准";
-            this.接触力校准.Size = new System.Drawing.Size(180, 26);
+            this.接触力校准.Size = new System.Drawing.Size(158, 26);
             this.接触力校准.Tag = "接触力校准";
             this.接触力校准.Text = "接触力校准";
             this.接触力校准.Click += new System.EventHandler(this.OnToolStripMenuItem_Click);

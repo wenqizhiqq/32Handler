@@ -1129,12 +1129,12 @@ namespace HandlerData.Trays
         {
             if (isLoadNozzleArray)
             {
-                m_reg.SetDValue("上料取料Y方向补偿", -NozzleStartRow * _RowOffset * _TrayNozzleRowOffset); //方向根据实际情况调整
+                m_reg.SetDValue("上料取料Y方向补偿", NozzleStartRow * _RowOffset * _TrayNozzleRowOffset); //方向根据实际情况调整
                 m_reg.SetDValue("上料取料X方向补偿", -NozzleStartCol * _ColOffset);//方向根据实际情况调整
             }
             else 
             {
-                m_reg.SetDValue("下料取料Y方向补偿", -NozzleStartRow *  _RowOffset * _TrayNozzleRowOffset); //方向根据实际情况调整
+                m_reg.SetDValue("下料取料Y方向补偿", NozzleStartRow *  _RowOffset * _TrayNozzleRowOffset); //方向根据实际情况调整
                 m_reg.SetDValue("下料取料X方向补偿", -NozzleStartCol * _ColOffset);//方向根据实际情况调整
             }
         }

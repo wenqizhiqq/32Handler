@@ -802,7 +802,7 @@ namespace NsDemo.WorkModule
         /// </summary>
         /// <param name="stationId"></param>
         /// <param name="nozzleRow"></param>
-        public void SetNozzleWorkPoint(short stationId, short nozzleRow, bool[,] takeMaterialsInfo, string UpPtName, string DownPtName, string TargetPtName, double TakeStackThem = 0)
+        public void SetNozzleWorkPoint1(short stationId, short nozzleRow, bool[,] takeMaterialsInfo, string UpPtName, string DownPtName, string TargetPtName, double TakeStackThem = 0)
         {
             bool[,] takeInfo = (bool[,])takeMaterialsInfo.Clone();
             NPoint initPt = new NPoint();
@@ -828,6 +828,7 @@ namespace NsDemo.WorkModule
                 }
             }
             m_motion.SetPoint(stationId, targetPt);
+            Thread.Sleep(50);
         }
         /// <summary>
         /// 动态设置吸嘴工作点位
@@ -847,8 +848,8 @@ namespace NsDemo.WorkModule
                     takeInfo[row, col] = true;
                 }
             }
-            SetNozzleWorkPoint(3, 0, takeInfo, "初始位", "上料料盘取放料基准点", "上料料盘取放料点", TakeStackThem);
-            SetNozzleWorkPoint(4, 1, takeInfo, "初始位", "上料料盘取放料基准点", "上料料盘取放料点", TakeStackThem);
+            //SetNozzleWorkPoint(3, 0, takeInfo, "初始位", "上料料盘取放料基准点", "上料料盘取放料点", TakeStackThem);
+            //SetNozzleWorkPoint(4, 1, takeInfo, "初始位", "上料料盘取放料基准点", "上料料盘取放料点", TakeStackThem);
         }
 
 
