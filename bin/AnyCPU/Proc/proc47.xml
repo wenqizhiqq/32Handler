@@ -320,7 +320,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="1739143746" />
           <fatherID Type="Int32" Value="0" />
-          <descMsg Type="String" Value="" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-01-01" />
             <Index2 Type="String" Value="" />
@@ -382,6 +381,7 @@
           <comm1 Type="Double" Value="10" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <descMsg Type="String" Value="" />
           <wMsgID Type="String" Value="50000" />
         </Index2>
         <Index3 Type="NProcUnit.N1Home, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
@@ -415,7 +415,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="370100887" />
           <fatherID Type="Int32" Value="0" />
-          <descMsg Type="String" Value="" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-01-02" />
             <Index2 Type="String" Value="" />
@@ -477,6 +476,7 @@
           <comm1 Type="Double" Value="13" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <descMsg Type="String" Value="" />
           <wMsgID Type="String" Value="50006" />
         </Index3>
         <Index4 Type="NProcUnit.N73SendProcess, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
@@ -1264,10 +1264,10 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="158" />
-            <Index2 Type="Int32" Value="158" />
-            <Index3 Type="Int32" Value="158" />
-            <Index4 Type="Int32" Value="158" />
+            <Index1 Type="Int32" Value="-1" />
+            <Index2 Type="Int32" Value="-1" />
+            <Index3 Type="Int32" Value="-1" />
+            <Index4 Type="Int32" Value="-1" />
           </timeoutAddress>
           <bval Type="System.Boolean[]:System.Array" ElementType="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
             <Index1 Type="Boolean" Value="True" />
@@ -1282,8 +1282,8 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="分盘气缸动作时间" />
-            <Index2 Type="String" Value="分盘气缸动作时间" />
+            <Index1 Type="String" Value="" />
+            <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="分盘气缸动作时间" />
             <Index4 Type="String" Value="分盘气缸动作时间" />
           </addrTimeout>
@@ -1442,7 +1442,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="184391134" />
           <fatherID Type="Int32" Value="0" />
-          <wMsgID Type="String" Value="50001" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-02-06" />
             <Index2 Type="String" Value="" />
@@ -1532,6 +1531,7 @@
           <comm1 Type="Double" Value="10" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <wMsgID Type="String" Value="50001" />
         </Index7>
         <Index8 Type="NProcUnit.N72Switch, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <jumpAddr Type="Int32" Value="-1" />
@@ -2435,8 +2435,8 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="159" />
-            <Index2 Type="Int32" Value="159" />
+            <Index1 Type="Int32" Value="-1" />
+            <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
           </timeoutAddress>
@@ -2453,8 +2453,8 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="顶盘气缸到位超时时间" />
-            <Index2 Type="String" Value="顶盘气缸到位超时时间" />
+            <Index1 Type="String" Value="" />
+            <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
           </addrTimeout>
@@ -2922,7 +2922,7 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="159" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -2940,7 +2940,7 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="顶盘气缸到位超时时间" />
+            <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
@@ -3615,8 +3615,8 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="159" />
-            <Index2 Type="Int32" Value="159" />
+            <Index1 Type="Int32" Value="-1" />
+            <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
           </timeoutAddress>
@@ -3633,8 +3633,8 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="顶盘气缸到位超时时间" />
-            <Index2 Type="String" Value="顶盘气缸到位超时时间" />
+            <Index1 Type="String" Value="" />
+            <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
           </addrTimeout>
@@ -4102,7 +4102,7 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="159" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -4120,7 +4120,7 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="顶盘气缸到位超时时间" />
+            <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
@@ -5100,8 +5100,8 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="159" />
-            <Index2 Type="Int32" Value="159" />
+            <Index1 Type="Int32" Value="-1" />
+            <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
           </timeoutAddress>
@@ -5118,8 +5118,8 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="顶盘气缸到位超时时间" />
-            <Index2 Type="String" Value="顶盘气缸到位超时时间" />
+            <Index1 Type="String" Value="" />
+            <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
           </addrTimeout>
@@ -5587,7 +5587,7 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="159" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -5605,7 +5605,7 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="顶盘气缸到位超时时间" />
+            <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
@@ -5830,7 +5830,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="1145627042" />
           <fatherID Type="Int32" Value="0" />
-          <descMsg Type="String" Value="" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-05-11" />
             <Index2 Type="String" Value="" />
@@ -5892,6 +5891,7 @@
           <comm1 Type="Double" Value="13" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <descMsg Type="String" Value="" />
           <wMsgID Type="String" Value="50006" />
         </Index12>
         <Index13 Type="NProcUnit.N2ToPoint, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
@@ -5952,7 +5952,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="1607658839" />
           <fatherID Type="Int32" Value="0" />
-          <wMsgID Type="String" Value="50007" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-05-12" />
             <Index2 Type="String" Value="" />
@@ -6042,6 +6041,7 @@
           <comm1 Type="Double" Value="13" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <wMsgID Type="String" Value="50007" />
         </Index13>
         <Index14 Type="NProcUnit.N51IOCheck, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <ioNameList Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
@@ -6063,7 +6063,7 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="155" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -6081,7 +6081,7 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="料盘进出到位确认" />
+            <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
@@ -7056,8 +7056,8 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="159" />
-            <Index2 Type="Int32" Value="159" />
+            <Index1 Type="Int32" Value="-1" />
+            <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
           </timeoutAddress>
@@ -7074,8 +7074,8 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="顶盘气缸到位超时时间" />
-            <Index2 Type="String" Value="顶盘气缸到位超时时间" />
+            <Index1 Type="String" Value="" />
+            <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
           </addrTimeout>
@@ -7543,7 +7543,7 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="159" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -7561,7 +7561,7 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="顶盘气缸到位超时时间" />
+            <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
@@ -7786,7 +7786,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="330975569" />
           <fatherID Type="Int32" Value="0" />
-          <descMsg Type="String" Value="" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-06-11" />
             <Index2 Type="String" Value="" />
@@ -7848,6 +7847,7 @@
           <comm1 Type="Double" Value="13" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <descMsg Type="String" Value="" />
           <wMsgID Type="String" Value="50006" />
         </Index12>
         <Index13 Type="NProcUnit.N2ToPoint, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
@@ -7908,7 +7908,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="1900931134" />
           <fatherID Type="Int32" Value="0" />
-          <wMsgID Type="String" Value="50007" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-06-12" />
             <Index2 Type="String" Value="" />
@@ -7998,6 +7997,7 @@
           <comm1 Type="Double" Value="13" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <wMsgID Type="String" Value="50007" />
         </Index13>
         <Index14 Type="NProcUnit.N51IOCheck, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <ioNameList Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
@@ -8019,7 +8019,7 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="155" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -8037,7 +8037,7 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="料盘进出到位确认" />
+            <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
@@ -8306,7 +8306,7 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="156" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -8324,7 +8324,7 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="料盘进出接近确认" />
+            <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
@@ -9151,8 +9151,8 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="159" />
-            <Index2 Type="Int32" Value="159" />
+            <Index1 Type="Int32" Value="-1" />
+            <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
           </timeoutAddress>
@@ -9169,8 +9169,8 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="顶盘气缸到位超时时间" />
-            <Index2 Type="String" Value="顶盘气缸到位超时时间" />
+            <Index1 Type="String" Value="" />
+            <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
           </addrTimeout>
@@ -9638,7 +9638,7 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="159" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -9656,7 +9656,7 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="顶盘气缸到位超时时间" />
+            <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
@@ -9881,7 +9881,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="220483708" />
           <fatherID Type="Int32" Value="0" />
-          <descMsg Type="String" Value="" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-05-11" />
             <Index2 Type="String" Value="" />
@@ -9943,6 +9942,7 @@
           <comm1 Type="Double" Value="13" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <descMsg Type="String" Value="" />
           <wMsgID Type="String" Value="50006" />
         </Index13>
         <Index14 Type="NProcUnit.N2ToPoint, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
@@ -10003,7 +10003,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="574311032" />
           <fatherID Type="Int32" Value="0" />
-          <wMsgID Type="String" Value="50007" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-05-12" />
             <Index2 Type="String" Value="" />
@@ -10093,6 +10092,7 @@
           <comm1 Type="Double" Value="13" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <wMsgID Type="String" Value="50007" />
         </Index14>
         <Index15 Type="NProcUnit.N51IOCheck, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <ioNameList Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
@@ -10114,7 +10114,7 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="155" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -10132,7 +10132,7 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="料盘进出到位确认" />
+            <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
@@ -10401,7 +10401,7 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="156" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -10419,7 +10419,7 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="料盘进出接近确认" />
+            <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
@@ -11246,8 +11246,8 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="159" />
-            <Index2 Type="Int32" Value="159" />
+            <Index1 Type="Int32" Value="-1" />
+            <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
           </timeoutAddress>
@@ -11264,8 +11264,8 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="顶盘气缸到位超时时间" />
-            <Index2 Type="String" Value="顶盘气缸到位超时时间" />
+            <Index1 Type="String" Value="" />
+            <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
           </addrTimeout>
@@ -11733,7 +11733,7 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="159" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -11751,7 +11751,7 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="顶盘气缸到位超时时间" />
+            <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
@@ -11976,7 +11976,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="603850006" />
           <fatherID Type="Int32" Value="0" />
-          <descMsg Type="String" Value="" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-08-12" />
             <Index2 Type="String" Value="" />
@@ -12038,6 +12037,7 @@
           <comm1 Type="Double" Value="13" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <descMsg Type="String" Value="" />
           <wMsgID Type="String" Value="50006" />
         </Index13>
         <Index14 Type="NProcUnit.N2ToPoint, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
@@ -12098,7 +12098,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="391942413" />
           <fatherID Type="Int32" Value="0" />
-          <wMsgID Type="String" Value="50007" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-08-13" />
             <Index2 Type="String" Value="" />
@@ -12188,6 +12187,7 @@
           <comm1 Type="Double" Value="13" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <wMsgID Type="String" Value="50007" />
         </Index14>
         <Index15 Type="NProcUnit.N51IOCheck, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <ioNameList Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
@@ -12209,7 +12209,7 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="155" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -12227,7 +12227,7 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="料盘进出到位确认" />
+            <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
@@ -12496,7 +12496,7 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="156" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -12514,7 +12514,7 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="料盘进出接近确认" />
+            <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
@@ -12728,7 +12728,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="1098509490" />
           <fatherID Type="Int32" Value="0" />
-          <wMsgID Type="String" Value="50001" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-09-03" />
             <Index2 Type="String" Value="" />
@@ -12818,6 +12817,7 @@
           <comm1 Type="Double" Value="10" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <wMsgID Type="String" Value="50001" />
         </Index4>
         <Index5 Type="NProcUnit.N5SetSpeed, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <stationID Type="Int16" Value="10" />
@@ -13575,8 +13575,8 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="159" />
-            <Index2 Type="Int32" Value="159" />
+            <Index1 Type="Int32" Value="-1" />
+            <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
           </timeoutAddress>
@@ -13593,8 +13593,8 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="顶盘气缸到位超时时间" />
-            <Index2 Type="String" Value="顶盘气缸到位超时时间" />
+            <Index1 Type="String" Value="" />
+            <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
           </addrTimeout>
@@ -14062,7 +14062,7 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="159" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -14080,7 +14080,7 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="顶盘气缸到位超时时间" />
+            <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
@@ -14305,7 +14305,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="1775682574" />
           <fatherID Type="Int32" Value="0" />
-          <descMsg Type="String" Value="" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-09-14" />
             <Index2 Type="String" Value="" />
@@ -14367,6 +14366,7 @@
           <comm1 Type="Double" Value="13" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <descMsg Type="String" Value="" />
           <wMsgID Type="String" Value="50006" />
         </Index15>
         <Index16 Type="NProcUnit.N2ToPoint, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
@@ -14427,7 +14427,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="1637083349" />
           <fatherID Type="Int32" Value="0" />
-          <wMsgID Type="String" Value="50007" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-09-15" />
             <Index2 Type="String" Value="" />
@@ -14517,6 +14516,7 @@
           <comm1 Type="Double" Value="13" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <wMsgID Type="String" Value="50007" />
         </Index16>
         <Index17 Type="NProcUnit.N51IOCheck, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <ioNameList Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
@@ -14538,7 +14538,7 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="155" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -14556,7 +14556,7 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="料盘进出到位确认" />
+            <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
@@ -14996,7 +14996,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="1019935633" />
           <fatherID Type="Int32" Value="0" />
-          <wMsgID Type="String" Value="50001" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-10-02" />
             <Index2 Type="String" Value="" />
@@ -15086,6 +15085,7 @@
           <comm1 Type="Double" Value="10" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <wMsgID Type="String" Value="50001" />
         </Index3>
         <Index4 Type="NProcUnit.N73SendProcess, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <nowait Type="Boolean" Value="False" />
@@ -15813,8 +15813,8 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="159" />
-            <Index2 Type="Int32" Value="159" />
+            <Index1 Type="Int32" Value="-1" />
+            <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
           </timeoutAddress>
@@ -15831,8 +15831,8 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="顶盘气缸到位超时时间" />
-            <Index2 Type="String" Value="顶盘气缸到位超时时间" />
+            <Index1 Type="String" Value="" />
+            <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
           </addrTimeout>
@@ -16300,7 +16300,7 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="159" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -16318,7 +16318,7 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="顶盘气缸到位超时时间" />
+            <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
@@ -16543,7 +16543,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="1557024021" />
           <fatherID Type="Int32" Value="0" />
-          <descMsg Type="String" Value="" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-10-13" />
             <Index2 Type="String" Value="" />
@@ -16605,6 +16604,7 @@
           <comm1 Type="Double" Value="13" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <descMsg Type="String" Value="" />
           <wMsgID Type="String" Value="50006" />
         </Index14>
         <Index15 Type="NProcUnit.N2ToPoint, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
@@ -16665,7 +16665,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="1885425634" />
           <fatherID Type="Int32" Value="0" />
-          <wMsgID Type="String" Value="50007" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-10-14" />
             <Index2 Type="String" Value="" />
@@ -16755,6 +16754,7 @@
           <comm1 Type="Double" Value="13" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <wMsgID Type="String" Value="50007" />
         </Index15>
         <Index16 Type="NProcUnit.N51IOCheck, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <ioNameList Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
@@ -16776,7 +16776,7 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="155" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -16794,7 +16794,7 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="料盘进出到位确认" />
+            <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
@@ -17769,8 +17769,8 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="159" />
-            <Index2 Type="Int32" Value="159" />
+            <Index1 Type="Int32" Value="-1" />
+            <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
           </timeoutAddress>
@@ -17787,8 +17787,8 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="顶盘气缸到位超时时间" />
-            <Index2 Type="String" Value="顶盘气缸到位超时时间" />
+            <Index1 Type="String" Value="" />
+            <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
           </addrTimeout>
@@ -18256,7 +18256,7 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="159" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -18274,7 +18274,7 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="顶盘气缸到位超时时间" />
+            <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
@@ -18499,7 +18499,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="1006467698" />
           <fatherID Type="Int32" Value="0" />
-          <descMsg Type="String" Value="" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-11-11" />
             <Index2 Type="String" Value="" />
@@ -18561,6 +18560,7 @@
           <comm1 Type="Double" Value="13" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <descMsg Type="String" Value="" />
           <wMsgID Type="String" Value="50006" />
         </Index12>
         <Index13 Type="NProcUnit.N2ToPoint, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
@@ -18621,7 +18621,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="653847122" />
           <fatherID Type="Int32" Value="0" />
-          <wMsgID Type="String" Value="50007" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-11-12" />
             <Index2 Type="String" Value="" />
@@ -18711,6 +18710,7 @@
           <comm1 Type="Double" Value="13" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <wMsgID Type="String" Value="50007" />
         </Index13>
         <Index14 Type="NProcUnit.N51IOCheck, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <ioNameList Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
@@ -18732,7 +18732,7 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="155" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -18750,7 +18750,7 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="料盘进出到位确认" />
+            <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
@@ -19427,7 +19427,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="1372642542" />
           <fatherID Type="Int32" Value="0" />
-          <descMsg Type="String" Value="" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-12-04" />
             <Index2 Type="String" Value="" />
@@ -19489,6 +19488,7 @@
           <comm1 Type="Double" Value="13" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <descMsg Type="String" Value="" />
           <wMsgID Type="String" Value="50006" />
         </Index5>
         <Index6 Type="NProcUnit.N2ToPoint, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
@@ -19549,7 +19549,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="534073584" />
           <fatherID Type="Int32" Value="0" />
-          <wMsgID Type="String" Value="50008" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-12-05" />
             <Index2 Type="String" Value="" />
@@ -19639,6 +19638,7 @@
           <comm1 Type="Double" Value="13" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <wMsgID Type="String" Value="50008" />
         </Index6>
         <Index7 Type="NProcUnit.N51IOCheck, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <ioNameList Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
@@ -19910,7 +19910,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="1007368077" />
           <fatherID Type="Int32" Value="0" />
-          <wMsgID Type="String" Value="50003" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-12-08" />
             <Index2 Type="String" Value="" />
@@ -20000,6 +19999,7 @@
           <comm1 Type="Double" Value="10" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <wMsgID Type="String" Value="50003" />
         </Index9>
         <Index10 Type="NProcUnit.N50IOCtr, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <ioNameList Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
@@ -20194,10 +20194,10 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="158" />
-            <Index2 Type="Int32" Value="158" />
-            <Index3 Type="Int32" Value="158" />
-            <Index4 Type="Int32" Value="158" />
+            <Index1 Type="Int32" Value="-1" />
+            <Index2 Type="Int32" Value="-1" />
+            <Index3 Type="Int32" Value="-1" />
+            <Index4 Type="Int32" Value="-1" />
           </timeoutAddress>
           <bval Type="System.Boolean[]:System.Array" ElementType="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
             <Index1 Type="Boolean" Value="True" />
@@ -20212,8 +20212,8 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="分盘气缸动作时间" />
-            <Index2 Type="String" Value="分盘气缸动作时间" />
+            <Index1 Type="String" Value="" />
+            <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="分盘气缸动作时间" />
             <Index4 Type="String" Value="分盘气缸动作时间" />
           </addrTimeout>
@@ -20372,7 +20372,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="396611030" />
           <fatherID Type="Int32" Value="0" />
-          <wMsgID Type="String" Value="50002" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-12-11" />
             <Index2 Type="String" Value="" />
@@ -20462,6 +20461,7 @@
           <comm1 Type="Double" Value="10" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <wMsgID Type="String" Value="50002" />
         </Index12>
         <Index13 Type="NProcUnit.N50IOCtr, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <ioNameList Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
@@ -20656,10 +20656,10 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="158" />
-            <Index2 Type="Int32" Value="158" />
-            <Index3 Type="Int32" Value="158" />
-            <Index4 Type="Int32" Value="158" />
+            <Index1 Type="Int32" Value="-1" />
+            <Index2 Type="Int32" Value="-1" />
+            <Index3 Type="Int32" Value="-1" />
+            <Index4 Type="Int32" Value="-1" />
           </timeoutAddress>
           <bval Type="System.Boolean[]:System.Array" ElementType="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
             <Index1 Type="Boolean" Value="True" />
@@ -20674,8 +20674,8 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="分盘气缸动作时间" />
-            <Index2 Type="String" Value="分盘气缸动作时间" />
+            <Index1 Type="String" Value="" />
+            <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="分盘气缸动作时间" />
             <Index4 Type="String" Value="分盘气缸动作时间" />
           </addrTimeout>
@@ -20834,7 +20834,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="816891222" />
           <fatherID Type="Int32" Value="0" />
-          <wMsgID Type="String" Value="50001" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-12-14" />
             <Index2 Type="String" Value="" />
@@ -20924,6 +20923,7 @@
           <comm1 Type="Double" Value="10" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <wMsgID Type="String" Value="50001" />
         </Index15>
         <Index16 Type="NProcUnit.N72Switch, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <jumpAddr Type="Int32" Value="-1" />
@@ -21135,7 +21135,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="939182878" />
           <fatherID Type="Int32" Value="0" />
-          <wMsgID Type="String" Value="50001" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-13-01" />
             <Index2 Type="String" Value="" />
@@ -21225,6 +21224,7 @@
           <comm1 Type="Double" Value="10" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <wMsgID Type="String" Value="50001" />
         </Index2>
         <Index3 Type="NProcUnit.N72Switch, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <jumpAddr Type="Int32" Value="-1" />
@@ -21741,7 +21741,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="735579120" />
           <fatherID Type="Int32" Value="0" />
-          <wMsgID Type="String" Value="50003" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-14-03" />
             <Index2 Type="String" Value="" />
@@ -21831,6 +21830,7 @@
           <comm1 Type="Double" Value="10" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <wMsgID Type="String" Value="50003" />
         </Index4>
         <Index5 Type="NProcUnit.N50IOCtr, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <ioNameList Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
@@ -22025,10 +22025,10 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="158" />
-            <Index2 Type="Int32" Value="158" />
-            <Index3 Type="Int32" Value="158" />
-            <Index4 Type="Int32" Value="158" />
+            <Index1 Type="Int32" Value="-1" />
+            <Index2 Type="Int32" Value="-1" />
+            <Index3 Type="Int32" Value="-1" />
+            <Index4 Type="Int32" Value="-1" />
           </timeoutAddress>
           <bval Type="System.Boolean[]:System.Array" ElementType="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
             <Index1 Type="Boolean" Value="True" />
@@ -22043,8 +22043,8 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="分盘气缸动作时间" />
-            <Index2 Type="String" Value="分盘气缸动作时间" />
+            <Index1 Type="String" Value="" />
+            <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="分盘气缸动作时间" />
             <Index4 Type="String" Value="分盘气缸动作时间" />
           </addrTimeout>
@@ -22203,7 +22203,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="981271573" />
           <fatherID Type="Int32" Value="0" />
-          <wMsgID Type="String" Value="50002" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-14-06" />
             <Index2 Type="String" Value="" />
@@ -22293,6 +22292,7 @@
           <comm1 Type="Double" Value="10" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <wMsgID Type="String" Value="50002" />
         </Index7>
         <Index8 Type="NProcUnit.N50IOCtr, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <ioNameList Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
@@ -22487,10 +22487,10 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="158" />
-            <Index2 Type="Int32" Value="158" />
-            <Index3 Type="Int32" Value="158" />
-            <Index4 Type="Int32" Value="158" />
+            <Index1 Type="Int32" Value="-1" />
+            <Index2 Type="Int32" Value="-1" />
+            <Index3 Type="Int32" Value="-1" />
+            <Index4 Type="Int32" Value="-1" />
           </timeoutAddress>
           <bval Type="System.Boolean[]:System.Array" ElementType="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
             <Index1 Type="Boolean" Value="True" />
@@ -22505,8 +22505,8 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="分盘气缸动作时间" />
-            <Index2 Type="String" Value="分盘气缸动作时间" />
+            <Index1 Type="String" Value="" />
+            <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="分盘气缸动作时间" />
             <Index4 Type="String" Value="分盘气缸动作时间" />
           </addrTimeout>
@@ -22665,7 +22665,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="501948288" />
           <fatherID Type="Int32" Value="0" />
-          <wMsgID Type="String" Value="50001" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-14-09" />
             <Index2 Type="String" Value="" />
@@ -22755,6 +22754,7 @@
           <comm1 Type="Double" Value="10" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <wMsgID Type="String" Value="50001" />
         </Index10>
         <Index11 Type="NProcUnit.N72Switch, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <jumpAddr Type="Int32" Value="-1" />
@@ -23482,7 +23482,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="966731437" />
           <fatherID Type="Int32" Value="0" />
-          <wMsgID Type="String" Value="50004" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-15-05" />
             <Index2 Type="String" Value="" />
@@ -23572,6 +23571,7 @@
           <comm1 Type="Double" Value="10" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <wMsgID Type="String" Value="50004" />
         </Index6>
         <Index7 Type="NProcUnit.N50IOCtr, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <ioNameList Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
@@ -23766,10 +23766,10 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="158" />
-            <Index2 Type="Int32" Value="158" />
-            <Index3 Type="Int32" Value="158" />
-            <Index4 Type="Int32" Value="158" />
+            <Index1 Type="Int32" Value="-1" />
+            <Index2 Type="Int32" Value="-1" />
+            <Index3 Type="Int32" Value="-1" />
+            <Index4 Type="Int32" Value="-1" />
           </timeoutAddress>
           <bval Type="System.Boolean[]:System.Array" ElementType="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
             <Index1 Type="Boolean" Value="True" />
@@ -23784,8 +23784,8 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="分盘气缸动作时间" />
-            <Index2 Type="String" Value="分盘气缸动作时间" />
+            <Index1 Type="String" Value="" />
+            <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="分盘气缸动作时间" />
             <Index4 Type="String" Value="分盘气缸动作时间" />
           </addrTimeout>
@@ -23944,7 +23944,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="486303262" />
           <fatherID Type="Int32" Value="0" />
-          <wMsgID Type="String" Value="50005" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-15-08" />
             <Index2 Type="String" Value="" />
@@ -24034,6 +24033,7 @@
           <comm1 Type="Double" Value="10" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <wMsgID Type="String" Value="50005" />
         </Index9>
         <Index10 Type="NProcUnit.N50IOCtr, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <ioNameList Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
@@ -24228,10 +24228,10 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="158" />
-            <Index2 Type="Int32" Value="158" />
-            <Index3 Type="Int32" Value="158" />
-            <Index4 Type="Int32" Value="158" />
+            <Index1 Type="Int32" Value="-1" />
+            <Index2 Type="Int32" Value="-1" />
+            <Index3 Type="Int32" Value="-1" />
+            <Index4 Type="Int32" Value="-1" />
           </timeoutAddress>
           <bval Type="System.Boolean[]:System.Array" ElementType="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
             <Index1 Type="Boolean" Value="True" />
@@ -24246,8 +24246,8 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="分盘气缸动作时间" />
-            <Index2 Type="String" Value="分盘气缸动作时间" />
+            <Index1 Type="String" Value="" />
+            <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="分盘气缸动作时间" />
             <Index4 Type="String" Value="分盘气缸动作时间" />
           </addrTimeout>
@@ -24406,7 +24406,6 @@
           <procID Type="Int32" Value="47" />
           <id Type="Int32" Value="581255207" />
           <fatherID Type="Int32" Value="0" />
-          <wMsgID Type="String" Value="50001" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="47-15-11" />
             <Index2 Type="String" Value="" />
@@ -24496,6 +24495,7 @@
           <comm1 Type="Double" Value="10" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <wMsgID Type="String" Value="50001" />
         </Index12>
         <Index13 Type="NProcUnit.N51IOCheck, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <ioNameList Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
@@ -24517,7 +24517,7 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="155" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -24535,7 +24535,7 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="料盘进出到位确认" />
+            <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />

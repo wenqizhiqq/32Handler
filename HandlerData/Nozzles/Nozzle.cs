@@ -336,10 +336,16 @@ namespace HandlerData.Nozzles
                     _LoadCarUse_EnableNozzle[row, col] = _Nozzles[row, col]._IsDisabled;
                 }
             }
-
             for (int row = 0; row < _Row; row++)
             {
                 _Nozzles[row, colNum]._IsDisabled = true;
+                if (row == 1 && MaterialCarryInfo._LoadMaterialDestination == LoadMaterialDestination.FrontLoadCart)
+                {
+                    for (int col = 0; col < _Col; col++)
+                    {
+                        _Nozzles[row, colNum]._IsDisabled = true;
+                    }
+                }
             }
         }
 

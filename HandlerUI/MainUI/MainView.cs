@@ -46,7 +46,7 @@ namespace HandlerUI
         }
         private void MainView_Load(object sender, EventArgs e)
         {
-            //Init();
+            Init();
         }
         /// <summary>
         /// 初始化
