@@ -627,10 +627,10 @@ namespace NsDemo.WorkModule
             return 1;
         }
         /// <summary>
-        /// 检测区位置上锁，   返回 0上锁成功， 1 失败 
+        /// 检测区位置上锁
         /// </summary>
         /// <param name="id">0 前压头 1 后压头</param>
-        /// <returns></returns>
+        /// <returns>0上锁成功， 1 失败 </returns>
         public short CheckAreaLock(short id)
         {
             if (id == 0)

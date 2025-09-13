@@ -386,14 +386,14 @@ namespace HandlerUI.品种设定.Control
             m_reg.SetDValue("温度盘行数", info._HeatRefrigeraPanel._TrayRow);
             m_reg.SetDValue("温度盘列数", info._HeatRefrigeraPanel._TrayCol);
 
-            m_reg.SetDValue("OK下料盘行数", info._Auto1Tray._TrayTypeInfo._TrayRow);
-            m_reg.SetDValue("OK下料盘列数", info._Auto1Tray._TrayTypeInfo._TrayCol);
+            m_reg.SetDValue("Auto1下料盘行数", info._Auto1Tray._TrayTypeInfo._TrayRow);
+            m_reg.SetDValue("Auto1下料盘列数", info._Auto1Tray._TrayTypeInfo._TrayCol);
 
-            m_reg.SetDValue("NG1下料盘行数", info._Auto2Tray._TrayTypeInfo._TrayRow);
-            m_reg.SetDValue("NG1下料盘列数", info._Auto2Tray._TrayTypeInfo._TrayCol);
+            m_reg.SetDValue("Auto2下料盘行数", info._Auto2Tray._TrayTypeInfo._TrayRow);
+            m_reg.SetDValue("Auto2下料盘列数", info._Auto2Tray._TrayTypeInfo._TrayCol);
 
-            m_reg.SetDValue("NG2下料盘行数", info._Auto3Tray._TrayTypeInfo._TrayRow);
-            m_reg.SetDValue("NG2下料盘列数", info._Auto3Tray._TrayTypeInfo._TrayCol);
+            m_reg.SetDValue("Auto3下料盘行数", info._Auto3Tray._TrayTypeInfo._TrayRow);
+            m_reg.SetDValue("Auto2下料盘列数", info._Auto3Tray._TrayTypeInfo._TrayCol);
 
             m_reg.SetDValue("FIX1下料盘行数", info._Fix1Tray._TrayTypeInfo._TrayRow);
             m_reg.SetDValue("FIX1下料盘列数", info._Fix1Tray._TrayTypeInfo._TrayCol);

@@ -1157,7 +1157,7 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="153" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -1175,7 +1175,7 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="空吸取超时/抓盘失败超时" />
+            <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
@@ -1443,7 +1443,7 @@
           <stationName Type="String" Value="搬运料盘X" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="5" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
@@ -1648,11 +1648,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index10>
         <Index11 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="85" />
+          <orcAddr Type="Int32" Value="87" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="85" />
+          <objAddr Type="Int32" Value="87" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="搬运模组在上料区" />
           <_setAddrName Type="String" Value="" />
@@ -1727,11 +1727,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index11>
         <Index12 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="86" />
+          <orcAddr Type="Int32" Value="88" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="86" />
+          <objAddr Type="Int32" Value="88" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="搬运模组在下料区" />
           <_setAddrName Type="String" Value="" />
@@ -2598,7 +2598,7 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="153" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -2616,7 +2616,7 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="空吸取超时/抓盘失败超时" />
+            <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
@@ -2884,7 +2884,7 @@
           <stationName Type="String" Value="搬运料盘X" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="3" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
@@ -3629,7 +3629,7 @@
           <stationName Type="String" Value="搬运料盘X" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="1" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
@@ -3834,11 +3834,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index19>
         <Index20 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="85" />
+          <orcAddr Type="Int32" Value="87" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="85" />
+          <objAddr Type="Int32" Value="87" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="搬运模组在上料区" />
           <_setAddrName Type="String" Value="" />
@@ -3913,11 +3913,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index20>
         <Index21 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="86" />
+          <orcAddr Type="Int32" Value="88" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="86" />
+          <objAddr Type="Int32" Value="88" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="搬运模组在下料区" />
           <_setAddrName Type="String" Value="" />
@@ -4715,7 +4715,7 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="153" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -4733,7 +4733,7 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="空吸取超时/抓盘失败超时" />
+            <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
@@ -4946,7 +4946,7 @@
           <stationName Type="String" Value="搬运料盘X" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="5" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
@@ -5636,7 +5636,7 @@
           <stationName Type="String" Value="搬运料盘X" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="1" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
@@ -5841,11 +5841,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index14>
         <Index15 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="85" />
+          <orcAddr Type="Int32" Value="87" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="85" />
+          <objAddr Type="Int32" Value="87" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="搬运模组在上料区" />
           <_setAddrName Type="String" Value="" />
@@ -5920,11 +5920,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index15>
         <Index16 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="86" />
+          <orcAddr Type="Int32" Value="88" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="86" />
+          <objAddr Type="Int32" Value="88" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="搬运模组在下料区" />
           <_setAddrName Type="String" Value="" />
@@ -6564,7 +6564,7 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="153" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -6582,7 +6582,7 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="空吸取超时/抓盘失败超时" />
+            <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
@@ -6850,7 +6850,7 @@
           <stationName Type="String" Value="搬运料盘X" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="9" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
@@ -7860,7 +7860,7 @@
           <stationName Type="String" Value="搬运料盘X" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="1" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
@@ -8170,11 +8170,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index23>
         <Index24 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="85" />
+          <orcAddr Type="Int32" Value="87" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="85" />
+          <objAddr Type="Int32" Value="87" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="搬运模组在上料区" />
           <_setAddrName Type="String" Value="" />
@@ -8249,11 +8249,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index24>
         <Index25 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="86" />
+          <orcAddr Type="Int32" Value="88" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="86" />
+          <objAddr Type="Int32" Value="88" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="搬运模组在下料区" />
           <_setAddrName Type="String" Value="" />
@@ -8893,7 +8893,7 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="153" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -8911,7 +8911,7 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="空吸取超时/抓盘失败超时" />
+            <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
@@ -9179,7 +9179,7 @@
           <stationName Type="String" Value="搬运料盘X" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="11" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
@@ -10189,7 +10189,7 @@
           <stationName Type="String" Value="搬运料盘X" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="1" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
@@ -10499,11 +10499,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index23>
         <Index24 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="85" />
+          <orcAddr Type="Int32" Value="87" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="85" />
+          <objAddr Type="Int32" Value="87" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="搬运模组在上料区" />
           <_setAddrName Type="String" Value="" />
@@ -10578,11 +10578,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index24>
         <Index25 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="86" />
+          <orcAddr Type="Int32" Value="88" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="86" />
+          <objAddr Type="Int32" Value="88" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="搬运模组在下料区" />
           <_setAddrName Type="String" Value="" />
@@ -11222,7 +11222,7 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="153" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -11240,7 +11240,7 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="空吸取超时/抓盘失败超时" />
+            <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
@@ -11508,7 +11508,7 @@
           <stationName Type="String" Value="搬运料盘X" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="13" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
@@ -12463,7 +12463,7 @@
           <stationName Type="String" Value="搬运料盘X" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="1" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
@@ -12773,11 +12773,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index22>
         <Index23 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="85" />
+          <orcAddr Type="Int32" Value="87" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="85" />
+          <objAddr Type="Int32" Value="87" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="搬运模组在上料区" />
           <_setAddrName Type="String" Value="" />
@@ -12852,11 +12852,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index23>
         <Index24 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="86" />
+          <orcAddr Type="Int32" Value="88" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="86" />
+          <objAddr Type="Int32" Value="88" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="搬运模组在下料区" />
           <_setAddrName Type="String" Value="" />
@@ -15093,7 +15093,7 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="153" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -15111,7 +15111,7 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="空吸取超时/抓盘失败超时" />
+            <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
@@ -15379,7 +15379,7 @@
           <stationName Type="String" Value="搬运料盘X" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="1" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
@@ -15689,11 +15689,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index12>
         <Index13 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="85" />
+          <orcAddr Type="Int32" Value="87" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="85" />
+          <objAddr Type="Int32" Value="87" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="搬运模组在上料区" />
           <_setAddrName Type="String" Value="" />
@@ -15768,11 +15768,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index13>
         <Index14 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="86" />
+          <orcAddr Type="Int32" Value="88" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="86" />
+          <objAddr Type="Int32" Value="88" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="搬运模组在下料区" />
           <_setAddrName Type="String" Value="" />
@@ -16855,7 +16855,7 @@
           <stationName Type="String" Value="搬运料盘X" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="3" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
@@ -17462,7 +17462,7 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="153" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -17480,7 +17480,7 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="空吸取超时/抓盘失败超时" />
+            <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
@@ -18079,7 +18079,7 @@
           <stationName Type="String" Value="搬运料盘X" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="1" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
@@ -18389,11 +18389,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index23>
         <Index24 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="85" />
+          <orcAddr Type="Int32" Value="87" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="85" />
+          <objAddr Type="Int32" Value="87" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="搬运模组在上料区" />
           <_setAddrName Type="String" Value="" />
@@ -18468,11 +18468,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index24>
         <Index25 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="86" />
+          <orcAddr Type="Int32" Value="88" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="86" />
+          <objAddr Type="Int32" Value="88" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="搬运模组在下料区" />
           <_setAddrName Type="String" Value="" />
@@ -19190,7 +19190,7 @@
           <stationName Type="String" Value="搬运料盘X" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="1" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
@@ -19500,11 +19500,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index10>
         <Index11 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="85" />
+          <orcAddr Type="Int32" Value="87" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="85" />
+          <objAddr Type="Int32" Value="87" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="搬运模组在上料区" />
           <_setAddrName Type="String" Value="" />
@@ -19579,11 +19579,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index11>
         <Index12 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="86" />
+          <orcAddr Type="Int32" Value="88" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="86" />
+          <objAddr Type="Int32" Value="88" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="搬运模组在下料区" />
           <_setAddrName Type="String" Value="" />
@@ -20445,7 +20445,7 @@
           <stationName Type="String" Value="搬运料盘X" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="7" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
@@ -20947,7 +20947,7 @@
             <Index4 Type="Int32" Value="3000" />
           </timeout>
           <timeoutAddress Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="153" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
@@ -20965,7 +20965,7 @@
             <Index4 Type="String" Value="" />
           </addrNameList>
           <addrTimeout Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="String" Value="空吸取超时/抓盘失败超时" />
+            <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
@@ -21465,7 +21465,7 @@
           <stationName Type="String" Value="搬运料盘X" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="1" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
@@ -21670,11 +21670,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index16>
         <Index17 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="85" />
+          <orcAddr Type="Int32" Value="87" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="85" />
+          <objAddr Type="Int32" Value="87" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="搬运模组在上料区" />
           <_setAddrName Type="String" Value="" />
@@ -21749,11 +21749,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index17>
         <Index18 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="86" />
+          <orcAddr Type="Int32" Value="88" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="86" />
+          <objAddr Type="Int32" Value="88" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="搬运模组在下料区" />
           <_setAddrName Type="String" Value="" />
@@ -22507,7 +22507,7 @@
           <stationName Type="String" Value="搬运料盘X" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="1" />
+            <Index1 Type="Int32" Value="-1" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
@@ -22817,11 +22817,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index8>
         <Index9 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="85" />
+          <orcAddr Type="Int32" Value="87" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="85" />
+          <objAddr Type="Int32" Value="87" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="搬运模组在上料区" />
           <_setAddrName Type="String" Value="" />
@@ -22896,11 +22896,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index9>
         <Index10 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="86" />
+          <orcAddr Type="Int32" Value="88" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="86" />
+          <objAddr Type="Int32" Value="88" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="搬运模组在下料区" />
           <_setAddrName Type="String" Value="" />

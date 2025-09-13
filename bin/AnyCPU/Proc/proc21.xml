@@ -644,7 +644,7 @@
             <Index1 Type="Int32" Value="0" />
             <Index2 Type="Int32" Value="0" />
           </warnTime>
-          <disable Type="Boolean" Value="False" />
+          <disable Type="Boolean" Value="True" />
           <breakP Type="Boolean" Value="False" />
           <warnLightself Type="Boolean" Value="False" />
           <visabList Type="System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]">
@@ -667,7 +667,7 @@
         </Index3>
         <Index4 Type="NProcUnit.N4Offset, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <stationID Type="Int16" Value="22" />
-          <stationIDAddr Type="Int32" Value="0" />
+          <stationIDAddr Type="Int32" Value="1" />
           <stationName Type="String" Value="前检测工站" />
           <stationAddrName Type="String" Value="检测模组行数" />
           <pointIndex Type="Int32" Value="-1" />

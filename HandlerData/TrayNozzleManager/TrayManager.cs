@@ -156,9 +156,9 @@ namespace HandlerData.TrayNozzleManager
             m_TempTray1.SetParameter("温度盘1", (short)m_reg.GetDValue("温度盘行数"), (short)m_reg.GetDValue("温度盘列数"), trayNozzleRowOffset);
             m_TempTray2.SetParameter("温度盘2", (short)m_reg.GetDValue("温度盘行数"), (short)m_reg.GetDValue("温度盘列数"), trayNozzleRowOffset);
 
-            m_Auto1ULoadTray.SetParameter("Auto1下料盘", (short)m_reg.GetDValue("OK下料盘行数"), (short)m_reg.GetDValue("OK下料盘列数"), trayNozzleRowOffset);
-            m_Auto2ULoadTray.SetParameter("Auto2下料盘", (short)m_reg.GetDValue("NG1下料盘行数"), (short)m_reg.GetDValue("NG1下料盘列数"), trayNozzleRowOffset);
-            m_Auto3ULoadTray.SetParameter("Auto3下料盘", (short)m_reg.GetDValue("NG2下料盘行数"), (short)m_reg.GetDValue("NG2下料盘列数"), trayNozzleRowOffset);
+            m_Auto1ULoadTray.SetParameter("Auto1下料盘", (short)m_reg.GetDValue("Auto1下料盘行数"), (short)m_reg.GetDValue("Auto1下料盘列数"), trayNozzleRowOffset);
+            m_Auto2ULoadTray.SetParameter("Auto2下料盘", (short)m_reg.GetDValue("Auto2下料盘行数"), (short)m_reg.GetDValue("Auto2下料盘列数"), trayNozzleRowOffset);
+            m_Auto3ULoadTray.SetParameter("Auto3下料盘", (short)m_reg.GetDValue("Auto3下料盘行数"), (short)m_reg.GetDValue("Auto3下料盘列数"), trayNozzleRowOffset);
 
             m_Fix1ULoadTray.SetParameter("Fix1下料盘", (short)m_reg.GetDValue("FIX1下料盘行数"), (short)m_reg.GetDValue("FIX1下料盘列数"), trayNozzleRowOffset);
             m_Fix2ULoadTray.SetParameter("Fix2下料盘", (short)m_reg.GetDValue("FIX2下料盘行数"), (short)m_reg.GetDValue("FIX2下料盘列数"), trayNozzleRowOffset);

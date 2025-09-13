@@ -377,8 +377,8 @@
             <Index3 Type="Int32" Value="24" />
             <Index4 Type="Int32" Value="25" />
           </ptIndex>
-          <addrRow Type="Int32" Value="41" />
-          <addrColm Type="Int32" Value="40" />
+          <addrRow Type="Int32" Value="43" />
+          <addrColm Type="Int32" Value="42" />
           <strRow Type="String" Value="温度盘列数" />
           <strColm Type="String" Value="温度盘行数" />
           <planetid Type="Int16" Value="0" />
@@ -550,7 +550,7 @@
           <stationID Type="Int16" Value="0" />
           <stationName Type="String" Value="上料XY工站" />
           <posID Type="Int32" Value="0" />
-          <posIDAddr Type="Int32" Value="53" />
+          <posIDAddr Type="Int32" Value="55" />
           <posIDAddrName Type="String" Value="上料模组走料盘点位置" />
           <palletID Type="Int16" Value="0" />
           <palletIDAddr Type="Int32" Value="-1" />
@@ -962,11 +962,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index7>
         <Index8 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="83" />
+          <orcAddr Type="Int32" Value="85" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="83" />
+          <objAddr Type="Int32" Value="85" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="上料模组在上料区" />
           <_setAddrName Type="String" Value="" />

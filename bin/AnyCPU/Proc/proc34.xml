@@ -286,7 +286,7 @@
       </pointList>
     </Index1>
     <Index2 Type="NProcUnit.StepInfo, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-      <enable Type="Boolean" Value="True" />
+      <enable Type="Boolean" Value="False" />
       <name Type="String" Value="运动到放料点" />
       <pointList Type="System.Collections.Generic.List`1[[NProcUnit.InstctBase, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]" ElementType="NProcUnit.N302Sleep, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
         <Index1 Type="NProcUnit.N302Sleep, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
@@ -351,18 +351,19 @@
           <_noPause Type="Boolean" Value="False" />
         </Index1>
         <Index2 Type="NProcUnit.N9CreatPallet, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <stationID Type="Int16" Value="0" />
+          <stationName Type="String" Value="下料XY工站" />
+          <stationID Type="Int16" Value="6" />
           <ptAddrName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
             <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
           </ptAddrName>
-          <ptName Type="System.String[]:System.Array" ElementType="System.String" Dimension="4">
-            <Index1 IsNULL="True" />
-            <Index2 IsNULL="True" />
-            <Index3 IsNULL="True" />
-            <Index4 IsNULL="True" />
+          <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
+            <Index1 Type="String" Value="Auto3左上点" />
+            <Index2 Type="String" Value="Auto3右上点" />
+            <Index3 Type="String" Value="Auto2左下点" />
+            <Index4 Type="String" Value="Auto2右下点" />
           </ptName>
           <ptAddr Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
             <Index1 Type="Int32" Value="-1" />
@@ -371,21 +372,21 @@
             <Index4 Type="Int32" Value="-1" />
           </ptAddr>
           <ptIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="0" />
-            <Index2 Type="Int32" Value="0" />
-            <Index3 Type="Int32" Value="0" />
-            <Index4 Type="Int32" Value="0" />
+            <Index1 Type="Int32" Value="33" />
+            <Index2 Type="Int32" Value="34" />
+            <Index3 Type="Int32" Value="28" />
+            <Index4 Type="Int32" Value="29" />
           </ptIndex>
-          <addrRow Type="Int32" Value="-1" />
-          <addrColm Type="Int32" Value="-1" />
-          <strRow Type="String" Value="" />
-          <strColm Type="String" Value="" />
+          <addrRow Type="Int32" Value="35" />
+          <addrColm Type="Int32" Value="34" />
+          <strRow Type="String" Value="Auto3下料盘列数" />
+          <strColm Type="String" Value="Auto3下料盘行数" />
           <planetid Type="Int16" Value="1" />
           <planetrow Type="Int16" Value="0" />
           <planetcol Type="Int16" Value="0" />
           <instctType Type="NProcUnit.ActionTypeList, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="8" />
           <typeName Type="String" Value="创建料盘" />
-          <name Type="String" Value="创建NG2盘点位" />
+          <name Type="String" Value="创建Auto3盘点位" />
           <index Type="Int16" Value="1" />
           <procID Type="Int32" Value="34" />
           <id Type="Int32" Value="1705999501" />
@@ -420,13 +421,13 @@
           <warnLightself Type="Boolean" Value="False" />
           <visabList Type="System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]">
             <Key1 Type="String" Value="PlanetCoumAddr" />
-            <Value1 Type="Boolean" Value="False" />
+            <Value1 Type="Boolean" Value="True" />
             <Key2 Type="String" Value="PlanetCoum" />
-            <Value2 Type="Boolean" Value="True" />
+            <Value2 Type="Boolean" Value="False" />
             <Key3 Type="String" Value="PlanetRowAddr" />
-            <Value3 Type="Boolean" Value="False" />
+            <Value3 Type="Boolean" Value="True" />
             <Key4 Type="String" Value="PlanetRow" />
-            <Value4 Type="Boolean" Value="True" />
+            <Value4 Type="Boolean" Value="False" />
             <Key5 Type="String" Value="PtX1NameAddr" />
             <Value5 Type="Boolean" Value="False" />
             <Key6 Type="String" Value="PtX1Name" />
@@ -456,7 +457,7 @@
           </visabList>
           <dval Type="System.Collections.Generic.List`1[[System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]" />
           <cval Type="System.Collections.Generic.List`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]" />
-          <comm1 Type="Double" Value="0" />
+          <comm1 Type="Double" Value="6" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
         </Index2>
@@ -516,22 +517,22 @@
           <_noPause Type="Boolean" Value="False" />
         </Index3>
         <Index4 Type="NProcUnit.N10GoPalletPos, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <stationID Type="Int16" Value="-1" />
-          <stationName Type="String" Value="" />
+          <stationID Type="Int16" Value="6" />
+          <stationName Type="String" Value="下料XY工站" />
           <posID Type="Int32" Value="0" />
-          <posIDAddr Type="Int32" Value="-1" />
-          <posIDAddrName Type="String" Value="" />
-          <palletID Type="Int16" Value="0" />
+          <posIDAddr Type="Int32" Value="56" />
+          <posIDAddrName Type="String" Value="下料模组走料盘点位置" />
+          <palletID Type="Int16" Value="1" />
           <palletIDAddr Type="Int32" Value="-1" />
           <palletIDAddrName Type="String" Value="" />
           <posXOffset Type="Double" Value="0" />
-          <posXOffsetAddr Type="Int32" Value="14" />
-          <posXOffsetAddrName Type="String" Value="上料取料X方向补偿" />
+          <posXOffsetAddr Type="Int32" Value="17" />
+          <posXOffsetAddrName Type="String" Value="下料取料X方向补偿" />
           <posYOffset Type="Double" Value="0" />
-          <posYOffsetAddr Type="Int32" Value="15" />
-          <posYOffsetAddrName Type="String" Value="上料取料Y方向补偿" />
-          <noWait Type="Boolean" Value="False" />
-          <dir Type="Boolean" Value="False" />
+          <posYOffsetAddr Type="Int32" Value="18" />
+          <posYOffsetAddrName Type="String" Value="下料取料Y方向补偿" />
+          <noWait Type="Boolean" Value="True" />
+          <dir Type="Boolean" Value="True" />
           <instctType Type="NProcUnit.ActionTypeList, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="9" />
           <typeName Type="String" Value="走料盘点" />
           <name Type="String" Value="走到放料点" />
@@ -594,16 +595,16 @@
           <_noPause Type="Boolean" Value="False" />
         </Index4>
         <Index5 Type="NProcUnit.N2ToPoint, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <stationID Type="Int16" Value="-1" />
+          <stationID Type="Int16" Value="7" />
           <stationIDAddr Type="Int32" Value="-1" />
-          <stationName Type="String" Value="" />
+          <stationName Type="String" Value="下料变距XY工站" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="-1" />
+            <Index1 Type="Int32" Value="13" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="String" Value="" />
+            <Index1 Type="String" Value="Auto3变距点" />
             <Index2 Type="String" Value="" />
           </ptName>
           <pointAddrr Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
@@ -734,13 +735,13 @@
           </visabList>
           <dval Type="System.Collections.Generic.List`1[[System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]" />
           <cval Type="System.Collections.Generic.List`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]" />
-          <comm1 Type="Double" Value="-1" />
+          <comm1 Type="Double" Value="7" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
         </Index5>
         <Index6 Type="NProcUnit.N7WaitMove, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <stationID Type="Int16" Value="10" />
-          <stationName Type="String" Value="上料吸嘴变距工站" />
+          <stationID Type="Int16" Value="7" />
+          <stationName Type="String" Value="下料变距XY工站" />
           <pointIndex Type="Int32" Value="-1" />
           <ptName Type="String" Value="" />
           <pointAddrr Type="Int32" Value="-1" />
@@ -826,13 +827,13 @@
           </visabList>
           <dval Type="System.Collections.Generic.List`1[[System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]" />
           <cval Type="System.Collections.Generic.List`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]" />
-          <comm1 Type="Double" Value="10" />
+          <comm1 Type="Double" Value="7" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
         </Index6>
         <Index7 Type="NProcUnit.N7WaitMove, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <stationID Type="Int16" Value="-1" />
-          <stationName Type="String" Value="上料XY工站" />
+          <stationID Type="Int16" Value="6" />
+          <stationName Type="String" Value="下料XY工站" />
           <pointIndex Type="Int32" Value="-1" />
           <ptName Type="String" Value="" />
           <pointAddrr Type="Int32" Value="-1" />
@@ -918,7 +919,7 @@
           </visabList>
           <dval Type="System.Collections.Generic.List`1[[System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]" />
           <cval Type="System.Collections.Generic.List`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]" />
-          <comm1 Type="Double" Value="2" />
+          <comm1 Type="Double" Value="6" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
         </Index7>
@@ -986,7 +987,7 @@
       </pointList>
     </Index2>
     <Index3 Type="NProcUnit.StepInfo, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-      <enable Type="Boolean" Value="True" />
+      <enable Type="Boolean" Value="False" />
       <name Type="String" Value="吸嘴放料" />
       <pointList Type="System.Collections.Generic.List`1[[NProcUnit.InstctBase, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]" ElementType="NProcUnit.N302Sleep, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
         <Index1 Type="NProcUnit.N302Sleep, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
@@ -1106,16 +1107,16 @@
           <_noPause Type="Boolean" Value="False" />
         </Index2>
         <Index3 Type="NProcUnit.N2ToPoint, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <stationID Type="Int16" Value="-1" />
+          <stationID Type="Int16" Value="8" />
           <stationIDAddr Type="Int32" Value="-1" />
-          <stationName Type="String" Value="" />
+          <stationName Type="String" Value="下料前排吸嘴工站" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="-1" />
+            <Index1 Type="Int32" Value="21" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="String" Value="" />
+            <Index1 Type="String" Value="Auto3取放料点" />
             <Index2 Type="String" Value="" />
           </ptName>
           <pointAddrr Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
@@ -1246,21 +1247,21 @@
           </visabList>
           <dval Type="System.Collections.Generic.List`1[[System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]" />
           <cval Type="System.Collections.Generic.List`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]" />
-          <comm1 Type="Double" Value="-1" />
+          <comm1 Type="Double" Value="8" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
         </Index3>
         <Index4 Type="NProcUnit.N2ToPoint, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <stationID Type="Int16" Value="-1" />
+          <stationID Type="Int16" Value="9" />
           <stationIDAddr Type="Int32" Value="-1" />
-          <stationName Type="String" Value="" />
+          <stationName Type="String" Value="下料后排吸嘴工站" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="-1" />
+            <Index1 Type="Int32" Value="21" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="String" Value="" />
+            <Index1 Type="String" Value="Auto3取放料点" />
             <Index2 Type="String" Value="" />
           </ptName>
           <pointAddrr Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
@@ -1391,13 +1392,13 @@
           </visabList>
           <dval Type="System.Collections.Generic.List`1[[System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]" />
           <cval Type="System.Collections.Generic.List`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]" />
-          <comm1 Type="Double" Value="-1" />
+          <comm1 Type="Double" Value="9" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
         </Index4>
         <Index5 Type="NProcUnit.N7WaitMove, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <stationID Type="Int16" Value="3" />
-          <stationName Type="String" Value="上料前排吸嘴工站" />
+          <stationID Type="Int16" Value="8" />
+          <stationName Type="String" Value="下料前排吸嘴工站" />
           <pointIndex Type="Int32" Value="-1" />
           <ptName Type="String" Value="" />
           <pointAddrr Type="Int32" Value="-1" />
@@ -1483,13 +1484,13 @@
           </visabList>
           <dval Type="System.Collections.Generic.List`1[[System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]" />
           <cval Type="System.Collections.Generic.List`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]" />
-          <comm1 Type="Double" Value="3" />
+          <comm1 Type="Double" Value="8" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
         </Index5>
         <Index6 Type="NProcUnit.N7WaitMove, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <stationID Type="Int16" Value="4" />
-          <stationName Type="String" Value="上料后排吸嘴工站" />
+          <stationID Type="Int16" Value="9" />
+          <stationName Type="String" Value="下料后排吸嘴工站" />
           <pointIndex Type="Int32" Value="-1" />
           <ptName Type="String" Value="" />
           <pointAddrr Type="Int32" Value="-1" />
@@ -1575,7 +1576,7 @@
           </visabList>
           <dval Type="System.Collections.Generic.List`1[[System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]" />
           <cval Type="System.Collections.Generic.List`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]" />
-          <comm1 Type="Double" Value="4" />
+          <comm1 Type="Double" Value="9" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
         </Index6>
@@ -1751,16 +1752,16 @@
           <_noPause Type="Boolean" Value="False" />
         </Index9>
         <Index10 Type="NProcUnit.N2ToPoint, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <stationID Type="Int16" Value="-1" />
+          <stationID Type="Int16" Value="8" />
           <stationIDAddr Type="Int32" Value="-1" />
-          <stationName Type="String" Value="" />
+          <stationName Type="String" Value="下料前排吸嘴工站" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="-1" />
+            <Index1 Type="Int32" Value="1" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="String" Value="" />
+            <Index1 Type="String" Value="初始位" />
             <Index2 Type="String" Value="" />
           </ptName>
           <pointAddrr Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
@@ -1891,21 +1892,21 @@
           </visabList>
           <dval Type="System.Collections.Generic.List`1[[System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]" />
           <cval Type="System.Collections.Generic.List`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]" />
-          <comm1 Type="Double" Value="-1" />
+          <comm1 Type="Double" Value="8" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
         </Index10>
         <Index11 Type="NProcUnit.N2ToPoint, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <stationID Type="Int16" Value="-1" />
+          <stationID Type="Int16" Value="9" />
           <stationIDAddr Type="Int32" Value="-1" />
-          <stationName Type="String" Value="" />
+          <stationName Type="String" Value="下料后排吸嘴工站" />
           <stationNameAddrName Type="String" Value="" />
           <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="Int32" Value="-1" />
+            <Index1 Type="Int32" Value="1" />
             <Index2 Type="Int32" Value="-1" />
           </pointIndex>
           <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
-            <Index1 Type="String" Value="" />
+            <Index1 Type="String" Value="初始位" />
             <Index2 Type="String" Value="" />
           </ptName>
           <pointAddrr Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
@@ -2036,7 +2037,7 @@
           </visabList>
           <dval Type="System.Collections.Generic.List`1[[System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]" />
           <cval Type="System.Collections.Generic.List`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]" />
-          <comm1 Type="Double" Value="-1" />
+          <comm1 Type="Double" Value="9" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
         </Index11>
@@ -2386,7 +2387,7 @@
             <Index1 Type="Int32" Value="0" />
             <Index2 Type="Int32" Value="0" />
           </warnTime>
-          <disable Type="Boolean" Value="True" />
+          <disable Type="Boolean" Value="False" />
           <breakP Type="Boolean" Value="False" />
           <warnLightself Type="Boolean" Value="False" />
           <visabList Type="System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]">
@@ -2450,7 +2451,7 @@
             <Index1 Type="Int32" Value="0" />
             <Index2 Type="Int32" Value="0" />
           </warnTime>
-          <disable Type="Boolean" Value="True" />
+          <disable Type="Boolean" Value="False" />
           <breakP Type="Boolean" Value="False" />
           <warnLightself Type="Boolean" Value="False" />
           <visabList Type="System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]">
@@ -2535,7 +2536,7 @@
             <Index1 Type="Int32" Value="0" />
             <Index2 Type="Int32" Value="0" />
           </warnTime>
-          <disable Type="Boolean" Value="True" />
+          <disable Type="Boolean" Value="False" />
           <breakP Type="Boolean" Value="False" />
           <warnLightself Type="Boolean" Value="False" />
           <visabList Type="System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]">

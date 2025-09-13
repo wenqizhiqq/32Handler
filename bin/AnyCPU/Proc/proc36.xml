@@ -286,7 +286,7 @@
       </pointList>
     </Index1>
     <Index2 Type="NProcUnit.StepInfo, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-      <enable Type="Boolean" Value="True" />
+      <enable Type="Boolean" Value="False" />
       <name Type="String" Value="运动到放料点" />
       <pointList Type="System.Collections.Generic.List`1[[NProcUnit.InstctBase, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]" ElementType="NProcUnit.N302Sleep, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
         <Index1 Type="NProcUnit.N302Sleep, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
@@ -351,18 +351,19 @@
           <_noPause Type="Boolean" Value="False" />
         </Index1>
         <Index2 Type="NProcUnit.N9CreatPallet, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <stationID Type="Int16" Value="0" />
+          <stationName Type="String" Value="下料XY工站" />
+          <stationID Type="Int16" Value="6" />
           <ptAddrName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
             <Index1 Type="String" Value="" />
             <Index2 Type="String" Value="" />
             <Index3 Type="String" Value="" />
             <Index4 Type="String" Value="" />
           </ptAddrName>
-          <ptName Type="System.String[]:System.Array" ElementType="System.String" Dimension="4">
-            <Index1 IsNULL="True" />
-            <Index2 IsNULL="True" />
-            <Index3 IsNULL="True" />
-            <Index4 IsNULL="True" />
+          <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
+            <Index1 Type="String" Value="Fix2左上点" />
+            <Index2 Type="String" Value="Fix2右上点" />
+            <Index3 Type="String" Value="Fix2左下点" />
+            <Index4 Type="String" Value="Fix2右下点" />
           </ptName>
           <ptAddr Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
             <Index1 Type="Int32" Value="-1" />
@@ -371,15 +372,15 @@
             <Index4 Type="Int32" Value="-1" />
           </ptAddr>
           <ptIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="4">
-            <Index1 Type="Int32" Value="0" />
-            <Index2 Type="Int32" Value="0" />
-            <Index3 Type="Int32" Value="0" />
-            <Index4 Type="Int32" Value="0" />
+            <Index1 Type="Int32" Value="47" />
+            <Index2 Type="Int32" Value="48" />
+            <Index3 Type="Int32" Value="49" />
+            <Index4 Type="Int32" Value="50" />
           </ptIndex>
-          <addrRow Type="Int32" Value="-1" />
-          <addrColm Type="Int32" Value="-1" />
-          <strRow Type="String" Value="" />
-          <strColm Type="String" Value="" />
+          <addrRow Type="Int32" Value="39" />
+          <addrColm Type="Int32" Value="38" />
+          <strRow Type="String" Value="FIX2下料盘列数" />
+          <strColm Type="String" Value="FIX2下料盘行数" />
           <planetid Type="Int16" Value="1" />
           <planetrow Type="Int16" Value="0" />
           <planetcol Type="Int16" Value="0" />
@@ -420,13 +421,13 @@
           <warnLightself Type="Boolean" Value="False" />
           <visabList Type="System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]">
             <Key1 Type="String" Value="PlanetCoumAddr" />
-            <Value1 Type="Boolean" Value="False" />
+            <Value1 Type="Boolean" Value="True" />
             <Key2 Type="String" Value="PlanetCoum" />
-            <Value2 Type="Boolean" Value="True" />
+            <Value2 Type="Boolean" Value="False" />
             <Key3 Type="String" Value="PlanetRowAddr" />
-            <Value3 Type="Boolean" Value="False" />
+            <Value3 Type="Boolean" Value="True" />
             <Key4 Type="String" Value="PlanetRow" />
-            <Value4 Type="Boolean" Value="True" />
+            <Value4 Type="Boolean" Value="False" />
             <Key5 Type="String" Value="PtX1NameAddr" />
             <Value5 Type="Boolean" Value="False" />
             <Key6 Type="String" Value="PtX1Name" />
@@ -456,17 +457,17 @@
           </visabList>
           <dval Type="System.Collections.Generic.List`1[[System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]" />
           <cval Type="System.Collections.Generic.List`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]" />
-          <comm1 Type="Double" Value="0" />
+          <comm1 Type="Double" Value="6" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
         </Index2>
         <Index3 Type="NProcUnit.N10GoPalletPos, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <stationID Type="Int16" Value="-1" />
-          <stationName Type="String" Value="" />
+          <stationID Type="Int16" Value="6" />
+          <stationName Type="String" Value="下料XY工站" />
           <posID Type="Int32" Value="0" />
-          <posIDAddr Type="Int32" Value="-1" />
-          <posIDAddrName Type="String" Value="" />
-          <palletID Type="Int16" Value="0" />
+          <posIDAddr Type="Int32" Value="56" />
+          <posIDAddrName Type="String" Value="下料模组走料盘点位置" />
+          <palletID Type="Int16" Value="1" />
           <palletIDAddr Type="Int32" Value="-1" />
           <palletIDAddrName Type="String" Value="" />
           <posXOffset Type="Double" Value="0" />
@@ -475,8 +476,8 @@
           <posYOffset Type="Double" Value="0" />
           <posYOffsetAddr Type="Int32" Value="15" />
           <posYOffsetAddrName Type="String" Value="上料取料Y方向补偿" />
-          <noWait Type="Boolean" Value="False" />
-          <dir Type="Boolean" Value="False" />
+          <noWait Type="Boolean" Value="True" />
+          <dir Type="Boolean" Value="True" />
           <instctType Type="NProcUnit.ActionTypeList, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="9" />
           <typeName Type="String" Value="走料盘点" />
           <name Type="String" Value="走到放料点" />

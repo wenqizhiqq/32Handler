@@ -219,8 +219,8 @@
             <Index3 Type="Int32" Value="-1" />
             <Index4 Type="Int32" Value="-1" />
           </ptIndex>
-          <addrRow Type="Int32" Value="25" />
-          <addrColm Type="Int32" Value="24" />
+          <addrRow Type="Int32" Value="27" />
+          <addrColm Type="Int32" Value="26" />
           <strRow Type="String" Value="上料料盘列数" />
           <strColm Type="String" Value="上料料盘行数" />
           <planetid Type="Int16" Value="0" />

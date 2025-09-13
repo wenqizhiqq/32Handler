@@ -168,6 +168,10 @@ namespace HandlerData.Trays
         {
             double startRowOffset = m_reg.GetDValue("小车起始行距离");
             double startColOffset = m_reg.GetDValue("小车起始列距离");
+
+            m_reg.SetDValue("检测模组行数-走料盘点", _Row == 1 ? 2 : _Row);//1行平台创建料盘点失败
+            m_reg.SetDValue("检测模组列数-走料盘点", _Col == 1 ? 2 : _Col);
+
             _ColOffset = _Col == 1 ? 40 : HandlerInfo.Instance._VarietySettingInfo._trayDefinitionInfo._CarInfo._YOffset;
             _RowOffset = _Row == 1 ? 40 : HandlerInfo.Instance._VarietySettingInfo._trayDefinitionInfo._CarInfo._XOffset;
 
@@ -201,7 +205,7 @@ namespace HandlerData.Trays
             NPoint nPoint4 = new NPoint();
             nPoint4.name = _IsFront == true ? "前上料小车右上点" : "后上料小车右上点";
             _Motion.GetPoint(stationID_上料XY工站, ref nPoint4);
-            nPoint4.pos[0] = nPoint3.pos[0] + _ColOffset * (_Col - 1);
+            nPoint4.pos[0] = nPoint3.pos[0] + _ColOffset * ((_Col - 1) == 0 ? 1 : (_Col - 1));
             nPoint4.pos[1] = nPoint3.pos[1];
             _Motion.SetPoint(stationID_上料XY工站, nPoint4);
 
@@ -210,7 +214,7 @@ namespace HandlerData.Trays
             nPoint5.name = _IsFront == true ? "前上料小车左下点" : "后上料小车左下点";
             _Motion.GetPoint(stationID_上料XY工站, ref nPoint5);
             nPoint5.pos[0] = nPoint3.pos[0];
-            nPoint5.pos[1] = nPoint3.pos[1] - _RowOffset * (_Row - 1);
+            nPoint5.pos[1] = nPoint3.pos[1] - _RowOffset * ((_Row - 1) == 0 ? 1 : (_Row - 1));
             _Motion.SetPoint(stationID_上料XY工站, nPoint5);
 
             //右下点

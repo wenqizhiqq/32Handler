@@ -1445,11 +1445,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index15>
         <Index16 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="83" />
+          <orcAddr Type="Int32" Value="85" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="83" />
+          <objAddr Type="Int32" Value="85" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="上料模组在上料区" />
           <_setAddrName Type="String" Value="" />
@@ -1524,11 +1524,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index16>
         <Index17 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="85" />
+          <orcAddr Type="Int32" Value="87" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="85" />
+          <objAddr Type="Int32" Value="87" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="搬运模组在上料区" />
           <_setAddrName Type="String" Value="" />
@@ -1603,11 +1603,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index17>
         <Index18 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="86" />
+          <orcAddr Type="Int32" Value="88" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="86" />
+          <objAddr Type="Int32" Value="88" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="搬运模组在下料区" />
           <_setAddrName Type="String" Value="" />
@@ -1682,11 +1682,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index18>
         <Index19 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="95" />
+          <orcAddr Type="Int32" Value="97" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="95" />
+          <objAddr Type="Int32" Value="97" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="结盘" />
           <_setAddrName Type="String" Value="" />
@@ -1761,11 +1761,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index19>
         <Index20 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="96" />
+          <orcAddr Type="Int32" Value="98" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="96" />
+          <objAddr Type="Int32" Value="98" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="出盘" />
           <_setAddrName Type="String" Value="" />
@@ -1840,11 +1840,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index20>
         <Index21 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="98" />
+          <orcAddr Type="Int32" Value="100" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="98" />
+          <objAddr Type="Int32" Value="100" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="前小车当前震动次数" />
           <_setAddrName Type="String" Value="" />
@@ -1919,11 +1919,11 @@
           <_noPause Type="Boolean" Value="False" />
         </Index21>
         <Index22 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
-          <orcAddr Type="Int32" Value="99" />
+          <orcAddr Type="Int32" Value="101" />
           <orcAddrAddress Type="Int32" Value="-1" />
           <setAddr Type="Int32" Value="-1" />
           <setAddrAddress Type="Int32" Value="-1" />
-          <objAddr Type="Int32" Value="99" />
+          <objAddr Type="Int32" Value="101" />
           <objAddrAddress Type="Int32" Value="-1" />
           <_orcAddrName Type="String" Value="后小车当前震动次数" />
           <_setAddrName Type="String" Value="" />

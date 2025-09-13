@@ -708,9 +708,9 @@ namespace HandlerData.Trays
                                                                 $"Sn:{_Materials[trayStartRow, TrayStartCol]._MaterialInfo._Sn} " +
                                                                 $"被吸嘴 {nozzleArray._Nozzles[NozzleStartRow, nozzleCol]._Name} " +
                                                                 $"放在 第{trayStartRow} 行 第{TrayStartCol}列 ");
-                            return true;
                         }
                     }
+                    return true;
                 }
                 return false;
             }
