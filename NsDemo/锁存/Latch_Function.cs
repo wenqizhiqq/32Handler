@@ -1,4 +1,4 @@
-﻿using MachineSensor.锁存;
+﻿ 
 using NMotionCtrl;
 using NsDemo.料仓;
 using NVarConfig;
@@ -23,28 +23,26 @@ namespace NsDemo.锁存
 
 
 
-        LatchSensor FrontShuttle_Latch = null;
-
+        Latch​Sensor_PDO FrontShuttle_Latch = new LatchSensor_PDO("前梭车");
+ 
         /// <summary>
         /// 在轴开始运行前调用，StartFrontShuttleLatch()
         /// </summary>
         public void StartFrontShuttleLatch()
         {
-            ushort slaveid = 1019;
+ 
             string StationName = "前梭车X";
             int pulse_num = 500;//脉冲当量
-
-            if (FrontShuttle_Latch == null)
-            {
-                FrontShuttle_Latch = new LatchSensor(slaveid);
-            }
             short id = m_Motion.GetStationIDByName(StationName);
             NPoint nPoint1 = new NPoint();
             nPoint1.index = -1;
             m_Motion.GetPoint(id, ref nPoint1);//获取当前工站位置
             double daa = nPoint1.pos[0] * pulse_num;
+
+
             FrontShuttle_Latch.SetCurEncoderValue((int)daa);
             FrontShuttle_Latch.StartRun();
+ 
         }
 
         /// <summary>
@@ -55,11 +53,9 @@ namespace NsDemo.锁存
         /// <returns></returns>
         public List<int> ReadFrontShuttleLatch(int id)
         {
-            if (FrontShuttle_Latch == null)
-            {
-                return null;
-            }
-            return FrontShuttle_Latch.ReadValue(id);
+            List<int> data = new List<int>();
+             FrontShuttle_Latch.ReadValue_RiseEdge(id,ref data);
+            return data;
         }
 
 
@@ -67,40 +63,31 @@ namespace NsDemo.锁存
 
         #endregion
         #region //==========================================后梭车锁存========================================//
-        LatchSensor BackShuttle_Latch = null;
+        Latch​Sensor_PDO BackShuttle_Latch = new LatchSensor_PDO("后梭车");
         /// <summary>
         /// 在轴开始运行前调用，StartBackShuttleLatch()
         /// </summary>
         public void StartBackShuttleLatch()
         {
-            ushort slaveid = 1020;
             string StationName = "后梭车X";
             int pulse_num = 500;//脉冲当量
-
-            if (BackShuttle_Latch == null)
-            {
-                BackShuttle_Latch = new LatchSensor(slaveid);
-            }
             short id = m_Motion.GetStationIDByName(StationName);
             NPoint nPoint1 = new NPoint();
             nPoint1.index = -1;
             m_Motion.GetPoint(id, ref nPoint1);//获取当前工站位置
             double daa = nPoint1.pos[0] * pulse_num;
+
             BackShuttle_Latch.SetCurEncoderValue((int)daa);
             BackShuttle_Latch.StartRun();
 
 
         }
 
-
-
         public List<int> ReadBackShuttleLatch(int id)
         {
-            if (BackShuttle_Latch == null)
-            {
-                return null;
-            }
-            return BackShuttle_Latch.ReadValue(id);
+            List<int> data = new List<int>();
+            BackShuttle_Latch.ReadValue_RiseEdge(id, ref data);
+            return data;
         }
 
 

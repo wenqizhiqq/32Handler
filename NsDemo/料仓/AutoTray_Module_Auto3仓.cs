@@ -83,8 +83,12 @@ namespace NsDemo.料仓
             int sensor_检测2 = IO_Input_Sensor_料盘检测2_触发.ReadIO();
             int sensor_检测1 = IO_Input_Sensor_料盘检测1_触发.ReadIO();
             int sensor_感应2 = IO_Input_Sensor_料盘感应2_触发.ReadIO();
+            int sensor_感应2_500 = IO_Input_Sensor_料盘感应2_触发.ReadIO(500);
+            
             int sensor_感应1 = IO_Input_Sensor_料盘感应1_触发.ReadIO();
             int sensor_料盘有无 = IO_Input_Sensor_料盘有无检测_触发.ReadIO();
+            int sensor_料盘有无_500 = IO_Input_Sensor_料盘有无检测_触发.ReadIO(500);
+             
             int sensor_分盘气缸1_正 = IO_Input_Sensor_分盘气缸1_正.ReadIO();
             int sensor_分盘气缸2_正 = IO_Input_Sensor_分盘气缸2_正.ReadIO();
             int sensor_分盘气缸3_正 = IO_Input_Sensor_分盘气缸3_正.ReadIO();
@@ -94,7 +98,8 @@ namespace NsDemo.料仓
             int sensor_分盘气缸3_负 = IO_Input_Sensor_分盘气缸3_负.ReadIO();
             int sensor_分盘气缸4_负 = IO_Input_Sensor_分盘气缸4_负.ReadIO();
             int sensor_满仓感应 = IO_Input_Sensor_满料感应.ReadIO();
-
+            int SensorStatus_搬运夹爪上下_正 = IO_Input_Sensor_搬运夹爪上下_正.ReadIO();
+            int SensorStatus_搬运夹爪上下_负 = IO_Input_Sensor_搬运夹爪上下_负.ReadIO();
             if (sensor_检测5 == 0)
             {//下次满足sensor_检测5 == 1，需要敲盘
                 isKnockTray = false;
@@ -110,6 +115,8 @@ namespace NsDemo.料仓
                 sensor_检测3 == 1 &&
                 sensor_检测4 == 1 &&
                 sensor_检测5 == 1 &&
+                SensorStatus_搬运夹爪上下_正 == 0 &&
+                SensorStatus_搬运夹爪上下_负 == 1 &&
                 isNewTrayNextCome)
             {
                 isNewTrayNextCome = false;
@@ -208,7 +215,7 @@ namespace NsDemo.料仓
                 sensor_检测5 == 1 &&
                 sensor_感应2 == 0 &&
                 sensor_感应1 == 0 &&
-                (TrayManager.GetInstance().m_Auto2ULoadTray.TrayIsFull() == true || GetLiquidationFlag() == true)
+                (TrayManager.GetInstance().m_Auto3ULoadTray.TrayIsFull() == true || GetLiquidationFlag() == true)
                 &&
                 sensor_料盘有无 == 0
                 )
@@ -224,7 +231,7 @@ namespace NsDemo.料仓
                     sensor_感应2 == 0 &&
                     sensor_感应1 == 0 &&
                     sensor_料盘有无 == 0 &&
-                    (TrayManager.GetInstance().m_Auto2ULoadTray.TrayIsFull() == true || GetLiquidationFlag() == true)
+                    (TrayManager.GetInstance().m_Auto3ULoadTray.TrayIsFull() == true || GetLiquidationFlag() == true)
                  )
             {     //检测4-检测3触发 满料  或者 强行下盘标记///
                 _procunit.PJumpStep(info.ProcID, (short)3, (short)0);
@@ -237,7 +244,7 @@ namespace NsDemo.料仓
                 sensor_感应2 == 0 &&
                 sensor_感应1 == 0 &&
                 sensor_料盘有无 == 0 &&
-                (TrayManager.GetInstance().m_Auto2ULoadTray.TrayIsFull() == true || GetLiquidationFlag() == true)
+                (TrayManager.GetInstance().m_Auto3ULoadTray.TrayIsFull() == true || GetLiquidationFlag() == true)
                 )
             {//检测3触发 满料  或者 强行下盘标记///
                 _procunit.PJumpStep(info.ProcID, (short)4, (short)0);
@@ -255,7 +262,18 @@ namespace NsDemo.料仓
                 _procunit.PJumpStep(info.ProcID, (short)5, (short)0);
                 return 0;
             }
-
+            else if (
+                    sensor_检测3 == 0 &&
+                    sensor_检测4 == 0 &&
+                    sensor_检测5 == 0 &&
+                    sensor_感应2 == 1 &&
+                    sensor_感应1 == 0 &&
+                    sensor_料盘有无 == 0
+                    )
+            {    //感应2触发  ///
+                _procunit.PJumpStep(info.ProcID, (short)6, (short)0);
+                return 0;
+            }
             else if (
                 sensor_检测3 == 0 &&
                 sensor_检测4 == 0 &&
@@ -268,18 +286,7 @@ namespace NsDemo.料仓
                 _procunit.PJumpStep(info.ProcID, (short)6, (short)0);
                 return 0;
             }
-            else if (
-                sensor_检测3 == 0 &&
-                sensor_检测4 == 0 &&
-                sensor_检测5 == 0 &&
-                sensor_感应2 == 0 &&
-                sensor_感应1 == 0 &&
-            sensor_料盘有无 == 1
-                )
-            {//料盘有无触发  ////
-                _procunit.PJumpStep(info.ProcID, (short)7, (short)0);
-                return 0;
-            }
+
             else if (
                 sensor_检测3 == 0 &&
                 sensor_检测4 == 0 &&
@@ -297,6 +304,18 @@ namespace NsDemo.料仓
              )
             {//分盘气缸伸出-有无触发-感应1触发-在初始位
                 _procunit.PJumpStep(info.ProcID, (short)8, (short)0);
+                return 0;
+            }
+            else if (
+                    sensor_检测3 == 0 &&
+                    sensor_检测4 == 0 &&
+                    sensor_检测5 == 0 &&
+                    sensor_感应2_500 == 0 &&
+                    sensor_感应1 == 0 &&
+                    sensor_料盘有无_500 == 1
+                    )
+            {//料盘有无触发  ////
+                _procunit.PJumpStep(info.ProcID, (short)7, (short)0);
                 return 0;
             }
             return 0;
@@ -407,6 +426,10 @@ namespace NsDemo.料仓
         private IO_Input_Sensor IO_Input_Sensor_分盘气缸2_正 = new IO_Input_Sensor("Auto3仓气缸2+", 2);
         private IO_Input_Sensor IO_Input_Sensor_分盘气缸3_正 = new IO_Input_Sensor("Auto3仓气缸3+", 2);
         private IO_Input_Sensor IO_Input_Sensor_分盘气缸4_正 = new IO_Input_Sensor("Auto3仓气缸4+", 2);
+
+        private IO_Input_Sensor IO_Input_Sensor_搬运夹爪上下_负 = new IO_Input_Sensor("料盘搬运上下-", 500);
+        private IO_Input_Sensor IO_Input_Sensor_搬运夹爪上下_正 = new IO_Input_Sensor("料盘搬运上下+", 500);
+
         private DateTime LastTip_FullBinAlarm = DateTime.MinValue;
         private bool isFirstInit = false;
 
@@ -436,6 +459,9 @@ namespace NsDemo.料仓
             IO_Input_Sensor_分盘气缸3_正.Func_ReadIO += ReadIO;
             IO_Input_Sensor_分盘气缸4_正.Func_ReadIO += ReadIO;
             IO_Input_Sensor_满料感应.Func_ReadIO += ReadIO;
+
+            IO_Input_Sensor_搬运夹爪上下_负.Func_ReadIO += ReadIO;
+            IO_Input_Sensor_搬运夹爪上下_正.Func_ReadIO += ReadIO;
         }
 
         #endregion

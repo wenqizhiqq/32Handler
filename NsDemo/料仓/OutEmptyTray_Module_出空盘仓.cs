@@ -87,7 +87,7 @@ namespace NsDemo.料仓
                  sensor_料盘有无 == 0
                )
             {//检测3 4  触发   
-                _procunit.PJumpStep(info.ProcID, (short)2, (short)0);
+                _procunit.PJumpStep(info.ProcID, (short)3, (short)0);
                 return 0;
             }
             else if (
@@ -97,7 +97,7 @@ namespace NsDemo.料仓
                 sensor_感应1 == 0 &&
                 sensor_料盘有无 == 0)
             {//检测3  触发
-                _procunit.PJumpStep(info.ProcID, (short)3, (short)0);
+                _procunit.PJumpStep(info.ProcID, (short)4, (short)0);
                 return 0;
             }
             else if (
@@ -107,7 +107,7 @@ namespace NsDemo.料仓
                 sensor_感应1 == 0 &&
                 sensor_料盘有无 == 0)
             {//检测3  感应2触发
-                _procunit.PJumpStep(info.ProcID, (short)4, (short)0);
+                _procunit.PJumpStep(info.ProcID, (short)5, (short)0);
                 return 0;
             }
             else if (
@@ -117,7 +117,7 @@ namespace NsDemo.料仓
                 sensor_感应1 == 0 &&
                 sensor_料盘有无 == 1)
             {//感应2  有无触发
-                _procunit.PJumpStep(info.ProcID, (short)5, (short)0);
+                _procunit.PJumpStep(info.ProcID, (short)6, (short)0);
                 return 0;
             }
             else if (
@@ -127,7 +127,7 @@ namespace NsDemo.料仓
                 sensor_感应1 == 0 &&
                 sensor_料盘有无 == 1)
             {//有无触发
-                _procunit.PJumpStep(info.ProcID, (short)6, (short)0);
+                _procunit.PJumpStep(info.ProcID, (short)7, (short)0);
                 return 0;
             }
             else if (
@@ -144,7 +144,7 @@ namespace NsDemo.料仓
                  )
                  )
             {//料盘有无-感应1触发-分盘气缸伸出
-                _procunit.PJumpStep(info.ProcID, (short)7, (short)0);
+                _procunit.PJumpStep(info.ProcID, (short)8, (short)0);
                 return 0;
             }
             else if (
@@ -162,7 +162,7 @@ namespace NsDemo.料仓
                    )
                    )
             {//分盘伸出 有无 分盘位以上
-                _procunit.PJumpStep(info.ProcID, (short)8, (short)0);
+                _procunit.PJumpStep(info.ProcID, (short)10, (short)0);
                 return 0;
             }
             else if (
@@ -180,7 +180,7 @@ namespace NsDemo.料仓
                  )
              )
             {//分盘伸出 有无 分盘位以下初始位以上
-                _procunit.PJumpStep(info.ProcID, (short)9, (short)0);
+                _procunit.PJumpStep(info.ProcID, (short)10, (short)0);
                 return 0;
             }
             else if (
@@ -199,18 +199,25 @@ namespace NsDemo.料仓
                  )
                  )
             {//分盘缩回 感应1 有无
-                _procunit.PJumpStep(info.ProcID, (short)10, (short)0);
+                _procunit.PJumpStep(info.ProcID, (short)9, (short)0);
                 return 0;
             }
             else if (
-                sensor_检测3 == 0 &&
-                sensor_检测4 == 0 &&
-                sensor_感应2 == 0 &&
-                sensor_感应1 == 0 &&
-                sensor_料盘有无 == 0 &&
-                sensor_检测1 == 1
-                )
-            {//检测1
+                 sensor_检测3 == 0 &&
+                 sensor_检测4 == 0 &&
+
+                 sensor_感应2 == 0 &&
+                 sensor_感应1 == 0 &&
+                 sensor_料盘有无 == 1 &&
+                 isStation_在初始位()==false &&
+                 (
+                 sensor_分盘气缸1_负 == 1 &&
+                 sensor_分盘气缸2_负 == 1 &&
+                 sensor_分盘气缸3_负 == 1 &&
+                 sensor_分盘气缸4_负 == 1
+                 )
+                 )
+            {//分盘缩回 感应1 有无
                 _procunit.PJumpStep(info.ProcID, (short)11, (short)0);
                 return 0;
             }
@@ -353,9 +360,12 @@ namespace NsDemo.料仓
 
             IO_Input_Sensor_料盘检测4_触发.Func_ReadIO += ReadIO;
             IO_Input_Sensor_料盘检测3_触发.Func_ReadIO += ReadIO;
+            IO_Input_Sensor_料盘检测2_触发.Func_ReadIO += ReadIO;
+            IO_Input_Sensor_料盘检测1_触发.Func_ReadIO += ReadIO;
             IO_Input_Sensor_料盘感应2_触发.Func_ReadIO += ReadIO;
             IO_Input_Sensor_料盘感应1_触发.Func_ReadIO += ReadIO;
             IO_Input_Sensor_料盘有无检测_触发.Func_ReadIO += ReadIO;
+            IO_Input_Sensor_出空盘仓满料感应_触发.Func_ReadIO += ReadIO;
             IO_Input_Sensor_分盘气缸1_负.Func_ReadIO += ReadIO;
             IO_Input_Sensor_分盘气缸2_负.Func_ReadIO += ReadIO;
             IO_Input_Sensor_分盘气缸3_负.Func_ReadIO += ReadIO;

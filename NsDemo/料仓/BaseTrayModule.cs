@@ -154,44 +154,45 @@ namespace NsDemo.料仓
         /// <summary>
         /// 流水线高速 时的速度
         /// </summary>
-        public int HighSpeed { get; set; } = 50;
+   
+        public int HighSpeed { get { return (int)m_reg.GetDValue("流道速度-高速"); } set { m_reg.SetDValue("流道速度-高速", value); } }
         /// <summary>
         /// 流水线高速 时的加速度
         /// </summary>
-        public int HighAcc { get; set; } = 50;
+        public int HighAcc { get { return (int)m_reg.GetDValue("流道速度-高速加速度"); } set { m_reg.SetDValue("流道速度-高速加速度", value); } }
         /// <summary>
         ///  流水线高速 时的减速度
         /// </summary>
         /// 
-        public int HighDec { get; set; } = 50;
+        public int HighDec { get { return (int)m_reg.GetDValue("流道速度-高速减速度"); } set { m_reg.SetDValue("流道速度-高速减速度", value); } }
 
         /// <summary>
         /// 流水线中速 时的速度
         /// </summary>
-        public int MediumSpeed { get; set; } = 25;
+        public int MediumSpeed { get { return (int)m_reg.GetDValue("流道速度-中速"); } set { m_reg.SetDValue("流道速度-中速", value); } }
         /// <summary>
         /// 流水线中速 时的加速度
         /// </summary>
-        public int MediumAcc { get; set; } = 25;
+        public int MediumAcc { get { return (int)m_reg.GetDValue("流道速度-中速加速度"); } set { m_reg.SetDValue("流道速度-中速加速度", value); } }
         /// <summary>
         ///  流水线中速 时的减速度
         /// </summary>
         /// 
-        public int MediumDec { get; set; } = 25;
+        public int MediumDec { get { return (int)m_reg.GetDValue("流道速度-中速减速度"); } set { m_reg.SetDValue("流道速度-中速减速度", value); } }
 
         /// <summary>
         /// 流水线低速 时的速度
         /// </summary>
-        public int LowSpeed { get; set; } = 5;
+        public int LowSpeed { get { return (int)m_reg.GetDValue("流道速度-低速"); } set { m_reg.SetDValue("流道速度-低速", value); } }
         /// <summary>
         /// 流水线低速 时的加速度
         /// </summary>
-        public int LowAcc { get; set; } = 5;
+        public int LowAcc { get { return (int)m_reg.GetDValue("流道速度-低速加速度"); } set { m_reg.SetDValue("流道速度-低速加速度", value); } }
         /// <summary>
         ///  流水线低速 时的减速度
         /// </summary>
         /// 
-        public int LowDec { get; set; } = 5;
+        public int LowDec { get { return (int)m_reg.GetDValue("流道速度-低速减速度"); } set { m_reg.SetDValue("流道速度-低速减速度", value); } }
 
         public enum SpeedMode
         {

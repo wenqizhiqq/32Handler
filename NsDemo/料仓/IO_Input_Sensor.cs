@@ -82,21 +82,22 @@ namespace NsDemo.料仓
             return isSignalStable;
         }
 
-
+     
         /// <summary>
-        ///读IO信号
+        ///读IO信号  信号保持一定时间才有效
         /// </summary>
         /// <returns>触发为1 没触发为0 读取中为2</returns>
-        public int ReadIO(int msTime = 3000)
+        public int ReadIO(int msTime = 50)
         {
             int ret = Func_ReadIO(IOName);
-            if (ret != LastRet) 
+
+            if (ret != LastRet)
             {
                 LastRet = ret;
                 Last_Trigger = DateTime.Now;
             }
             TimeSpan span = DateTime.Now - Last_Trigger;
-            if(span.TotalMilliseconds >= msTime)
+            if (span.TotalMilliseconds >= msTime)
             {
                 return LastRet;
             }
