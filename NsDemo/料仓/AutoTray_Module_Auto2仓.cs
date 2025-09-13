@@ -418,6 +418,7 @@ namespace NsDemo.料仓
         private bool isFirstInit = false;
         private void initModule()
         {
+            LineName = "Auto2仓流水线";
             if (isFirstInit)
             {
                 return;

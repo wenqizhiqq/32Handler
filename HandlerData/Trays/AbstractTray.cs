@@ -966,7 +966,6 @@ namespace HandlerData.Trays
             short count = 0;
             try
             {
-
                 for (int trayRow = trayStartRow, nozzleRow = 0; nozzleRow < nozzleArray._Row && trayRow < _Row; trayRow += _TrayNozzleRowOffset, nozzleRow++) 
                 {
                     if (trayRow >= _Row) return count;
@@ -1203,6 +1202,8 @@ namespace HandlerData.Trays
         protected void CheckTakeCount(NozzleArray nozzleArray)
         {
             int curTakeNum = nozzleArray.GetNozzleMaterialCount() + nozzleArray._TakePutMaterialsInfo._OperationCount;
+
+
             if (curTakeNum <= nozzleArray._TakePutMaterialsInfo._MaxTakeNum || nozzleArray._TakePutMaterialsInfo._MaxTakeNum == -1)  return;
             for (int row = nozzleArray._TakePutMaterialsInfo._OperationNozzleMark.GetLength(0) - 1; row >= 0; row--) 
             {

@@ -167,7 +167,7 @@ namespace HandlerData.Trays
             try
             {
                 short count = 0;
-                bool[,] nozzleTakeStatus = (bool[,])nozzleArray._TakePutMaterialsInfo._OperationNozzleMark.Clone();
+                bool[,] nozzleTakeStatus = (bool[,])nozzleArray._TakePutMaterialsInfo._OperationNozzleMark.Clone();//标记哪些吸嘴取物料
 
                 for (short row = 0; row < _Row; row++)
                 {
