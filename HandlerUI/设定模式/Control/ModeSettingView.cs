@@ -1,9 +1,10 @@
-﻿using HandlerLog;
+﻿using EW.Hanlder.Common.Commons;
+using HandlerData.FileOperation;
+using HandlerLog;
 using HandlerUI.UIOperation;
 using NVarConfig;
 using System;
 using System.Windows.Forms;
-using HandlerData.FileOperation;
 
 namespace HandlerUI.设定模式.Control
 {
@@ -42,6 +43,16 @@ namespace HandlerUI.设定模式.Control
             HandlerInfo.Instance.SaveModeSettingInfo();
             HLog.Instance.WriteLogUI($"点击了 模式设定 应用 按钮");
 
+        }
+
+        private void textBox1_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            TextBoxKeyPressHelper.Instance.TextBox_NumberKeyPress(sender, e); 
+        }
+
+        private void textBox2_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            TextBoxKeyPressHelper.Instance.TextBox_Decimal_KeyPress(sender, e);
         }
     }
 }

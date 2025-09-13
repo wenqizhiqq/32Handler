@@ -30,6 +30,7 @@ namespace HandlerUI.品种设定.UI
         public void SetVarietyChangeCallBack(Action<List<string>> action)
         {
             varietyMaintenanceView1.VarietyNameChanged += action;
+          
         }
         private void VarietyMaintenance_FormClosing(object sender, FormClosingEventArgs e)
         {

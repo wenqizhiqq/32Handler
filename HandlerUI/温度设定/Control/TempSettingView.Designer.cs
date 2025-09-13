@@ -36,10 +36,10 @@
             // radioButton1
             // 
             this.radioButton1.AutoSize = true;
-            this.radioButton1.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.radioButton1.Location = new System.Drawing.Point(3, 8);
+            this.radioButton1.Font = new System.Drawing.Font("宋体", 11F);
+            this.radioButton1.Location = new System.Drawing.Point(13, 11);
             this.radioButton1.Name = "radioButton1";
-            this.radioButton1.Size = new System.Drawing.Size(108, 26);
+            this.radioButton1.Size = new System.Drawing.Size(102, 19);
             this.radioButton1.TabIndex = 0;
             this.radioButton1.TabStop = true;
             this.radioButton1.Text = "室温(25℃)";
@@ -48,10 +48,10 @@
             // radioButton2
             // 
             this.radioButton2.AutoSize = true;
-            this.radioButton2.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.radioButton2.Location = new System.Drawing.Point(3, 44);
+            this.radioButton2.Font = new System.Drawing.Font("宋体", 11F);
+            this.radioButton2.Location = new System.Drawing.Point(13, 49);
             this.radioButton2.Name = "radioButton2";
-            this.radioButton2.Size = new System.Drawing.Size(108, 26);
+            this.radioButton2.Size = new System.Drawing.Size(102, 19);
             this.radioButton2.TabIndex = 1;
             this.radioButton2.TabStop = true;
             this.radioButton2.Text = "高温(60℃)";
@@ -60,10 +60,10 @@
             // radioButton3
             // 
             this.radioButton3.AutoSize = true;
-            this.radioButton3.Font = new System.Drawing.Font("微软雅黑", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
-            this.radioButton3.Location = new System.Drawing.Point(3, 85);
+            this.radioButton3.Font = new System.Drawing.Font("宋体", 11F);
+            this.radioButton3.Location = new System.Drawing.Point(13, 87);
             this.radioButton3.Name = "radioButton3";
-            this.radioButton3.Size = new System.Drawing.Size(115, 26);
+            this.radioButton3.Size = new System.Drawing.Size(110, 19);
             this.radioButton3.TabIndex = 2;
             this.radioButton3.TabStop = true;
             this.radioButton3.Text = "低温(-60℃)";
@@ -77,7 +77,7 @@
             this.Controls.Add(this.radioButton2);
             this.Controls.Add(this.radioButton1);
             this.Name = "TempSettingView";
-            this.Size = new System.Drawing.Size(128, 121);
+            this.Size = new System.Drawing.Size(151, 132);
             this.ResumeLayout(false);
             this.PerformLayout();
 

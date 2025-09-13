@@ -46,7 +46,7 @@ namespace HandlerUI
         }
         private void MainView_Load(object sender, EventArgs e)
         {
-            Init();
+            //Init();
         }
         /// <summary>
         /// 初始化
@@ -359,8 +359,7 @@ namespace HandlerUI
 
         private void button6_Click(object sender, EventArgs e)
         {
-            //TrayManager.GetInstance().m_FrontCarryULoadTray.InitPointParam();
-            //TrayManager.GetInstance().m_LoadNozzle.ResetAllNozzleMaterial();
+            TrayManager.GetInstance().m_LoadNozzle.ResetAllNozzleMaterial();
         }
     }
 }

@@ -40,38 +40,45 @@
             // 
             // listBox_VarietyNameList
             // 
+            this.listBox_VarietyNameList.BackColor = System.Drawing.SystemColors.Menu;
             this.listBox_VarietyNameList.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.listBox_VarietyNameList.Font = new System.Drawing.Font("宋体", 13F);
             this.listBox_VarietyNameList.FormattingEnabled = true;
-            this.listBox_VarietyNameList.ItemHeight = 12;
+            this.listBox_VarietyNameList.ItemHeight = 17;
             this.listBox_VarietyNameList.Items.AddRange(new object[] {
             "dnan jkn",
             "fkasfkm",
             "fkjasnjkf",
             "fkanmfkl",
             "fksdmg"});
-            this.listBox_VarietyNameList.Location = new System.Drawing.Point(0, 21);
+            this.listBox_VarietyNameList.Location = new System.Drawing.Point(0, 40);
             this.listBox_VarietyNameList.Margin = new System.Windows.Forms.Padding(0);
             this.listBox_VarietyNameList.Name = "listBox_VarietyNameList";
             this.tableLayoutPanel1.SetRowSpan(this.listBox_VarietyNameList, 5);
-            this.listBox_VarietyNameList.Size = new System.Drawing.Size(184, 340);
+            this.listBox_VarietyNameList.Size = new System.Drawing.Size(242, 406);
             this.listBox_VarietyNameList.TabIndex = 1;
             this.listBox_VarietyNameList.SelectedIndexChanged += new System.EventHandler(this.listBox_VarietyNameList_SelectedIndexChanged);
             // 
             // textBox_VarietyName
             // 
+            this.textBox_VarietyName.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.tableLayoutPanel1.SetColumnSpan(this.textBox_VarietyName, 2);
             this.textBox_VarietyName.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.textBox_VarietyName.Font = new System.Drawing.Font("宋体", 14F);
             this.textBox_VarietyName.Location = new System.Drawing.Point(0, 0);
             this.textBox_VarietyName.Margin = new System.Windows.Forms.Padding(0);
+            this.textBox_VarietyName.Multiline = true;
             this.textBox_VarietyName.Name = "textBox_VarietyName";
-            this.textBox_VarietyName.Size = new System.Drawing.Size(184, 21);
+            this.textBox_VarietyName.Size = new System.Drawing.Size(373, 40);
             this.textBox_VarietyName.TabIndex = 2;
             // 
             // button_New
             // 
             this.button_New.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.button_New.Location = new System.Drawing.Point(187, 24);
+            this.button_New.Font = new System.Drawing.Font("宋体", 12F);
+            this.button_New.Location = new System.Drawing.Point(245, 43);
             this.button_New.Name = "button_New";
-            this.button_New.Size = new System.Drawing.Size(94, 30);
+            this.button_New.Size = new System.Drawing.Size(125, 39);
             this.button_New.TabIndex = 3;
             this.button_New.Tag = "新建";
             this.button_New.Text = "新建";
@@ -81,9 +88,10 @@
             // button_Del
             // 
             this.button_Del.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.button_Del.Location = new System.Drawing.Point(187, 60);
+            this.button_Del.Font = new System.Drawing.Font("宋体", 12F);
+            this.button_Del.Location = new System.Drawing.Point(245, 88);
             this.button_Del.Name = "button_Del";
-            this.button_Del.Size = new System.Drawing.Size(94, 30);
+            this.button_Del.Size = new System.Drawing.Size(125, 39);
             this.button_Del.TabIndex = 4;
             this.button_Del.Tag = "删除";
             this.button_Del.Text = "删除";
@@ -93,9 +101,10 @@
             // button_Copy
             // 
             this.button_Copy.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.button_Copy.Location = new System.Drawing.Point(187, 96);
+            this.button_Copy.Font = new System.Drawing.Font("宋体", 12F);
+            this.button_Copy.Location = new System.Drawing.Point(245, 133);
             this.button_Copy.Name = "button_Copy";
-            this.button_Copy.Size = new System.Drawing.Size(94, 30);
+            this.button_Copy.Size = new System.Drawing.Size(125, 39);
             this.button_Copy.TabIndex = 5;
             this.button_Copy.Tag = "复制";
             this.button_Copy.Text = "复制";
@@ -105,9 +114,10 @@
             // button_ResetName
             // 
             this.button_ResetName.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.button_ResetName.Location = new System.Drawing.Point(187, 132);
+            this.button_ResetName.Font = new System.Drawing.Font("宋体", 12F);
+            this.button_ResetName.Location = new System.Drawing.Point(245, 178);
             this.button_ResetName.Name = "button_ResetName";
-            this.button_ResetName.Size = new System.Drawing.Size(94, 30);
+            this.button_ResetName.Size = new System.Drawing.Size(125, 39);
             this.button_ResetName.TabIndex = 6;
             this.button_ResetName.Tag = "重命名";
             this.button_ResetName.Text = "重命名";
@@ -130,13 +140,13 @@
             this.tableLayoutPanel1.Margin = new System.Windows.Forms.Padding(0);
             this.tableLayoutPanel1.Name = "tableLayoutPanel1";
             this.tableLayoutPanel1.RowCount = 6;
-            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 6F));
-            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 10F));
-            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 10F));
-            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 10F));
-            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 10F));
-            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 54F));
-            this.tableLayoutPanel1.Size = new System.Drawing.Size(284, 361);
+            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 40F));
+            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 11.11111F));
+            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 11.11111F));
+            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 11.11111F));
+            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 11.11111F));
+            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 55.55556F));
+            this.tableLayoutPanel1.Size = new System.Drawing.Size(373, 446);
             this.tableLayoutPanel1.TabIndex = 7;
             // 
             // VarietyMaintenanceView
@@ -145,7 +155,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.Controls.Add(this.tableLayoutPanel1);
             this.Name = "VarietyMaintenanceView";
-            this.Size = new System.Drawing.Size(284, 361);
+            this.Size = new System.Drawing.Size(373, 446);
             this.tableLayoutPanel1.ResumeLayout(false);
             this.tableLayoutPanel1.PerformLayout();
             this.ResumeLayout(false);
