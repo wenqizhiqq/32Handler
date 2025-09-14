@@ -2692,7 +2692,9 @@ namespace NsDemo.WorkModule
             #region =======料仓=======
             _CodeFunctionMap["消息 重置上料料盘为空"] = (NotifyInfo info) =>
             {
+                TrayManager.GetInstance().m_Auto1ULoadTray.SetTryAllMaterialStatus(true);
                 TrayManager.GetInstance().m_Auto2ULoadTray.SetTryAllMaterialStatus(true);
+                TrayManager.GetInstance().m_Auto3ULoadTray.SetTryAllMaterialStatus(true);
                 return 0;
             };
             _CodeFunctionMap["消息 进料仓料仓检测逻辑"] = (NotifyInfo info) =>
@@ -2881,9 +2883,189 @@ namespace NsDemo.WorkModule
                 return 0;
             };
 
+            _CodeFunctionMap["消息 搬运料盘X检测逻辑"] = (NotifyInfo info) =>
+            {
 
+                TransferTray_搬运料盘X.Instance.Runfun(info);
 
+                return 0;
+            };//
+            _CodeFunctionMap["消息 设置搬运料盘X初始化完成"] = (NotifyInfo info) =>
+            {
 
+                TransferTray_搬运料盘X.Instance.SetAxisHomeFinish();
+
+                return 0;
+            };
+            //
+            _CodeFunctionMap["消息 搬运X-判断上料XY位置是否安全"] = (NotifyInfo info) =>
+            {
+
+                if(TransferTray_搬运料盘X.Instance.isStation_上料XY在上料区())
+                {
+                    _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID));
+                }
+                else
+                {
+                    _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID+1));
+                }
+                return 0;
+            };
+            _CodeFunctionMap["消息 搬运X-判断下料XY位置是否安全"] = (NotifyInfo info) =>
+            {
+
+                if (TransferTray_搬运料盘X.Instance.isStation_下料XY在下料区())
+                {
+                    _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID));
+                }
+                else
+                {
+                    _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 1));
+                }
+                return 0;
+            };
+            _CodeFunctionMap["消息 搬运X等待模组回复取盘完成-进料仓"] = (NotifyInfo info) =>
+            {
+                if(TransferTray_搬运料盘X.Instance.WaitForPickUp_Response_FromTrayModule("进料仓"))
+                {
+                    _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 2));
+              
+                }
+                else
+                {
+                    _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 1));
+                }
+                return 0;
+            };
+            _CodeFunctionMap["消息 搬运X等待模组回复取盘完成-进空盘仓"] = (NotifyInfo info) =>
+            {
+                if (TransferTray_搬运料盘X.Instance.WaitForPickUp_Response_FromTrayModule("进空盘仓"))
+                {
+                    _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 2));
+
+                }
+                else
+                {
+                    _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 1));
+                }
+                return 0;
+            };
+            _CodeFunctionMap["消息 搬运X等待模组回复放盘完成-Auto1仓"] = (NotifyInfo info) =>
+            {
+                if (TransferTray_搬运料盘X.Instance.WaitForPickDown_Response_FromTrayModule("Auto1仓"))
+                {
+                    _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 2));
+
+                }
+                else
+                {
+                    _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 1));
+                }
+                return 0;
+            };
+            _CodeFunctionMap["消息 搬运X等待模组回复放盘完成-Auto2仓"] = (NotifyInfo info) =>
+            {
+                if (TransferTray_搬运料盘X.Instance.WaitForPickDown_Response_FromTrayModule("Auto2仓"))
+                {
+                    _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 2));
+
+                }
+                else
+                {
+                    _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 1));
+                }
+                return 0;
+            };
+            _CodeFunctionMap["消息 搬运X等待模组回复放盘完成-Auto3仓"] = (NotifyInfo info) =>
+            {
+                if (TransferTray_搬运料盘X.Instance.WaitForPickDown_Response_FromTrayModule("Auto3仓"))
+                {
+                    _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 2));
+
+                }
+                else
+                {
+                    _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 1));
+                }
+                return 0;
+            };
+            _CodeFunctionMap["消息 搬运X等待模组回复放盘完成-出空盘仓"] = (NotifyInfo info) =>
+            {
+                if (TransferTray_搬运料盘X.Instance.WaitForPickDown_Response_FromTrayModule("出空盘仓"))
+                {
+                    _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 2));
+
+                }
+                else
+                {
+                    _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 1));
+                }
+                return 0;
+            };
+            _CodeFunctionMap["消息 搬运X设置料盘去向-出空盘仓"] = (NotifyInfo info) =>
+            {
+                TransferTray_搬运料盘X.Instance.SetTray_NextPosition("出空盘仓");         
+                return 0;
+            };
+            _CodeFunctionMap["消息 搬运X设置料盘去向-进料仓"] = (NotifyInfo info) =>
+            {
+                TransferTray_搬运料盘X.Instance.SetTray_NextPosition("进料仓");
+                return 0;
+            };
+            _CodeFunctionMap["消息 搬运X设置料盘去向-进空盘仓"] = (NotifyInfo info) =>
+            {
+                TransferTray_搬运料盘X.Instance.SetTray_NextPosition("进空盘仓");
+                return 0;
+            };
+            _CodeFunctionMap["消息 搬运X设置料盘去向-Auto1仓"] = (NotifyInfo info) =>
+            {
+                TransferTray_搬运料盘X.Instance.SetTray_NextPosition("Auto1仓");
+                return 0;
+            };
+            _CodeFunctionMap["消息 搬运X设置料盘去向-Auto2仓"] = (NotifyInfo info) =>
+            {
+                TransferTray_搬运料盘X.Instance.SetTray_NextPosition("Auto2仓");
+                return 0;
+            };
+            _CodeFunctionMap["消息 搬运X设置料盘去向-Auto3仓"] = (NotifyInfo info) =>
+            {
+                TransferTray_搬运料盘X.Instance.SetTray_NextPosition("Auto3仓");
+                return 0;
+            };
+            _CodeFunctionMap["消息 搬运X设置料盘去向-空"] = (NotifyInfo info) =>
+            {
+                TransferTray_搬运料盘X.Instance.SetTray_NextPosition("空");
+                return 0;
+            };
+
+            _CodeFunctionMap["消息 搬运X取进空盘仓料盘后设置料盘去向"] = (NotifyInfo info) =>
+            {
+                if(AutoTray_Module_Auto1仓.Instance.isAskForNewTray==true)
+                {
+                    TransferTray_搬运料盘X.Instance.SetTray_NextPosition("Auto1仓");
+                }
+                else if (AutoTray_Module_Auto2仓.Instance.isAskForNewTray == true)
+                {
+                    TransferTray_搬运料盘X.Instance.SetTray_NextPosition("Auto2仓");
+                }
+                else if (AutoTray_Module_Auto3仓.Instance.isAskForNewTray == true)
+                {
+                    TransferTray_搬运料盘X.Instance.SetTray_NextPosition("Auto3仓");
+                }
+                return 0;
+            };
+            _CodeFunctionMap["消息 搬运X放盘确认时间"] = (NotifyInfo info) =>
+            {
+                TransferTray_搬运料盘X.Instance.VacuumReleaseTime_Check();
+                return 0;
+            };
+            _CodeFunctionMap["消息 搬运X抓盘确认时间"] = (NotifyInfo info) =>
+            {
+                TransferTray_搬运料盘X.Instance.VacuumCheckTime_Check();
+                return 0;
+            };
+            //消息 搬运X放盘确认时间
+            //消息 搬运X设置料盘去向-空
 
             #endregion
         }

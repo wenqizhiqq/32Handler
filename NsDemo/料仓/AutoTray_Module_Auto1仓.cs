@@ -120,6 +120,7 @@ namespace NsDemo.料仓
                 isNewTrayNextCome)
             {
                 isNewTrayNextCome = false;
+                _isAskForNewTray = false;
                 _procunit.PJumpStep(info.ProcID, (short)13, (short)0);
             }
             else if (sensor_满仓感应 == 1)
@@ -156,7 +157,7 @@ namespace NsDemo.料仓
                 sensor_检测4 == 0 &&
                 sensor_检测5 == 0 &&
                 sensor_感应2 == 0 &&
-                sensor_感应1 == 0 &&
+          //      sensor_感应1 == 0 &&
                 isStation_在初始位和分盘位之间() == true &&
                 sensor_料盘有无 == 1 &&
                 (
@@ -175,7 +176,7 @@ namespace NsDemo.料仓
                 sensor_检测4 == 0 &&
                 sensor_检测5 == 0 &&
                 sensor_感应2 == 0 &&
-                sensor_感应1 == 0 &&
+             //   sensor_感应1 == 0 &&
                 isStation_在初始位和分盘位之间() == true &&
                 sensor_料盘有无 == 1 &&
                 (
@@ -210,6 +211,7 @@ namespace NsDemo.料仓
                 return 0;
             }
             else if (
+                isNewTrayNextCome ==false &&
                 sensor_检测3 == 1 &&
                 sensor_检测4 == 1 &&
                 sensor_检测5 == 1 &&
@@ -312,7 +314,8 @@ namespace NsDemo.料仓
                     sensor_检测5 == 0 &&
                     sensor_感应2_500 == 0 &&
                     sensor_感应1 == 0 &&
-                    sensor_料盘有无_500 == 1
+                    sensor_料盘有无_500 == 1 &&
+                    isStation_在初始位() == true
                     )
             {//料盘有无触发  ////
                 _procunit.PJumpStep(info.ProcID, (short)7, (short)0);

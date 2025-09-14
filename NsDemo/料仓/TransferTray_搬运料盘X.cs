@@ -20,7 +20,7 @@ namespace NsDemo.料仓
         /// 对应于金海通的参数
         /// </summary>
         // 1. 真空检查时间 / 抓盘确认时间 料盘搬运臂机构抓盘完成的确认时间
-        public int VacuumCheckTime { get; set; } = 50;
+        public int VacuumCheckTime { get; set; } = 500;
         // 2. 真空释放时间 / 放盘确认时间 料盘搬运臂机构放盘完成的确认时间
         public int VacuumReleaseTime { get; set; }
         // 3. 空吸取超时 / 抓盘失败超时 抓盘失败超时检测的时间设定
@@ -76,7 +76,7 @@ namespace NsDemo.料仓
         /// 搬运X等待模组回复  是否取盘完成信息
         /// </summary>
         /// <param name="NextPos"></param>
-        public void WaitForPickUp_Response_FromTrayModule(string NextPos)
+        public bool WaitForPickUp_Response_FromTrayModule(string NextPos)
         {
             DateTime checkTime = DateTime.Now;
             switch (NextPos)
@@ -88,6 +88,14 @@ namespace NsDemo.料仓
                             if ((span.TotalMilliseconds > WaitMsTime) || (LoadingTray_Module_进料仓.Instance.isAskForMoveTray == false))
                             {
                                 break;
+                            }
+                            if(span.TotalMilliseconds > WaitMsTime)
+                            {
+                                return false;
+                            }
+                            else
+                            {
+                                return true;
                             }
                         }
                         break;
@@ -103,6 +111,14 @@ namespace NsDemo.料仓
                             {
                                 break;
                             }
+                            if (span.TotalMilliseconds > WaitMsTime)
+                            {
+                                return false;
+                            }
+                            else
+                            {
+                                return true;
+                            }
                         }
                         break; 
                     }
@@ -117,6 +133,7 @@ namespace NsDemo.料仓
                     }
                 default: {  break; }
             }
+            return true;
         }
 
 
@@ -124,7 +141,7 @@ namespace NsDemo.料仓
         /// 搬运X等待模组回复  是否放盘完成信息
         /// </summary>
         /// <param name="NextPos"></param>
-        public void WaitForPickDown_Response_FromTrayModule(string NextPos)
+        public bool WaitForPickDown_Response_FromTrayModule(string NextPos)
         {
             DateTime checkTime = DateTime.Now;
             switch (NextPos)
@@ -142,6 +159,14 @@ namespace NsDemo.料仓
                             {
                                 break;
                             }
+                            if (span.TotalMilliseconds > WaitMsTime)
+                            {
+                                return false;
+                            }
+                            else
+                            {
+                                return true;
+                            }
                         }
                         break;
                     }
@@ -158,6 +183,14 @@ namespace NsDemo.料仓
                             {
                                 break;
                             }
+                            if (span.TotalMilliseconds > WaitMsTime)
+                            {
+                                return false;
+                            }
+                            else
+                            {
+                                return true;
+                            }
                         }
                         break;
                     }
@@ -169,6 +202,14 @@ namespace NsDemo.料仓
                             if ((span.TotalMilliseconds > WaitMsTime) || (AutoTray_Module_Auto2仓.Instance.isAskForNewTray == false))
                             {
                                 break;
+                            }
+                            if (span.TotalMilliseconds > WaitMsTime)
+                            {
+                                return false;
+                            }
+                            else
+                            {
+                                return true;
                             }
                         }
                         break;
@@ -182,11 +223,20 @@ namespace NsDemo.料仓
                             {
                                 break;
                             }
+                            if (span.TotalMilliseconds > WaitMsTime)
+                            {
+                                return false;
+                            }
+                            else
+                            {
+                                return true;
+                            }
                         }
                         break;
                     }
                 default: { break; }
             }
+            return true;
         }
 
 
@@ -219,12 +269,12 @@ namespace NsDemo.料仓
             point.index = -1;
             short id = m_motion.GetStationIDByName("上料XY工站");
             m_motion.GetPoint(id, ref point);
-            double CurPos = point.pos[0];
+            double CurPos = point.pos[1];
 
             NPoint Cur_RightPos = new NPoint();
             Cur_RightPos.name = "搬运X避让安全点";
             m_motion.GetPoint(id, ref Cur_RightPos);
-            double pos1 = Cur_RightPos.pos[0];
+            double pos1 = Cur_RightPos.pos[1];
 
             if (CurPos > pos1)
             {
@@ -245,12 +295,12 @@ namespace NsDemo.料仓
             point.index = -1;
             short id = m_motion.GetStationIDByName("下料XY工站");
             m_motion.GetPoint(id, ref point);
-            double CurPos = point.pos[0];
+            double CurPos = point.pos[1];
 
             NPoint Cur_RightPos = new NPoint();
             Cur_RightPos.name = "搬运X避让安全点";
             m_motion.GetPoint(id, ref Cur_RightPos);
-            double pos1 = Cur_RightPos.pos[0];
+            double pos1 = Cur_RightPos.pos[1];
 
             if (CurPos > pos1)
             {
@@ -416,7 +466,7 @@ namespace NsDemo.料仓
                               CurTray_NextPos == Tray_NextPosition.Auto2 ||
                               CurTray_NextPos == Tray_NextPosition.Auto3)
                     {//中继到Auto区域放盘
-                        if (isStation_下料XY在下料区() == false)
+                        if (isStation_下料XY在下料区() == true)
                         {//下料模组危险，搬运X不能过去
                             return 0;
                         }

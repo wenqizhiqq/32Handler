@@ -348,6 +348,7 @@
     <Compile Include="料仓\OutEmptyTray_Module_出空盘仓.cs" />
     <Compile Include="料仓\TransferTray_搬运料盘X.cs" />
     <Compile Include="料仓\多语言\LoadingTray.Designer.cs" />
+    <Compile Include="比例阀\ProportionalValves.cs" />
     <Compile Include="转矩运动\TorqueMotion.cs" />
     <Compile Include="锁存\Latch_Function.cs" />
     <Compile Include="锁存\Latch​Sensor.cs" />

@@ -1,2 +1,0 @@
-[note]
-curPointFile=下料吸嘴变距工站
