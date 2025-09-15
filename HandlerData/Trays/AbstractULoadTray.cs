@@ -330,8 +330,8 @@ namespace HandlerData.Trays
             NPoint nPoint8 = new NPoint();
             nPoint8.name = $"{TrayName}变距点";
             _Motion.GetPoint(_StationID_下料变距XY工站, ref nPoint8);
-            nPoint8.pos[0] = m_reg.GetDValue("料盘变距校准块列间距") - _RowOffset * _TrayNozzleColOffset + nPoint7.pos[0];
-            nPoint8.pos[1] = m_reg.GetDValue("料盘变距校准块行间距") - _ColOffset * _TrayNozzleRowOffset + nPoint7.pos[1];
+            nPoint8.pos[0] = m_reg.GetDValue("料盘变距校准块列间距") - _ColOffset * _TrayNozzleColOffset + nPoint7.pos[0];
+            nPoint8.pos[1] = m_reg.GetDValue("料盘变距校准块行间距") - _RowOffset * _TrayNozzleRowOffset + nPoint7.pos[1];
             _Motion.SetPoint(_StationID_下料变距XY工站, nPoint8);
         }
     }

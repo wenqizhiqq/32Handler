@@ -1056,7 +1056,285 @@
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
         </Index10>
-        <Index11 Type="NProcUnit.N72Switch, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+        <Index11 Type="NProcUnit.N73SendProcess, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+          <nowait Type="Boolean" Value="False" />
+          <instctType Type="NProcUnit.ActionTypeList, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="103" />
+          <typeName Type="String" Value="发送处理消息" />
+          <name Type="String" Value="消息 上料吸嘴  是否在初始位" />
+          <index Type="Int16" Value="1" />
+          <procID Type="Int32" Value="2" />
+          <id Type="Int32" Value="1423063483" />
+          <fatherID Type="Int32" Value="0" />
+          <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
+            <Index1 Type="String" Value="" />
+            <Index2 Type="String" Value="" />
+            <Index3 Type="String" Value="" />
+            <Index4 Type="String" Value="" />
+            <Index5 Type="String" Value="" />
+            <Index6 Type="String" Value="" />
+          </jumpPos>
+          <jumpKey Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
+            <Index1 Type="Int32" Value="0" />
+            <Index2 Type="Int32" Value="0" />
+            <Index3 Type="Int32" Value="0" />
+            <Index4 Type="Int32" Value="0" />
+            <Index5 Type="Int32" Value="0" />
+            <Index6 Type="Int32" Value="0" />
+          </jumpKey>
+          <warmType Type="NProcUnit.WarmType, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="0" />
+          <warnIO Type="System.String[]:System.Array" ElementType="System.String" Dimension="2">
+            <Index1 IsNULL="True" />
+            <Index2 IsNULL="True" />
+          </warnIO>
+          <warnTime Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
+            <Index1 Type="Int32" Value="0" />
+            <Index2 Type="Int32" Value="0" />
+          </warnTime>
+          <disable Type="Boolean" Value="False" />
+          <breakP Type="Boolean" Value="False" />
+          <warnLightself Type="Boolean" Value="False" />
+          <visabList Type="System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]">
+            <Key1 Type="String" Value="WarmMsgID" />
+            <Value1 Type="Boolean" Value="False" />
+            <Key2 Type="String" Value="YesJumpPos" />
+            <Value2 Type="Boolean" Value="False" />
+            <Key3 Type="String" Value="NoJumpPos" />
+            <Value3 Type="Boolean" Value="False" />
+            <Key4 Type="String" Value="CancelJumpPos" />
+            <Value4 Type="Boolean" Value="False" />
+            <Key5 Type="String" Value="WarmType" />
+            <Value5 Type="Boolean" Value="True" />
+          </visabList>
+          <dval Type="System.Collections.Generic.List`1[[System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]" />
+          <cval Type="System.Collections.Generic.List`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]" />
+          <comm1 Type="Double" Value="0" />
+          <actionLog Type="Boolean" Value="False" />
+          <_noPause Type="Boolean" Value="False" />
+        </Index11>
+        <Index12 Type="NProcUnit.N2ToPoint, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+          <stationID Type="Int16" Value="0" />
+          <stationIDAddr Type="Int32" Value="-1" />
+          <stationName Type="String" Value="上料XY工站" />
+          <stationNameAddrName Type="String" Value="" />
+          <pointIndex Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
+            <Index1 Type="Int32" Value="1" />
+            <Index2 Type="Int32" Value="-1" />
+          </pointIndex>
+          <ptName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
+            <Index1 Type="String" Value="初始位" />
+            <Index2 Type="String" Value="" />
+          </ptName>
+          <pointAddrr Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
+            <Index1 Type="Int32" Value="-1" />
+            <Index2 Type="Int32" Value="-1" />
+          </pointAddrr>
+          <ptAddrrName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
+            <Index1 Type="String" Value="" />
+            <Index2 Type="String" Value="" />
+          </ptAddrrName>
+          <tool Type="Int16" Value="0" />
+          <toolAddr Type="Int32" Value="-1" />
+          <toolAddrName Type="String" Value="" />
+          <_pcs Type="Int16" Value="0" />
+          <pcsAddr Type="Int32" Value="-1" />
+          <_pcsAddrName Type="String" Value="" />
+          <moveType Type="NProcUnit.MoveType, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="0" />
+          <noWait Type="Boolean" Value="False" />
+          <isSetAxis Type="NProcUnit.AxisEable, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="0" />
+          <disAxisList Type="System.Boolean[]:System.Array" ElementType="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
+            <Index1 Type="Boolean" Value="False" />
+            <Index2 Type="Boolean" Value="False" />
+            <Index3 Type="Boolean" Value="False" />
+            <Index4 Type="Boolean" Value="False" />
+            <Index5 Type="Boolean" Value="False" />
+            <Index6 Type="Boolean" Value="False" />
+          </disAxisList>
+          <isChange Type="NProcUnit.ChangeSpeed, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="0" />
+          <vel Type="Double" Value="0" />
+          <acc Type="Double" Value="0" />
+          <dec Type="Double" Value="0" />
+          <axisCount Type="Int16" Value="2" />
+          <timeOut Type="Int32" Value="120000" />
+          <bCheckArrive Type="Boolean" Value="True" />
+          <velAddr Type="Int32" Value="-1" />
+          <velAddrName Type="String" Value="" />
+          <accAddr Type="Int32" Value="-1" />
+          <accAddrName Type="String" Value="" />
+          <decAddr Type="Int32" Value="-1" />
+          <decAddrName Type="String" Value="" />
+          <instctType Type="NProcUnit.ActionTypeList, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="1" />
+          <typeName Type="String" Value="工站走点" />
+          <name Type="String" Value="     上料吸嘴XY：初始位" />
+          <index Type="Int16" Value="1" />
+          <procID Type="Int32" Value="2" />
+          <id Type="Int32" Value="1019525208" />
+          <fatherID Type="Int32" Value="0" />
+          <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
+            <Index1 Type="String" Value="" />
+            <Index2 Type="String" Value="" />
+            <Index3 Type="String" Value="" />
+            <Index4 Type="String" Value="" />
+            <Index5 Type="String" Value="" />
+            <Index6 Type="String" Value="" />
+          </jumpPos>
+          <jumpKey Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
+            <Index1 Type="Int32" Value="0" />
+            <Index2 Type="Int32" Value="0" />
+            <Index3 Type="Int32" Value="0" />
+            <Index4 Type="Int32" Value="0" />
+            <Index5 Type="Int32" Value="0" />
+            <Index6 Type="Int32" Value="0" />
+          </jumpKey>
+          <warmType Type="NProcUnit.WarmType, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="0" />
+          <warnIO Type="System.String[]:System.Array" ElementType="System.String" Dimension="2">
+            <Index1 IsNULL="True" />
+            <Index2 IsNULL="True" />
+          </warnIO>
+          <warnTime Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
+            <Index1 Type="Int32" Value="0" />
+            <Index2 Type="Int32" Value="0" />
+          </warnTime>
+          <disable Type="Boolean" Value="False" />
+          <breakP Type="Boolean" Value="False" />
+          <warnLightself Type="Boolean" Value="False" />
+          <visabList Type="System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]">
+            <Key1 Type="String" Value="StationNameAddr" />
+            <Value1 Type="Boolean" Value="False" />
+            <Key2 Type="String" Value="StationName" />
+            <Value2 Type="Boolean" Value="True" />
+            <Key3 Type="String" Value="PtNameAddr" />
+            <Value3 Type="Boolean" Value="False" />
+            <Key4 Type="String" Value="PtName" />
+            <Value4 Type="Boolean" Value="True" />
+            <Key5 Type="String" Value="ToolAddr" />
+            <Value5 Type="Boolean" Value="False" />
+            <Key6 Type="String" Value="Tool" />
+            <Value6 Type="Boolean" Value="True" />
+            <Key7 Type="String" Value="PtBaseNameAddr" />
+            <Value7 Type="Boolean" Value="False" />
+            <Key8 Type="String" Value="PtBaseName" />
+            <Value8 Type="Boolean" Value="True" />
+            <Key9 Type="String" Value="VelAddr" />
+            <Value9 Type="Boolean" Value="False" />
+            <Key10 Type="String" Value="Vel" />
+            <Value10 Type="Boolean" Value="False" />
+            <Key11 Type="String" Value="AccAddr" />
+            <Value11 Type="Boolean" Value="False" />
+            <Key12 Type="String" Value="Acc" />
+            <Value12 Type="Boolean" Value="False" />
+            <Key13 Type="String" Value="DecAddr" />
+            <Value13 Type="Boolean" Value="False" />
+            <Key14 Type="String" Value="Dec" />
+            <Value14 Type="Boolean" Value="False" />
+            <Key15 Type="String" Value="WarmMsgID" />
+            <Value15 Type="Boolean" Value="False" />
+            <Key16 Type="String" Value="YesJumpPos" />
+            <Value16 Type="Boolean" Value="False" />
+            <Key17 Type="String" Value="NoJumpPos" />
+            <Value17 Type="Boolean" Value="False" />
+            <Key18 Type="String" Value="CancelJumpPos" />
+            <Value18 Type="Boolean" Value="False" />
+            <Key19 Type="String" Value="WarmType" />
+            <Value19 Type="Boolean" Value="True" />
+            <Key20 Type="String" Value="EnableAxis0" />
+            <Value20 Type="Boolean" Value="False" />
+            <Key21 Type="String" Value="EnableAxis1" />
+            <Value21 Type="Boolean" Value="False" />
+            <Key22 Type="String" Value="EnableAxis2" />
+            <Value22 Type="Boolean" Value="False" />
+            <Key23 Type="String" Value="EnableAxis3" />
+            <Value23 Type="Boolean" Value="False" />
+            <Key24 Type="String" Value="EnableAxis4" />
+            <Value24 Type="Boolean" Value="False" />
+            <Key25 Type="String" Value="EnableAxis5" />
+            <Value25 Type="Boolean" Value="False" />
+          </visabList>
+          <dval Type="System.Collections.Generic.List`1[[System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]" />
+          <cval Type="System.Collections.Generic.List`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]" />
+          <comm1 Type="Double" Value="0" />
+          <actionLog Type="Boolean" Value="False" />
+          <_noPause Type="Boolean" Value="False" />
+        </Index12>
+        <Index13 Type="NProcUnit.N151SetRgVal, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+          <orcAddr Type="Int32" Value="85" />
+          <orcAddrAddress Type="Int32" Value="-1" />
+          <setAddr Type="Int32" Value="-1" />
+          <setAddrAddress Type="Int32" Value="-1" />
+          <objAddr Type="Int32" Value="85" />
+          <objAddrAddress Type="Int32" Value="-1" />
+          <_orcAddrName Type="String" Value="上料模组在上料区" />
+          <_setAddrName Type="String" Value="" />
+          <_objAddrName Type="String" Value="上料模组在上料区" />
+          <_setMsg Type="String" Value="0" />
+          <mfType Type="NProcUnit.SetType, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="0" />
+          <indirect Type="Boolean" Value="False" />
+          <midagainst Type="Boolean" Value="False" />
+          <orcagainst Type="Boolean" Value="False" />
+          <savefile Type="Boolean" Value="False" />
+          <instctType Type="NProcUnit.ActionTypeList, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="201" />
+          <typeName Type="String" Value="修改变量" />
+          <name Type="String" Value="     上料模组在上料区 = 0" />
+          <index Type="Int16" Value="1" />
+          <procID Type="Int32" Value="2" />
+          <id Type="Int32" Value="310486821" />
+          <fatherID Type="Int32" Value="0" />
+          <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
+            <Index1 Type="String" Value="" />
+            <Index2 Type="String" Value="" />
+            <Index3 Type="String" Value="" />
+            <Index4 Type="String" Value="" />
+            <Index5 Type="String" Value="" />
+            <Index6 Type="String" Value="" />
+          </jumpPos>
+          <jumpKey Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
+            <Index1 Type="Int32" Value="0" />
+            <Index2 Type="Int32" Value="0" />
+            <Index3 Type="Int32" Value="0" />
+            <Index4 Type="Int32" Value="0" />
+            <Index5 Type="Int32" Value="0" />
+            <Index6 Type="Int32" Value="0" />
+          </jumpKey>
+          <warmType Type="NProcUnit.WarmType, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="0" />
+          <warnIO Type="System.String[]:System.Array" ElementType="System.String" Dimension="2">
+            <Index1 IsNULL="True" />
+            <Index2 IsNULL="True" />
+          </warnIO>
+          <warnTime Type="System.Int32[]:System.Array" ElementType="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="2">
+            <Index1 Type="Int32" Value="0" />
+            <Index2 Type="Int32" Value="0" />
+          </warnTime>
+          <disable Type="Boolean" Value="False" />
+          <breakP Type="Boolean" Value="False" />
+          <warnLightself Type="Boolean" Value="False" />
+          <visabList Type="System.Collections.Generic.Dictionary`2[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]">
+            <Key1 Type="String" Value="SetValueAddr" />
+            <Value1 Type="Boolean" Value="False" />
+            <Key2 Type="String" Value="SetValue" />
+            <Value2 Type="Boolean" Value="True" />
+            <Key3 Type="String" Value="WarmMsgID" />
+            <Value3 Type="Boolean" Value="False" />
+            <Key4 Type="String" Value="YesJumpPos" />
+            <Value4 Type="Boolean" Value="False" />
+            <Key5 Type="String" Value="NoJumpPos" />
+            <Value5 Type="Boolean" Value="False" />
+            <Key6 Type="String" Value="CancelJumpPos" />
+            <Value6 Type="Boolean" Value="False" />
+            <Key7 Type="String" Value="WarmType" />
+            <Value7 Type="Boolean" Value="True" />
+            <Key8 Type="String" Value="GetAddrNameAddr" />
+            <Value8 Type="Boolean" Value="False" />
+            <Key9 Type="String" Value="SetAddrNameAddr" />
+            <Value9 Type="Boolean" Value="False" />
+            <Key10 Type="String" Value="ObjAddrNameAddr" />
+            <Value10 Type="Boolean" Value="False" />
+          </visabList>
+          <dval Type="System.Collections.Generic.List`1[[System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]" />
+          <cval Type="System.Collections.Generic.List`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]" />
+          <comm1 Type="Double" Value="0" />
+          <actionLog Type="Boolean" Value="False" />
+          <_noPause Type="Boolean" Value="False" />
+        </Index13>
+        <Index14 Type="NProcUnit.N72Switch, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
           <jumpAddr Type="Int32" Value="-1" />
           <cmpObj Type="System.String[]:System.Array" ElementType="System.String" Dimension="5">
             <Index1 IsNULL="True" />
@@ -1140,7 +1418,7 @@
           <comm2 Type="String" Value="0,6" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
-        </Index11>
+        </Index14>
       </pointList>
     </Index2>
     <Index3 Type="NProcUnit.StepInfo, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">

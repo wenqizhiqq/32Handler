@@ -241,6 +241,7 @@
             // 
             // comboBox_SelectTypeForCopy
             // 
+            this.comboBox_SelectTypeForCopy.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.comboBox_SelectTypeForCopy.Font = new System.Drawing.Font("微软雅黑", 12F);
             this.comboBox_SelectTypeForCopy.FormattingEnabled = true;
             this.comboBox_SelectTypeForCopy.Location = new System.Drawing.Point(203, 346);

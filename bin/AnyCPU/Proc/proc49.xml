@@ -12088,7 +12088,6 @@
           <procID Type="Int32" Value="49" />
           <id Type="Int32" Value="277312935" />
           <fatherID Type="Int32" Value="0" />
-          <descMsg Type="String" Value="" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="49-07-07" />
             <Index2 Type="String" Value="" />
@@ -12150,6 +12149,7 @@
           <comm1 Type="Double" Value="15" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <descMsg Type="String" Value="" />
           <wMsgID Type="String" Value="52007" />
         </Index4>
         <Index5 Type="NProcUnit.N2ToPoint, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
@@ -12210,7 +12210,6 @@
           <procID Type="Int32" Value="49" />
           <id Type="Int32" Value="1627256305" />
           <fatherID Type="Int32" Value="0" />
-          <wMsgID Type="String" Value="52008" />
           <jumpPos Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="6">
             <Index1 Type="String" Value="49-07-08" />
             <Index2 Type="String" Value="" />
@@ -12300,6 +12299,7 @@
           <comm1 Type="Double" Value="15" />
           <actionLog Type="Boolean" Value="False" />
           <_noPause Type="Boolean" Value="False" />
+          <wMsgID Type="String" Value="52008" />
         </Index5>
       </pointList>
     </Index13>

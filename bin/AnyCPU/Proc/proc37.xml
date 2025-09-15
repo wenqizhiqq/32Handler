@@ -479,7 +479,7 @@
             <Index2 Type="Int32" Value="-1" />
             <Index3 Type="Int32" Value="-1" />
           </addr>
-          <isGlobal Type="Boolean" Value="True" />
+          <isGlobal Type="Boolean" Value="False" />
           <instctType Type="NProcUnit.ActionTypeList, NProc, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null:ENUM" Value="4" />
           <typeName Type="String" Value="设置速度" />
           <name Type="String" Value="设置速度" />

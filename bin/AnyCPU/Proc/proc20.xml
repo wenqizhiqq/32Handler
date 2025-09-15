@@ -4368,7 +4368,7 @@
   <ioWtCnt Type="Int16" Value="1" />
   <startIOCnt Type="Int16" Value="1" />
   <initCount Type="String" Value="1,5" />
-  <name Type="String" Value="前后检测去检测流程" />
+  <name Type="String" Value="前后检测去检测流程-双压头" />
   <id Type="Int32" Value="449216706" />
   <noInfoLog Type="Boolean" Value="False" />
   <noWarnLog Type="Boolean" Value="False" />

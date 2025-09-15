@@ -343,7 +343,7 @@ namespace HandlerData.Nozzles
                 {
                     for (int col = 0; col < _Col; col++)
                     {
-                        _Nozzles[row, colNum]._IsDisabled = true;
+                        _Nozzles[row, col]._IsDisabled = true;
                     }
                 }
             }

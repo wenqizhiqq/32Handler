@@ -171,11 +171,11 @@ namespace HandlerData.Trays
             m_reg.SetDValue("检测模组行数-走料盘点", _Row == 1 ? 2 : _Row);//1行平台创建料盘点失败
             m_reg.SetDValue("检测模组列数-走料盘点", _Col == 1 ? 2 : _Col);
 
-            _ColOffset = _Col == 1 ? 40 : HandlerInfo.Instance._VarietySettingInfo._trayDefinitionInfo._CarInfo._YOffset;
-            _RowOffset = _Row == 1 ? 40 : HandlerInfo.Instance._VarietySettingInfo._trayDefinitionInfo._CarInfo._XOffset;
+            _ColOffset = _Col == 1 ? 40 : HandlerInfo.Instance._VarietySettingInfo._trayDefinitionInfo._CarInfo._XOffset;
+            _RowOffset = _Row == 1 ? 40 : HandlerInfo.Instance._VarietySettingInfo._trayDefinitionInfo._CarInfo._YOffset;
 
             //计算变行列间隔值
-            _TrayNozzleColOffset =  _Row == 1 ? (short)1 : (short)((16 / _RowOffset) + 1);
+            _TrayNozzleColOffset = _Row == 1 ? (short)1 : (short)((16 / _RowOffset) + 1);
             _TrayNozzleRowOffset = _Col == 1 ? (short)1 : (short)((28 / _ColOffset) + 1);
 
             short stationID_上料XY工站 = _Motion.GetStationIDByName("上料XY工站");
@@ -232,6 +232,11 @@ namespace HandlerData.Trays
             NPoint nPoint8 = new NPoint();
             nPoint8.name = "上料小车变距点";
             _Motion.GetPoint(stationID_上料变距XY工站, ref nPoint8);
+
+            double a = m_reg.GetDValue("小车变距校准块列间距");
+            double b = m_reg.GetDValue("小车变距校准块行间距");
+
+
             nPoint8.pos[0] = m_reg.GetDValue("小车变距校准块列间距") - _ColOffset * _TrayNozzleColOffset + nPoint7.pos[0];
             nPoint8.pos[1] = m_reg.GetDValue("小车变距校准块行间距") - _RowOffset * _TrayNozzleRowOffset + nPoint7.pos[1];
             _Motion.SetPoint(stationID_上料变距XY工站, nPoint8);

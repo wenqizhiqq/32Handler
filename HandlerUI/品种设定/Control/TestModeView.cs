@@ -275,6 +275,7 @@ namespace HandlerUI.品种设定.Control
                         HeaderText = colH.ToString(),
                         Width = 80,
                         FlatStyle = FlatStyle.Flat,
+                        MaxDropDownItems=22
                     };
                     comboColumn.Items.Add("---");
                     for (int i = 1; i <= maxSite; i++)

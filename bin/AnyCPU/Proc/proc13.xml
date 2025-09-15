@@ -1326,7 +1326,7 @@
           <stationName Type="String" Value="前梭车工站" />
           <axisID Type="Int16" Value="-1" />
           <ctrName Type="String" Value="工站" />
-          <vel Type="Double" Value="80" />
+          <vel Type="Double" Value="90" />
           <acc Type="Double" Value="100" />
           <dec Type="Double" Value="100" />
           <addrName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="3">
@@ -2836,7 +2836,7 @@
           <stationName Type="String" Value="前梭车工站" />
           <axisID Type="Int16" Value="-1" />
           <ctrName Type="String" Value="工站" />
-          <vel Type="Double" Value="80" />
+          <vel Type="Double" Value="90" />
           <acc Type="Double" Value="100" />
           <dec Type="Double" Value="100" />
           <addrName Type="System.String[]:System.Array" ElementType="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" Dimension="3">

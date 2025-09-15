@@ -298,7 +298,12 @@ namespace HandlerUI.状态显示.Control
                     button.FlatAppearance.BorderColor = _deleteColor;
                     button.ResetMaterialCarryInfo(false);
                 }
-                enableTrayPos?.Invoke(Poss,false);
+                //enableTrayPos?.Invoke(Poss,false);
+                if (enableTrayPos != null)
+                {
+                    var possCopy = Poss;
+                    tableLayoutPanel.BeginInvoke(new Action(() => { enableTrayPos(possCopy, false); }));
+                }
             }
             else if(e.KeyCode == Keys.Insert)
             {
@@ -318,7 +323,12 @@ namespace HandlerUI.状态显示.Control
                     button.FlatAppearance.BorderColor = _defaultColor;
                     button.ResetMaterialCarryInfo(true);
                 }
-                enableTrayPos?.Invoke(Poss, true);
+                //enableTrayPos?.Invoke(Poss, true);
+                if (enableTrayPos != null)
+                {
+                    var possCopy = Poss;
+                    tableLayoutPanel.BeginInvoke(new Action(() => { enableTrayPos(possCopy, true); }));
+                }
             }
         }
         private void ClearTableLayoutPanel()

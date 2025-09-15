@@ -149,6 +149,17 @@ namespace NsDemo.WorkModule
                 }
                 return 0;
             };
+
+            _CodeFunctionMap["消息 上料吸嘴  是否在初始位"] = (NotifyInfo info) =>
+            {
+                if (CoreWork.Instance.IsNearPoint(m_motion.GetStationIDByName("上料XY工站"), "初始位", 2) == false)
+                {
+                    _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 1));
+                    return 0;
+                }
+                _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 3));
+                return 0;
+            };
             ///使用者：
             _CodeFunctionMap["消息 温度盘1 能否取料"] = (NotifyInfo info) =>
             {
@@ -630,8 +641,6 @@ namespace NsDemo.WorkModule
             //使用者：4-1,
             _CodeFunctionMap["消息 上料吸嘴 设置前小车吸嘴放料点位"] = (NotifyInfo info) =>
             {
-                //CoreWork.Instance.SetNozzleWorkPoint(m_motion.GetStationIDByName("上料前排吸嘴工站"), 0, TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._OperationNozzleMark, "初始位", "前上料小车取放料基准点", "前上料小车取放料点");
-                //CoreWork.Instance.SetNozzleWorkPoint(m_motion.GetStationIDByName("上料后排吸嘴工站"), 1, TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._OperationNozzleMark, "初始位", "前上料小车取放料基准点", "前上料小车取放料点");
                 SetNozzleWorkPt(true, "初始位", "前上料小车取放料基准点", "吸嘴取放料点");
                 return 0;
             };
@@ -714,8 +723,6 @@ namespace NsDemo.WorkModule
             //使用者：4-1,
             _CodeFunctionMap["消息 上料吸嘴 设置后小车吸嘴放料点位"] = (NotifyInfo info) =>
             {
-               // CoreWork.Instance.SetNozzleWorkPoint(m_motion.GetStationIDByName("上料前排吸嘴工站"), 0, TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._OperationNozzleMark, "初始位", "后上料小车取放料基准点", "后上料小车取放料点");
-                //CoreWork.Instance.SetNozzleWorkPoint(m_motion.GetStationIDByName("上料后排吸嘴工站"), 1, TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._OperationNozzleMark, "初始位", "后上料小车取放料基准点", "后上料小车取放料点");
                 SetNozzleWorkPt(true, "初始位", "后上料小车取放料基准点", "吸嘴取放料点");
 
                 return 0;
@@ -746,8 +753,6 @@ namespace NsDemo.WorkModule
             //使用者：5-2,7-2，
             _CodeFunctionMap["消息 上料吸嘴 设置温度盘1吸嘴取放料点位"] = (NotifyInfo info) =>
             {
-               // CoreWork.Instance.SetNozzleWorkPoint(m_motion.GetStationIDByName("上料前排吸嘴工站"), 0, TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._OperationNozzleMark, "初始位", "温度盘1取放料基点", "温度盘1取放料点");
-                //CoreWork.Instance.SetNozzleWorkPoint(m_motion.GetStationIDByName("上料后排吸嘴工站"), 1, TrayManager.GetInstance().m_LoadNozzle._TakePutMaterialsInfo._OperationNozzleMark, "初始位", "温度盘1取放料基点", "温度盘1取放料点");
                 SetNozzleWorkPt(true, "初始位", "温度盘1取放料基点", "吸嘴取放料点");
 
                 return 0;
@@ -1961,7 +1966,7 @@ namespace NsDemo.WorkModule
             //使用者：27-1
             _CodeFunctionMap["消息 下料吸嘴  是否在初始位"] = (NotifyInfo info) =>
             {
-                if (CoreWork.Instance.IsNearPoint(0, "初始位", 2) == false) 
+                if (CoreWork.Instance.IsNearPoint(m_motion.GetStationIDByName("下料XY工站"), "初始位", 2) == false) 
                 {
                     _procunit.PJumpStep(info.ProcID, (short)info.StepID, (short)(info.PointID + 1));
                     return 0;

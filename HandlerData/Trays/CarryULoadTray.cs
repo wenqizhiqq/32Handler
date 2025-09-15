@@ -47,8 +47,8 @@ namespace HandlerData.Trays
         {
             double startRowOffset = m_reg.GetDValue("小车起始行距离");//71.425
             double startColOffset = m_reg.GetDValue("小车起始列距离");//60
-            _ColOffset = _Col == 1 ? 40: HandlerInfo.Instance._VarietySettingInfo._trayDefinitionInfo._CarInfo._YOffset;
-            _RowOffset = _Row == 1 ? 40: HandlerInfo.Instance._VarietySettingInfo._trayDefinitionInfo._CarInfo._XOffset;
+            _ColOffset = _Col == 1 ? 40: HandlerInfo.Instance._VarietySettingInfo._trayDefinitionInfo._CarInfo._XOffset;
+            _RowOffset = _Row == 1 ? 40: HandlerInfo.Instance._VarietySettingInfo._trayDefinitionInfo._CarInfo._YOffset;
 
             //计算变行列间隔值
             _TrayNozzleColOffset = _Row == 1 ? (short)1 : (short)((16 / _RowOffset) + 1);
