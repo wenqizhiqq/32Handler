@@ -44,6 +44,13 @@ namespace NsDemo.料仓
             int sensor_检测3 = IO_Input_Sensor_料盘检测3_触发.ReadIO();
             int sensor_检测2 = IO_Input_Sensor_料盘检测2_触发.ReadIO();
             int sensor_检测1 = IO_Input_Sensor_料盘检测1_触发.ReadIO();
+            int sensor_检测4_3000 = IO_Input_Sensor_料盘检测4_触发.ReadIO(3000);
+            int sensor_检测3_3000 = IO_Input_Sensor_料盘检测3_触发.ReadIO(3000);
+
+            int sensor_感应2_3000 = IO_Input_Sensor_料盘感应2_触发.ReadIO(3000);
+            int sensor_感应1_3000 = IO_Input_Sensor_料盘感应1_触发.ReadIO(3000);
+            int sensor_料盘有无_3000 = IO_Input_Sensor_料盘有无检测_触发.ReadIO(3000);
+
 
             int sensor_感应2 = IO_Input_Sensor_料盘感应2_触发.ReadIO();
             int sensor_感应1 = IO_Input_Sensor_料盘感应1_触发.ReadIO();
@@ -147,7 +154,7 @@ namespace NsDemo.料仓
                 sensor_检测4 == 0 &&
                 sensor_感应2 == 0 &&
                 sensor_感应1 == 0 &&
-
+                isStation_在初始位()==true &&
                 sensor_料盘有无 == 1)
             {//有无触发
                 _procunit.PJumpStep(info.ProcID, (short)6, (short)0);
@@ -189,7 +196,7 @@ namespace NsDemo.料仓
                  )
                  )
             {//有无触发-Z轴在分盘气缸以上-分盘气缸伸出
-                _procunit.PJumpStep(info.ProcID, (short)9, (short)0);
+                _procunit.PJumpStep(info.ProcID, (short)8, (short)0);
                 return 0;
             }
             else if (
@@ -198,7 +205,7 @@ namespace NsDemo.料仓
 
                 sensor_感应2 == 0 &&
                 sensor_感应1 == 0 &&
-                sensor_料盘有无 == 1 &&
+                sensor_料盘有无 == 1 && 
                 isStation_在初始位() == false &&
                 (
                  sensor_分盘气缸1_正 == 1 ||
@@ -208,16 +215,16 @@ namespace NsDemo.料仓
                 )
                 )
             {//料盘有无-Z轴不在初始位-分盘气缸伸出
-                _procunit.PJumpStep(info.ProcID, (short)10, (short)0);
+                _procunit.PJumpStep(info.ProcID, (short)9, (short)0);
                 return 0;
             }
             else if (
                  sensor_检测3 == 0 &&
                  sensor_检测4 == 0 &&
                  sensor_感应2 == 0 &&
-                 sensor_感应1 == 0 &&
+                 sensor_感应1 == 1 &&
                  sensor_料盘有无 == 1 &&
-                 isStation_在初始位() == false &&
+       
                  (
                   sensor_分盘气缸1_负 == 1 &&
                   sensor_分盘气缸2_负 == 1 &&
@@ -226,22 +233,45 @@ namespace NsDemo.料仓
                  )
                  )
             {//料盘有无-Z轴不在初始位-分盘气缸缩回
+                _procunit.PJumpStep(info.ProcID, (short)10, (short)0);
+                return 0;
+            }
+
+            else if (
+                     sensor_检测3 == 0 &&
+                     sensor_检测4 == 0 &&
+                     sensor_感应2 == 0 &&
+                     sensor_感应1 == 0 &&
+                     sensor_检测1 == 1 &&
+                     sensor_料盘有无 == 0 &&
+                     isStation_在初始位() == true &&
+            (
+            sensor_分盘气缸1_正 == 1 ||
+            sensor_分盘气缸2_正 == 1 ||
+            sensor_分盘气缸3_正 == 1 ||
+            sensor_分盘气缸4_正 == 1)
+            )
+            {// 
                 _procunit.PJumpStep(info.ProcID, (short)11, (short)0);
                 return 0;
             }
+
             else if (
-            sensor_检测3 == 0 &&
-            sensor_检测4 == 0 &&
-            sensor_感应2 == 0 &&
-            sensor_感应1 == 0 &&
-            sensor_料盘有无 == 0
-            )
+                 sensor_检测3_3000 == 0 &&
+                 sensor_检测4_3000 == 0 &&
+                 sensor_感应2_3000 == 0 &&
+                 sensor_感应1_3000 == 0 &&
+                 sensor_料盘有无_3000 == 0
+)
             {//流道无料盘--
-                _procunit.PJumpStep(info.ProcID, (short)2, (short)0);
+                _procunit.PJumpStep(info.ProcID, (short)12, (short)0);
                 return 0;
             }
-            else
-                return 0;
+
+
+
+
+            return 0;
         }
 
 
@@ -262,9 +292,12 @@ namespace NsDemo.料仓
 
             IO_Input_Sensor_料盘检测4_触发.Func_ReadIO += ReadIO;
             IO_Input_Sensor_料盘检测3_触发.Func_ReadIO += ReadIO;
+            IO_Input_Sensor_料盘检测2_触发.Func_ReadIO += ReadIO;
+            IO_Input_Sensor_料盘检测1_触发.Func_ReadIO += ReadIO;
             IO_Input_Sensor_料盘感应2_触发.Func_ReadIO += ReadIO;
             IO_Input_Sensor_料盘感应1_触发.Func_ReadIO += ReadIO;
             IO_Input_Sensor_料盘有无检测_触发.Func_ReadIO += ReadIO;
+            IO_Input_Sensor_进空盘仓满料感应_触发.Func_ReadIO += ReadIO;
             IO_Input_Sensor_分盘气缸1_负.Func_ReadIO += ReadIO;
             IO_Input_Sensor_分盘气缸2_负.Func_ReadIO += ReadIO;
             IO_Input_Sensor_分盘气缸3_负.Func_ReadIO += ReadIO;
@@ -286,8 +319,8 @@ namespace NsDemo.料仓
         private static IO_Input_Sensor IO_Input_Sensor_料盘检测2_触发 = new IO_Input_Sensor("进空盘仓料盘检测2", 2);
         private static IO_Input_Sensor IO_Input_Sensor_料盘检测1_触发 = new IO_Input_Sensor("进空盘仓料盘检测1", 2);
         private static IO_Input_Sensor IO_Input_Sensor_进空盘仓满料感应_触发 = new IO_Input_Sensor("进空盘仓满料感应", 2);
-        private static IO_Input_Sensor IO_Input_Sensor_料盘感应2_触发 = new IO_Input_Sensor("进空盘料盘感应2", 2);
-        private static IO_Input_Sensor IO_Input_Sensor_料盘感应1_触发 = new IO_Input_Sensor("进空盘料盘感应1", 2);
+        private static IO_Input_Sensor IO_Input_Sensor_料盘感应2_触发 = new IO_Input_Sensor("进空盘仓料盘感应2", 2);
+        private static IO_Input_Sensor IO_Input_Sensor_料盘感应1_触发 = new IO_Input_Sensor("进空盘仓料盘感应1", 2);
         private static IO_Input_Sensor IO_Input_Sensor_料盘有无检测_触发 = new IO_Input_Sensor("进空盘仓料盘有无感应", 2);
         private static IO_Input_Sensor IO_Input_Sensor_分盘气缸1_负 = new IO_Input_Sensor("进空盘仓气缸1-", 2);
         private static IO_Input_Sensor IO_Input_Sensor_分盘气缸2_负 = new IO_Input_Sensor("进空盘仓气缸2-", 2);
