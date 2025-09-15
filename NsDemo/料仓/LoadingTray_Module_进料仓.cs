@@ -160,6 +160,7 @@ namespace NsDemo.料仓
                 sensor_料盘有无 == 0 &&
                 TrayManager.GetInstance().m_LoadTray.GetMaterialsCount() == 0)
             {//检测3 4 5 触发   无料
+                _isAskForMoveTray = true;
                 _procunit.PJumpStep(info.ProcID, (short)4, (short)0);
                 return 0;
             }
