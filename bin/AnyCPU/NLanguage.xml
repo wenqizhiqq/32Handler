@@ -1,0 +1,143 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>NLanguage</name>
+    </assembly>
+    <members>
+        <member name="T:NLanguage.ILangChanged">
+            <summary>
+            回调接口
+            </summary>
+        </member>
+        <member name="M:NLanguage.ILangChanged.SetLanguage(System.String)">
+            <summary>
+            实现这个方法才可以转换语言, 只需要一句话:
+            NLanguage.LanguageHelper.Instance.SetContainerControlLanguage(
+            System.Reflection.Assembly.GetExecutingAssembly().FullName.Split(',')[0], this);
+            </summary>
+        </member>
+        <member name="T:NLanguage.LanguageHelper">
+            <summary>
+            多语言帮助类
+            用法: 
+            1.所有窗体和用户控件必须要继承 ILangChanged 接口, 并实现SetLanguage()方法, 方法只需要一句话:
+            	NLanguage.LanguageHelper.Instance.SetContainerControlLanguage(
+            	System.Reflection.Assembly.GetExecutingAssembly().FullName.Split(',')[0], this);
+            2.窗体和用户控件的构造函数加上一句话: NLanguage.LanguageHelper.Instance.AddControl(this);
+            3.其他字符串资源用LanguageHelper.Instance.GetString() 方法来获取
+            4.在这个项目加上资源文件, 每个项目是一个文件夹(必须以项目生成的程序集的名字来命名,不一定是项目名称), 每个窗体或类都是n个资源文件, n是支持语言的总数
+            5.外部切换语言调用 LanguageHelper.Instance.SetLanguage(string) 即可立即生效
+            </summary>
+        </member>
+        <member name="P:NLanguage.LanguageHelper.Instance">
+            <summary>
+            帮助类单例
+            </summary>
+        </member>
+        <member name="M:NLanguage.LanguageHelper.LanguageCount">
+            <summary>
+            获取语言的种类数
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:NLanguage.LanguageHelper.SetLanguage(System.String)">
+            <summary>
+            设置整个程序的语言
+            目前支持: zh-CN, en_US
+            分别是:   中文(中国简体), 英文(美国)
+            </summary>
+            <param name="lang">语言名字, 只能填 (zh-CN, en_US)</param>
+            <returns>错误返回错误信息</returns>
+        </member>
+        <member name="M:NLanguage.LanguageHelper.GetCurrentLanguage">
+            <summary>
+            获取当前设置的语言
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:NLanguage.LanguageHelper.SetContainerControlLanguage(System.String,System.Windows.Forms.ContainerControl)">
+            <summary>
+            可以设置窗口和用户控件的语言
+            </summary>
+            <param name="pName">程序集的名字</param>
+            <param name="ctrl">窗体或用户控件</param>
+        </member>
+        <member name="M:NLanguage.LanguageHelper.SetContainerControlLanguage(System.Reflection.Assembly,System.String,System.Windows.Forms.ContainerControl)">
+            <summary>
+            可以设置窗口和用户控件的语言
+            </summary>
+            <param name="a">程序集</param>
+            <param name="pName">程序集的名字</param>
+            <param name="ctrl">窗体或用户控件</param>
+        </member>
+        <member name="M:NLanguage.LanguageHelper.AddControl(NLanguage.ILangChanged)">
+            <summary>
+            添加控件实例
+            </summary>
+            <param name="ctrl"></param>
+        </member>
+        <member name="M:NLanguage.LanguageHelper.GetString(System.String,System.String,System.String)">
+            <summary>
+            从资源文件获取字符串
+            </summary>
+            <param name="pName">程序集名字</param>
+            <param name="className">类名字</param>
+            <param name="key">获取名字</param>
+            <returns></returns>
+        </member>
+        <member name="M:NLanguage.LanguageHelper.SetAttributeLang(System.Object)">
+            <summary>
+            统一设置属性的一些显示相关特性
+            用法：
+            1.以类为单位创建资源文件，资源的Key为 "属性名.特性名"，值为需要显示的字符串，
+                 例如：NProc.dll里面的InstctBase类，需要在NLangusge//NProc文件夹里面创建InstctBase.resx和其他语言资源文件
+                      接着在资源文件添加StationName.CategoryAttribute等资源。
+            2.在一个合适的类(单例的)继承 ILangChanged 接口, 并实现SetLanguage()方法，
+                 然后在此类的构造函数加上一句话: NLanguage.LanguageHelper.Instance.AddControl(this);
+            3.SetLanguage()方法调用此函数，参数为需要设置的类的实例，有多少个类就调用多少次，
+                 例如：NLanguage.LanguageHelper.Instance.SetAttributeLang(new N1Home());
+            		  NLanguage.LanguageHelper.Instance.SetAttributeLang(new InstctBase());
+            </summary>
+            <param name="classSrc">需要设置的实例</param>
+        </member>
+        <member name="M:NLanguage.LanguageHelper.SetInstctAttributeLang(System.Object,System.String)">
+            <summary>
+            统一设置指令属性的一些显示相关特性
+            用法：
+            1.创建一个 instFileName 资源文件，资源的Key为 "类名.属性名.特性名"，值为需要显示的字符串，
+                 例如：NProc.dll里面的InstctBase类，需要在NProc文件夹里面创建InstctBase.resx和其他语言资源文件
+                      接着在资源文件添加N1Home.StationName.CategoryAttribute等资源。
+            2.在一个合适的类(单例的)继承 ILangChanged 接口, 并实现SetLanguage()方法，
+                 然后在此类的构造函数加上一句话: NLanguage.LanguageHelper.Instance.AddControl(this);
+            3.SetLanguage()方法调用此函数，参数为程序集内任意类的实例，本函数根据指定的资源文件获取资源名称自动获取字符串信息
+            		  例如：NLanguage.LanguageHelper.Instance.SetInstctAttributeLang(new InstctBase(), "InstctBase");
+            </summary>
+            <param name="classSrc">需要设置的实例</param>
+            <param name="instFileName">存放字符串资源的文件名称</param>
+        </member>
+        <member name="M:NLanguage.LanguageHelper.GetString(System.Reflection.Assembly,System.String,System.String,System.String)">
+            <summary>
+            从资源文件获取字符串
+            </summary>
+            <param name="a">程序集</param>
+            <param name="pName">程序集名字</param>
+            <param name="className">类名字</param>
+            <param name="key">获取名字</param>
+            <returns></returns>
+        </member>
+        <member name="M:NLanguage.LanguageHelper.AppendLang(System.Windows.Forms.ToolStripMenuItem,NLanguage.FileComponentResourceManager)">
+            <summary>
+            ToolStripMenuItem类型控件设置资源名称
+            </summary>
+            <param name="item"></param>
+            <param name="resources"></param>
+        </member>
+        <member name="M:NLanguage.LanguageHelper.AppendLang(System.Windows.Forms.ToolStripItem,NLanguage.FileComponentResourceManager)">
+            <summary>
+            ToolStripItem
+            </summary>
+            <param name="item">ToolStripItem类型子项</param>
+            <param name="resources">资源文件</param>
+        </member>
+    </members>
+</doc>

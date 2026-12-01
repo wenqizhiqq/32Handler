@@ -38,3 +38,13 @@ F:\HandlerCode\0915\32-handler\HandlerLog\obj\Debug\HandlerLog.csproj.CoreCompil
 F:\HandlerCode\0915\32-handler\HandlerLog\obj\Debug\HandlerLog.csproj.CopyComplete
 F:\HandlerCode\0915\32-handler\HandlerLog\obj\Debug\HandlerLog.dll
 F:\HandlerCode\0915\32-handler\HandlerLog\obj\Debug\HandlerLog.pdb
+D:\wqz\Handler\32-handler\32-handler\bin\AnyCPU\HandlerLog4net.config
+D:\wqz\Handler\32-handler\32-handler\bin\AnyCPU\HandlerLog.dll
+D:\wqz\Handler\32-handler\32-handler\bin\AnyCPU\HandlerLog.pdb
+D:\wqz\Handler\32-handler\32-handler\HandlerLog\obj\Debug\HandlerLog.csproj.AssemblyReference.cache
+D:\wqz\Handler\32-handler\32-handler\HandlerLog\obj\Debug\HandlerLog.Properties.Resources.resources
+D:\wqz\Handler\32-handler\32-handler\HandlerLog\obj\Debug\HandlerLog.csproj.GenerateResource.cache
+D:\wqz\Handler\32-handler\32-handler\HandlerLog\obj\Debug\HandlerLog.csproj.CoreCompileInputs.cache
+D:\wqz\Handler\32-handler\32-handler\HandlerLog\obj\Debug\HandlerLog.csproj.Up2Date
+D:\wqz\Handler\32-handler\32-handler\HandlerLog\obj\Debug\HandlerLog.dll
+D:\wqz\Handler\32-handler\32-handler\HandlerLog\obj\Debug\HandlerLog.pdb

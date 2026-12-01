@@ -28,3 +28,13 @@ F:\HandlerCode\0915\32-handler\HDataBase\obj\Debug\HandlerDB.csproj.CoreCompileI
 F:\HandlerCode\0915\32-handler\HDataBase\obj\Debug\HandlerDB.csproj.CopyComplete
 F:\HandlerCode\0915\32-handler\HDataBase\obj\Debug\HandlerDB.dll
 F:\HandlerCode\0915\32-handler\HDataBase\obj\Debug\HandlerDB.pdb
+D:\wqz\Handler\32-handler\32-handler\bin\AnyCPU\HandlerDB.dll.config
+D:\wqz\Handler\32-handler\32-handler\bin\AnyCPU\HandlerDB.dll
+D:\wqz\Handler\32-handler\32-handler\bin\AnyCPU\HandlerDB.pdb
+D:\wqz\Handler\32-handler\32-handler\HDataBase\obj\Debug\HandlerDB.csproj.AssemblyReference.cache
+D:\wqz\Handler\32-handler\32-handler\HDataBase\obj\Debug\HandlerDB.Properties.Resources.resources
+D:\wqz\Handler\32-handler\32-handler\HDataBase\obj\Debug\HandlerDB.csproj.GenerateResource.cache
+D:\wqz\Handler\32-handler\32-handler\HDataBase\obj\Debug\HandlerDB.csproj.CoreCompileInputs.cache
+D:\wqz\Handler\32-handler\32-handler\HDataBase\obj\Debug\HandlerDB.csproj.Up2Date
+D:\wqz\Handler\32-handler\32-handler\HDataBase\obj\Debug\HandlerDB.dll
+D:\wqz\Handler\32-handler\32-handler\HDataBase\obj\Debug\HandlerDB.pdb

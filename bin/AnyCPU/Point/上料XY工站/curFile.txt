@@ -1,2 +1,2 @@
 [note]
-curPointFile=上料XY
+curPointFile=LoadXYPt

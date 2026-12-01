@@ -54,7 +54,7 @@
     </Reference>
     <Reference Include="NLanguage, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\3.0\3.0\text\HandlerUI\bin\AnyCPU\NLanguage.dll</HintPath>
+      <HintPath>..\bin\AnyCPU\NLanguage.dll</HintPath>
     </Reference>
     <Reference Include="NLicense, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
       <SpecificVersion>False</SpecificVersion>
